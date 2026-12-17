@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "core_sha256": "d7372c394220f2bcb1cd6c29db45f9f8b539dd5520ba04b4cc283dd9e73ad21d",
+  "workers": 4,
+  "calibration_resamples": 5000,
+  "test_resamples": 10000,
+  "production_grid": false,
+  "wall_seconds": 1800,
+  "eligibility_min_active": 4
+}

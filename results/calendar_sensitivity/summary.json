@@ -1,0 +1,818 @@
+{
+  "S_train": {
+    "alternative": 248.09454545454545,
+    "original": 248.09454545454545
+  },
+  "calendar_common_panels": {
+    "48": {
+      "absolute_ci": [
+        [
+          -9.93341666666667,
+          1.7804166666666907
+        ]
+      ],
+      "absolute_mean": [
+        -3.933333333333333
+      ],
+      "confidence_level": 0.9875,
+      "inference": "Descriptive paired percentile product bootstrap, conditional on train/calibration",
+      "n_products": 150,
+      "normalized": {
+        "common_original_S_train": {
+          "ci": [
+            [
+              -0.0400388353902227,
+              0.007176363605272769
+            ]
+          ],
+          "denominator": 248.09454545454545,
+          "mean": [
+            -0.01585417094167424
+          ],
+          "status": "defined"
+        },
+        "procedure_S_train": {
+          "ci": [
+            [
+              -0.0400388353902227,
+              0.007176363605272769
+            ]
+          ],
+          "denominator": 248.09454545454545,
+          "mean": [
+            -0.01585417094167424
+          ],
+          "status": "defined"
+        }
+      },
+      "status": "evaluated"
+    },
+    "64": {
+      "absolute_ci": [
+        [
+          -8.079657643312103,
+          10.694426751592365
+        ]
+      ],
+      "absolute_mean": [
+        0.7898089171974523
+      ],
+      "confidence_level": 0.9875,
+      "inference": "Descriptive paired percentile product bootstrap, conditional on train/calibration",
+      "n_products": 157,
+      "normalized": {
+        "common_original_S_train": {
+          "ci": [
+            [
+              -0.03256684917642583,
+              0.043106255044820165
+            ]
+          ],
+          "denominator": 248.09454545454545,
+          "mean": [
+            0.0031834997248746722
+          ],
+          "status": "defined"
+        },
+        "procedure_S_train": {
+          "ci": [
+            [
+              -0.03256684917642583,
+              0.043106255044820165
+            ]
+          ],
+          "denominator": 248.09454545454545,
+          "mean": [
+            0.0031834997248746722
+          ],
+          "status": "defined"
+        }
+      },
+      "status": "evaluated"
+    },
+    "80": {
+      "absolute_ci": [
+        [
+          -29.470335820895528,
+          2.582089552238806
+        ]
+      ],
+      "absolute_mean": [
+        -10.350746268656716
+      ],
+      "confidence_level": 0.9875,
+      "inference": "Descriptive paired percentile product bootstrap, conditional on train/calibration",
+      "n_products": 134,
+      "normalized": {
+        "common_original_S_train": {
+          "ci": [
+            [
+              -0.11878671402026017,
+              0.010407683681670795
+            ]
+          ],
+          "denominator": 248.09454545454545,
+          "mean": [
+            -0.04172097475860518
+          ],
+          "status": "defined"
+        },
+        "procedure_S_train": {
+          "ci": [
+            [
+              -0.11878671402026017,
+              0.010407683681670795
+            ]
+          ],
+          "denominator": 248.09454545454545,
+          "mean": [
+            -0.04172097475860518
+          ],
+          "status": "defined"
+        }
+      },
+      "status": "evaluated"
+    }
+  },
+  "calibration_selected_constant": {
+    "alternative": {
+      "chosen_arm": "N",
+      "common_complete_own_test_calendar_constant_minus_P": {
+        "absolute_ci": [
+          [
+            -12.205955882352944,
+            2.0707352941176556
+          ],
+          [
+            -6.4296323529411845,
+            9.164852941176479
+          ]
+        ],
+        "absolute_mean": [
+          -4.564705882352941,
+          0.611764705882353
+        ],
+        "columns": [
+          "48_constant_minus_P",
+          "64_constant_minus_P"
+        ],
+        "confidence_level": 0.9875,
+        "inference": "Descriptive paired percentile product bootstrap, conditional on train/calibration",
+        "n_products": 85,
+        "normalized": {
+          "common_original_S_train": {
+            "ci": [
+              [
+                -0.04919880789797232,
+                0.008346557117262558
+              ],
+              [
+                -0.025916056885334413,
+                0.03694096911475877
+              ]
+            ],
+            "denominator": 248.09454545454545,
+            "mean": [
+              -0.01839905780270071,
+              0.002465853107578446
+            ],
+            "status": "defined"
+          },
+          "procedure_S_train": {
+            "ci": [
+              [
+                -0.04919880789797232,
+                0.008346557117262558
+              ],
+              [
+                -0.025916056885334413,
+                0.03694096911475877
+              ]
+            ],
+            "denominator": 248.09454545454545,
+            "mean": [
+              -0.01839905780270071,
+              0.002465853107578446
+            ],
+            "status": "defined"
+          }
+        },
+        "status": "evaluated"
+      },
+      "full_panel_constant_minus_P": {
+        "absolute_ci": [
+          [
+            -4.896992187500004,
+            6.027109375000002
+          ]
+        ],
+        "absolute_mean": [
+          0.15625
+        ],
+        "confidence_level": 0.9875,
+        "inference": "Descriptive paired percentile product bootstrap, conditional on train/calibration",
+        "n_products": 240,
+        "normalized": {
+          "common_original_S_train": {
+            "ci": [
+              [
+                -0.019738411332373303,
+                0.02429359889375019
+              ]
+            ],
+            "denominator": 248.09454545454545,
+            "mean": [
+              0.0006298002227889661
+            ],
+            "status": "defined"
+          },
+          "procedure_S_train": {
+            "ci": [
+              [
+                -0.019738411332373303,
+                0.02429359889375019
+              ]
+            ],
+            "denominator": 248.09454545454545,
+            "mean": [
+              0.0006298002227889661
+            ],
+            "status": "defined"
+          }
+        },
+        "status": "evaluated"
+      },
+      "selection": "Calibration window mean N-P < 0 chooses N; ties choose P"
+    },
+    "original": {
+      "chosen_arm": "N",
+      "common_complete_own_test_calendar_constant_minus_P": {
+        "absolute_ci": [
+          [
+            -6.582426470588238,
+            9.270588235294118
+          ],
+          [
+            -42.77080882352942,
+            3.253161764705895
+          ]
+        ],
+        "absolute_mean": [
+          0.611764705882353,
+          -14.188235294117646
+        ],
+        "columns": [
+          "64_constant_minus_P",
+          "80_constant_minus_P"
+        ],
+        "confidence_level": 0.9875,
+        "inference": "Descriptive paired percentile product bootstrap, conditional on train/calibration",
+        "n_products": 85,
+        "normalized": {
+          "common_original_S_train": {
+            "ci": [
+              [
+                -0.026531927409078143,
+                0.03736715863022722
+              ],
+              [
+                -0.17239721552590787,
+                0.01311258882675404
+              ]
+            ],
+            "denominator": 248.09454545454545,
+            "mean": [
+              0.002465853107578446,
+              -0.05718882399499242
+            ],
+            "status": "defined"
+          },
+          "procedure_S_train": {
+            "ci": [
+              [
+                -0.026531927409078143,
+                0.03736715863022722
+              ],
+              [
+                -0.17239721552590787,
+                0.01311258882675404
+              ]
+            ],
+            "denominator": 248.09454545454545,
+            "mean": [
+              0.002465853107578446,
+              -0.05718882399499242
+            ],
+            "status": "defined"
+          }
+        },
+        "status": "evaluated"
+      },
+      "full_panel_constant_minus_P": {
+        "absolute_ci": [
+          [
+            -18.908515625000007,
+            -0.3301432291666629
+          ]
+        ],
+        "absolute_mean": [
+          -8.0875
+        ],
+        "confidence_level": 0.9875,
+        "inference": "Descriptive paired percentile product bootstrap, conditional on train/calibration",
+        "n_products": 240,
+        "normalized": {
+          "common_original_S_train": {
+            "ci": [
+              [
+                -0.07621495906069536,
+                -0.001330715387401171
+              ]
+            ],
+            "denominator": 248.09454545454545,
+            "mean": [
+              -0.032598459531556885
+            ],
+            "status": "defined"
+          },
+          "procedure_S_train": {
+            "ci": [
+              [
+                -0.07621495906069536,
+                -0.001330715387401171
+              ]
+            ],
+            "denominator": 248.09454545454545,
+            "mean": [
+              -0.032598459531556885
+            ],
+            "status": "defined"
+          }
+        },
+        "status": "evaluated"
+      },
+      "selection": "Calibration window mean N-P < 0 chooses N; ties choose P"
+    }
+  },
+  "reading": null,
+  "full_panel_procedure_sensitivity": {
+    "alternative": {
+      "absolute_ci": [
+        [
+          -4.717773437500003,
+          5.87194010416667
+        ]
+      ],
+      "absolute_mean": [
+        0.15625
+      ],
+      "confidence_level": 0.9875,
+      "inference": "Descriptive paired percentile product bootstrap, conditional on train/calibration",
+      "interpretation": "Procedure sensitivity including changed product composition; equal products",
+      "n_products": 240,
+      "normalized": {
+        "common_original_S_train": {
+          "ci": [
+            [
+              -0.019016030476834356,
+              0.023668154789168856
+            ]
+          ],
+          "denominator": 248.09454545454545,
+          "mean": [
+            0.0006298002227889661
+          ],
+          "status": "defined"
+        },
+        "procedure_S_train": {
+          "ci": [
+            [
+              -0.019016030476834356,
+              0.023668154789168856
+            ]
+          ],
+          "denominator": 248.09454545454545,
+          "mean": [
+            0.0006298002227889661
+          ],
+          "status": "defined"
+        }
+      },
+      "status": "evaluated"
+    },
+    "original": {
+      "absolute_ci": [
+        [
+          -18.01471354166667,
+          -0.19989583333332728
+        ]
+      ],
+      "absolute_mean": [
+        -8.0875
+      ],
+      "confidence_level": 0.9875,
+      "inference": "Descriptive paired percentile product bootstrap, conditional on train/calibration",
+      "interpretation": "Procedure sensitivity including changed product composition; equal products",
+      "n_products": 240,
+      "normalized": {
+        "common_original_S_train": {
+          "ci": [
+            [
+              -0.07261229185293487,
+              -0.0008057244183546596
+            ]
+          ],
+          "denominator": 248.09454545454545,
+          "mean": [
+            -0.032598459531556885
+          ],
+          "status": "defined"
+        },
+        "procedure_S_train": {
+          "ci": [
+            [
+              -0.07261229185293487,
+              -0.0008057244183546596
+            ]
+          ],
+          "denominator": 248.09454545454545,
+          "mean": [
+            -0.032598459531556885
+          ],
+          "status": "defined"
+        }
+      },
+      "status": "evaluated"
+    }
+  },
+  "manifest_sha256": "0b0726cb5beb5e0839ccb4a0fd7627a22593ee5525c0064480188bb239d42f90",
+  "pairwise_common_panels": {
+    "48_64": {
+      "absolute_ci": [
+        [
+          -10.80327868852459,
+          3.471465163934435
+        ],
+        [
+          -12.360758196721315,
+          4.299334016393451
+        ],
+        [
+          -10.881198770491805,
+          9.954969262295085
+        ]
+      ],
+      "absolute_mean": [
+        -3.557377049180328,
+        -3.5327868852459017,
+        0.02459016393442623
+      ],
+      "columns": [
+        "48",
+        "64",
+        "64_minus_48"
+      ],
+      "confidence_level": 0.9875,
+      "inference": "Descriptive paired percentile product bootstrap, conditional on train/calibration",
+      "n_products": 122,
+      "normalized": {
+        "common_original_S_train": {
+          "ci": [
+            [
+              -0.04354500687925809,
+              0.013992509015360269
+            ],
+            [
+              -0.04982277290326799,
+              0.017329417736760167
+            ],
+            [
+              -0.043859081023147284,
+              0.040125707899204825
+            ]
+          ],
+          "denominator": 248.09454545454545,
+          "mean": [
+            -0.014338795891956002,
+            -0.014239679791320362,
+            9.911610063564056e-05
+          ],
+          "status": "defined"
+        },
+        "procedure_S_train": {
+          "ci": [
+            [
+              -0.04354500687925809,
+              0.013992509015360269
+            ],
+            [
+              -0.04982277290326799,
+              0.017329417736760167
+            ],
+            [
+              -0.043859081023147284,
+              0.040125707899204825
+            ]
+          ],
+          "denominator": 248.09454545454545,
+          "mean": [
+            -0.014338795891956002,
+            -0.014239679791320362,
+            9.911610063564056e-05
+          ],
+          "status": "defined"
+        }
+      },
+      "status": "evaluated"
+    },
+    "48_80": {
+      "absolute_ci": [
+        [
+          -11.009070796460184,
+          0.6549778761062012
+        ],
+        [
+          -33.779314159292056,
+          2.960342920353992
+        ],
+        [
+          -30.062500000000018,
+          10.415929203539823
+        ]
+      ],
+      "absolute_mean": [
+        -4.814159292035399,
+        -10.823008849557523,
+        -6.008849557522124
+      ],
+      "columns": [
+        "48",
+        "80",
+        "80_minus_48"
+      ],
+      "confidence_level": 0.9875,
+      "inference": "Descriptive paired percentile product bootstrap, conditional on train/calibration",
+      "n_products": 113,
+      "normalized": {
+        "common_original_S_train": {
+          "ci": [
+            [
+              -0.044374497537984794,
+              0.0026400333586785877
+            ],
+            [
+              -0.13615500533235592,
+              0.01193231763693237
+            ],
+            [
+              -0.12117356286459714,
+              0.04198370901083826
+            ]
+          ],
+          "denominator": 248.09454545454545,
+          "mean": [
+            -0.019404535005858977,
+            -0.04362453366206899,
+            -0.02421999865621001
+          ],
+          "status": "defined"
+        },
+        "procedure_S_train": {
+          "ci": [
+            [
+              -0.044374497537984794,
+              0.0026400333586785877
+            ],
+            [
+              -0.13615500533235592,
+              0.01193231763693237
+            ],
+            [
+              -0.12117356286459714,
+              0.04198370901083826
+            ]
+          ],
+          "denominator": 248.09454545454545,
+          "mean": [
+            -0.019404535005858977,
+            -0.04362453366206899,
+            -0.02421999865621001
+          ],
+          "status": "defined"
+        }
+      },
+      "status": "evaluated"
+    },
+    "64_80": {
+      "absolute_ci": [
+        [
+          -4.509551886792457,
+          18.311674528301907
+        ],
+        [
+          -37.2508844339623,
+          3.500117924528309
+        ],
+        [
+          -44.085141509433974,
+          1.3397405660377428
+        ]
+      ],
+      "absolute_mean": [
+        5.4245283018867925,
+        -12.924528301886792,
+        -18.349056603773583
+      ],
+      "columns": [
+        "64",
+        "80",
+        "80_minus_64"
+      ],
+      "confidence_level": 0.9875,
+      "inference": "Descriptive paired percentile product bootstrap, conditional on train/calibration",
+      "n_products": 106,
+      "normalized": {
+        "common_original_S_train": {
+          "ci": [
+            [
+              -0.01817674741107387,
+              0.0738092588644069
+            ],
+            [
+              -0.1501479380198111,
+              0.014108000311395728
+            ],
+            [
+              -0.17769492444367752,
+              0.00540012100460791
+            ]
+          ],
+          "denominator": 248.09454545454545,
+          "mean": [
+            0.021864762451541463,
+            -0.05209517314541183,
+            -0.0739599355969533
+          ],
+          "status": "defined"
+        },
+        "procedure_S_train": {
+          "ci": [
+            [
+              -0.01817674741107387,
+              0.0738092588644069
+            ],
+            [
+              -0.1501479380198111,
+              0.014108000311395728
+            ],
+            [
+              -0.17769492444367752,
+              0.00540012100460791
+            ]
+          ],
+          "denominator": 248.09454545454545,
+          "mean": [
+            0.021864762451541463,
+            -0.05209517314541183,
+            -0.0739599355969533
+          ],
+          "status": "defined"
+        }
+      },
+      "status": "evaluated"
+    }
+  },
+  "primary_common_complete_panel": {
+    "absolute_ci": [
+      [
+        -12.041397058823538,
+        2.176470588235294
+      ],
+      [
+        -6.653014705882356,
+        9.158897058823532
+      ],
+      [
+        -44.0766911764706,
+        3.488308823529416
+      ],
+      [
+        -5.436323529411801,
+        16.37661764705883
+      ],
+      [
+        -41.858823529411765,
+        10.817867647058836
+      ],
+      [
+        -45.40595588235294,
+        5.1647058823529415
+      ]
+    ],
+    "absolute_mean": [
+      -4.564705882352941,
+      0.611764705882353,
+      -14.188235294117646,
+      5.176470588235294,
+      -9.623529411764705,
+      -14.8
+    ],
+    "columns": [
+      "48_N_minus_P",
+      "64_N_minus_P",
+      "80_N_minus_P",
+      "64_minus_48",
+      "80_minus_48",
+      "80_minus_64"
+    ],
+    "confidence_level": 0.9875,
+    "inference": "Descriptive paired percentile product bootstrap, conditional on train/calibration",
+    "n_products": 85,
+    "normalized": {
+      "common_original_S_train": {
+        "ci": [
+          [
+            -0.048535517122159776,
+            0.00877274663273101
+          ],
+          [
+            -0.026816448921491043,
+            0.036916962612148906
+          ],
+          [
+            -0.17766086350554647,
+            0.014060401114979472
+          ],
+          [
+            -0.021912305727849284,
+            0.06600958363294313
+          ],
+          [
+            -0.1687212568608483,
+            0.0436038109070029
+          ],
+          [
+            -0.18301875923617184,
+            0.020817490658210345
+          ]
+        ],
+        "denominator": 248.09454545454545,
+        "mean": [
+          -0.01839905780270071,
+          0.002465853107578446,
+          -0.05718882399499242,
+          0.02086491091027916,
+          -0.03878976619229171,
+          -0.05965467710257087
+        ],
+        "status": "defined"
+      },
+      "procedure_S_train": {
+        "ci": [
+          [
+            -0.048535517122159776,
+            0.00877274663273101
+          ],
+          [
+            -0.026816448921491043,
+            0.036916962612148906
+          ],
+          [
+            -0.17766086350554647,
+            0.014060401114979472
+          ],
+          [
+            -0.021912305727849284,
+            0.06600958363294313
+          ],
+          [
+            -0.1687212568608483,
+            0.0436038109070029
+          ],
+          [
+            -0.18301875923617184,
+            0.020817490658210345
+          ]
+        ],
+        "denominator": 248.09454545454545,
+        "mean": [
+          -0.01839905780270071,
+          0.002465853107578446,
+          -0.05718882399499242,
+          0.02086491091027916,
+          -0.03878976619229171,
+          -0.05965467710257087
+        ],
+        "status": "defined"
+      }
+    },
+    "status": "evaluated"
+  },
+  "protocol_id": "calendar-sensitivity-v0.3",
+  "quantile_method": "linear",
+  "refit_in_bootstrap": false,
+  "resamples": 10000,
+  "scientific_scope": "Descriptive calendar sensitivity, not independent replication",
+  "seed": 2026101511,
+  "train_calibration_conditional": true
+}

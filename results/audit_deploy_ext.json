@@ -1,0 +1,2460 @@
+{
+ "description": "From audit to deployment on M5 stores TX_1 and WI_1, and the recommendation on nested candidate menus (Section 5.5 and",
+ "rule_table": "daf/RULE_TABLE.md",
+ "delta_pct_S": 2.0,
+ "nested_menus": {
+  "A": [
+   "N/N",
+   "C/C"
+  ],
+  "B": [
+   "N/N",
+   "C/C",
+   "N/C",
+   "C/N"
+  ],
+  "C": [
+   "N/N",
+   "C/C",
+   "N/C",
+   "C/N",
+   "NB(10) nominal",
+   "nominal without the trend",
+   "nominal without the periodic term",
+   "dispersion-only class",
+   "curvature-only class"
+  ],
+  "D": [
+   "N/N",
+   "C/C",
+   "N/C",
+   "C/N",
+   "NB(10) nominal",
+   "nominal without the trend",
+   "nominal without the periodic term",
+   "dispersion-only class",
+   "curvature-only class",
+   "fixed last week x N",
+   "fixed last week x NB(10)",
+   "fixed last week x C"
+  ]
+ },
+ "bootstrap": {
+  "resamples": 10000,
+  "inner_resamples": 2000,
+  "inner_seed": 20261133,
+  "seeds": {
+   "retail": 20261131,
+   "grocery": 20261133,
+   "m5": 20261134,
+   "m5_TX_1": 20261135,
+   "m5_WI_1": 20261136
+  },
+  "level": 0.95
+ },
+ "temporal": {
+  "m5_TX_1:ref": {
+   "source": "M5 TX_1",
+   "key": "m5_TX_1:ref",
+   "cost_ratio": "4:1",
+   "S": 13.01780415430267,
+   "n": 2696,
+   "clusters": 309,
+   "reading_level": 0.95,
+   "seed": 20261135,
+   "menu": [
+    "fixed last week x N",
+    "fixed last week x NB(10)",
+    "N/N",
+    "NB(10) nominal",
+    "nominal without the trend",
+    "nominal without the periodic term",
+    "dispersion-only class",
+    "curvature-only class",
+    "fixed last week x C",
+    "N/C",
+    "C/N",
+    "C/C"
+   ],
+   "nested_menus": {
+    "A": [
+     "N/N",
+     "C/C"
+    ],
+    "B": [
+     "N/N",
+     "N/C",
+     "C/N",
+     "C/C"
+    ],
+    "C": [
+     "N/N",
+     "NB(10) nominal",
+     "nominal without the trend",
+     "nominal without the periodic term",
+     "dispersion-only class",
+     "curvature-only class",
+     "N/C",
+     "C/N",
+     "C/C"
+    ],
+    "D": [
+     "fixed last week x N",
+     "fixed last week x NB(10)",
+     "N/N",
+     "NB(10) nominal",
+     "nominal without the trend",
+     "nominal without the periodic term",
+     "dispersion-only class",
+     "curvature-only class",
+     "fixed last week x C",
+     "N/C",
+     "C/N",
+     "C/C"
+    ]
+   },
+   "deployment_start_weeks": [
+    16,
+    32,
+    48,
+    64,
+    80,
+    96,
+    112,
+    128,
+    144,
+    160,
+    176,
+    192,
+    208,
+    224,
+    240,
+    256
+   ],
+   "deployment_windows": 2593,
+   "policies": {
+    "keep": {
+     "mean_pct_S": 80.58618304915366,
+     "interval95": [
+      68.63851299799909,
+      93.89111177884263
+     ]
+    },
+    "total_loss": {
+     "mean_pct_S": 80.02626875622336,
+     "interval95": [
+      69.49288787731241,
+      92.34855359365957
+     ]
+    },
+    "daf": {
+     "mean_pct_S": 65.22260885266402,
+     "interval95": [
+      58.021935987131265,
+      74.09931481938901
+     ]
+    },
+    "same_menu": {
+     "mean_pct_S": 65.22260885266402,
+     "interval95": [
+      57.95713315744318,
+      74.04325751550844
+     ]
+    },
+    "daf_A": {
+     "mean_pct_S": 80.58618304915366,
+     "interval95": [
+      69.07512393916271,
+      93.94217913694408
+     ]
+    },
+    "daf_B": {
+     "mean_pct_S": 74.97519008190504,
+     "interval95": [
+      64.60633447269662,
+      88.05264085441648
+     ]
+    },
+    "daf_C": {
+     "mean_pct_S": 65.22260885266402,
+     "interval95": [
+      58.021935987131265,
+      74.04611674202962
+     ]
+    },
+    "daf_D": {
+     "mean_pct_S": 65.22260885266402,
+     "interval95": [
+      58.021935987131265,
+      74.09931481938901
+     ]
+    },
+    "oracle": {
+     "mean_pct_S": 65.22260885266402,
+     "interval95": [
+      57.85183801479994,
+      73.48242086268432
+     ]
+    }
+   },
+   "differences": {
+    "daf_minus_total_loss": {
+     "mean_pct_S": -14.803659903559335,
+     "interval95": [
+      -21.40478866701968,
+      -9.231453541681146
+     ]
+    },
+    "daf_minus_keep": {
+     "mean_pct_S": -15.363574196489637,
+     "interval95": [
+      -21.604716836347006,
+      -9.00646148773157
+     ]
+    },
+    "daf_minus_same_menu": {
+     "mean_pct_S": 0.0,
+     "interval95": [
+      0.0,
+      0.3479861930796534
+     ]
+    },
+    "daf_minus_oracle": {
+     "mean_pct_S": 0.0,
+     "interval95": [
+      0.0,
+      1.9306777468725975
+     ]
+    },
+    "daf_A_minus_total_loss": {
+     "mean_pct_S": 0.5599142929303014,
+     "interval95": [
+      -4.056488662188756,
+      6.14437997422861
+     ]
+    },
+    "daf_B_minus_total_loss": {
+     "mean_pct_S": -5.051078674318319,
+     "interval95": [
+      -9.86450723114863,
+      0.31793733009022684
+     ]
+    },
+    "daf_C_minus_total_loss": {
+     "mean_pct_S": -14.803659903559335,
+     "interval95": [
+      -21.40478866701968,
+      -9.274457605626539
+     ]
+    },
+    "daf_D_minus_total_loss": {
+     "mean_pct_S": -14.803659903559335,
+     "interval95": [
+      -21.40478866701968,
+      -9.231453541681146
+     ]
+    }
+   },
+   "models": {
+    "keep": {
+     "point_window_mean": 1.0,
+     "interval95": [
+      1.0,
+      1.0
+     ]
+    },
+    "total_loss": {
+     "point_window_mean": 4.578866178172001,
+     "interval95": [
+      1.239445724443574,
+      6.0
+     ]
+    },
+    "daf": {
+     "point_window_mean": 1.0,
+     "interval95": [
+      1.0,
+      1.2569214672795235
+     ]
+    },
+    "same_menu": {
+     "point_window_mean": 1.0,
+     "interval95": [
+      1.0,
+      1.2336312862066976
+     ]
+    },
+    "daf_A": {
+     "point_window_mean": 1.0,
+     "interval95": [
+      1.0,
+      5.443850865895418
+     ]
+    },
+    "daf_B": {
+     "point_window_mean": 6.0,
+     "interval95": [
+      3.469723511318112,
+      6.0
+     ]
+    },
+    "daf_C": {
+     "point_window_mean": 1.0,
+     "interval95": [
+      1.0,
+      1.2580191207185778
+     ]
+    },
+    "daf_D": {
+     "point_window_mean": 1.0,
+     "interval95": [
+      1.0,
+      1.2569214672795235
+     ]
+    }
+   },
+   "oracle_system": "nominal without the periodic term",
+   "choice_share_point_windows": {
+    "total_loss": {
+     "N/N": 0.2842267643655997,
+     "C/C": 0.7157732356344003
+    },
+    "daf": {
+     "nominal without the periodic term": 1.0
+    }
+   }
+  },
+  "m5_TX_1:c2": {
+   "source": "M5 TX_1",
+   "key": "m5_TX_1:c2",
+   "cost_ratio": "2:1",
+   "S": 9.349406528189911,
+   "n": 2696,
+   "clusters": 309,
+   "reading_level": 0.95,
+   "seed": 20261135,
+   "menu": [
+    "fixed last week x N",
+    "fixed last week x NB(10)",
+    "N/N",
+    "NB(10) nominal",
+    "nominal without the trend",
+    "nominal without the periodic term",
+    "N/C",
+    "C/N",
+    "C/C"
+   ],
+   "nested_menus": {
+    "A": [
+     "N/N",
+     "C/C"
+    ],
+    "B": [
+     "N/N",
+     "N/C",
+     "C/N",
+     "C/C"
+    ],
+    "C": [
+     "N/N",
+     "NB(10) nominal",
+     "nominal without the trend",
+     "nominal without the periodic term",
+     "N/C",
+     "C/N",
+     "C/C"
+    ],
+    "D": [
+     "fixed last week x N",
+     "fixed last week x NB(10)",
+     "N/N",
+     "NB(10) nominal",
+     "nominal without the trend",
+     "nominal without the periodic term",
+     "N/C",
+     "C/N",
+     "C/C"
+    ]
+   },
+   "deployment_start_weeks": [
+    16,
+    32,
+    48,
+    64,
+    80,
+    96,
+    112,
+    128,
+    144,
+    160,
+    176,
+    192,
+    208,
+    224,
+    240,
+    256
+   ],
+   "deployment_windows": 2593,
+   "policies": {
+    "keep": {
+     "mean_pct_S": 81.64414847571935,
+     "interval95": [
+      69.9553357088523,
+      94.48237904543517
+     ]
+    },
+    "total_loss": {
+     "mean_pct_S": 79.92819001738057,
+     "interval95": [
+      70.04706448021378,
+      92.26153592091474
+     ]
+    },
+    "daf": {
+     "mean_pct_S": 66.36964325642016,
+     "interval95": [
+      59.32065343173271,
+      74.63166088478776
+     ]
+    },
+    "same_menu": {
+     "mean_pct_S": 66.36964325642016,
+     "interval95": [
+      59.317817046992005,
+      74.60966579985839
+     ]
+    },
+    "daf_A": {
+     "mean_pct_S": 84.02421585663633,
+     "interval95": [
+      70.3772824165757,
+      93.97285444411031
+     ]
+    },
+    "daf_B": {
+     "mean_pct_S": 75.852788678826,
+     "interval95": [
+      65.83302955487716,
+      89.04478015176142
+     ]
+    },
+    "daf_C": {
+     "mean_pct_S": 66.36964325642016,
+     "interval95": [
+      59.26017485462195,
+      74.49244206388434
+     ]
+    },
+    "daf_D": {
+     "mean_pct_S": 66.36964325642016,
+     "interval95": [
+      59.32065343173271,
+      74.63166088478776
+     ]
+    },
+    "oracle": {
+     "mean_pct_S": 66.36964325642016,
+     "interval95": [
+      59.19798093118636,
+      74.29194358206776
+     ]
+    }
+   },
+   "differences": {
+    "daf_minus_total_loss": {
+     "mean_pct_S": -13.558546760960411,
+     "interval95": [
+      -20.127512555670666,
+      -8.656994503280698
+     ]
+    },
+    "daf_minus_keep": {
+     "mean_pct_S": -15.274505219299186,
+     "interval95": [
+      -21.15064062397019,
+      -9.558995309867719
+     ]
+    },
+    "daf_minus_same_menu": {
+     "mean_pct_S": 0.0,
+     "interval95": [
+      0.0,
+      0.0
+     ]
+    },
+    "daf_minus_oracle": {
+     "mean_pct_S": 0.0,
+     "interval95": [
+      0.0,
+      1.6375233084297924
+     ]
+    },
+    "daf_A_minus_total_loss": {
+     "mean_pct_S": 4.096025839255759,
+     "interval95": [
+      -3.6975573048341324,
+      5.4399017829069845
+     ]
+    },
+    "daf_B_minus_total_loss": {
+     "mean_pct_S": -4.07540133855457,
+     "interval95": [
+      -8.65862453404543,
+      1.5618103915199877
+     ]
+    },
+    "daf_C_minus_total_loss": {
+     "mean_pct_S": -13.558546760960411,
+     "interval95": [
+      -20.157616874953355,
+      -8.89042209191999
+     ]
+    },
+    "daf_D_minus_total_loss": {
+     "mean_pct_S": -13.558546760960411,
+     "interval95": [
+      -20.127512555670666,
+      -8.656994503280698
+     ]
+    }
+   },
+   "models": {
+    "keep": {
+     "point_window_mean": 1.0,
+     "interval95": [
+      1.0,
+      1.0
+     ]
+    },
+    "total_loss": {
+     "point_window_mean": 5.753181642884689,
+     "interval95": [
+      1.6755542339576543,
+      6.0
+     ]
+    },
+    "daf": {
+     "point_window_mean": 1.0,
+     "interval95": [
+      1.0,
+      1.0
+     ]
+    },
+    "same_menu": {
+     "point_window_mean": 1.0,
+     "interval95": [
+      1.0,
+      1.0
+     ]
+    },
+    "daf_A": {
+     "point_window_mean": 3.0574623987659084,
+     "interval95": [
+      1.0,
+      6.0
+     ]
+    },
+    "daf_B": {
+     "point_window_mean": 6.0,
+     "interval95": [
+      3.6252782682680933,
+      6.0
+     ]
+    },
+    "daf_C": {
+     "point_window_mean": 1.0,
+     "interval95": [
+      1.0,
+      1.0
+     ]
+    },
+    "daf_D": {
+     "point_window_mean": 1.0,
+     "interval95": [
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "oracle_system": "nominal without the periodic term",
+   "choice_share_point_windows": {
+    "total_loss": {
+     "N/N": 0.04936367142306209,
+     "C/C": 0.9506363285769379
+    },
+    "daf": {
+     "nominal without the periodic term": 1.0
+    }
+   }
+  },
+  "m5_TX_1:c9": {
+   "source": "M5 TX_1",
+   "key": "m5_TX_1:c9",
+   "cost_ratio": "9:1",
+   "S": 18.668026706231455,
+   "n": 2696,
+   "clusters": 309,
+   "reading_level": 0.95,
+   "seed": 20261135,
+   "menu": [
+    "fixed last week x N",
+    "fixed last week x NB(10)",
+    "N/N",
+    "NB(10) nominal",
+    "nominal without the trend",
+    "nominal without the periodic term",
+    "N/C",
+    "C/N",
+    "C/C"
+   ],
+   "nested_menus": {
+    "A": [
+     "N/N",
+     "C/C"
+    ],
+    "B": [
+     "N/N",
+     "N/C",
+     "C/N",
+     "C/C"
+    ],
+    "C": [
+     "N/N",
+     "NB(10) nominal",
+     "nominal without the trend",
+     "nominal without the periodic term",
+     "N/C",
+     "C/N",
+     "C/C"
+    ],
+    "D": [
+     "fixed last week x N",
+     "fixed last week x NB(10)",
+     "N/N",
+     "NB(10) nominal",
+     "nominal without the trend",
+     "nominal without the periodic term",
+     "N/C",
+     "C/N",
+     "C/C"
+    ]
+   },
+   "deployment_start_weeks": [
+    16,
+    32,
+    48,
+    64,
+    80,
+    96,
+    112,
+    128,
+    144,
+    160,
+    176,
+    192,
+    208,
+    224,
+    240,
+    256
+   ],
+   "deployment_windows": 2593,
+   "policies": {
+    "keep": {
+     "mean_pct_S": 81.3718190917722,
+     "interval95": [
+      67.83891322648306,
+      96.46636410163094
+     ]
+    },
+    "total_loss": {
+     "mean_pct_S": 75.7361765905065,
+     "interval95": [
+      66.8301432404936,
+      87.94855648069955
+     ]
+    },
+    "daf": {
+     "mean_pct_S": 63.01466393552331,
+     "interval95": [
+      55.279196586873496,
+      74.23721391277644
+     ]
+    },
+    "same_menu": {
+     "mean_pct_S": 63.01466393552331,
+     "interval95": [
+      55.06363417754816,
+      73.47011058258524
+     ]
+    },
+    "daf_A": {
+     "mean_pct_S": 80.60538823841092,
+     "interval95": [
+      67.9345889376621,
+      92.34956831530297
+     ]
+    },
+    "daf_B": {
+     "mean_pct_S": 74.17439296478918,
+     "interval95": [
+      63.45767858533478,
+      88.5120466024351
+     ]
+    },
+    "daf_C": {
+     "mean_pct_S": 63.01466393552331,
+     "interval95": [
+      55.279196586873496,
+      74.22718971082077
+     ]
+    },
+    "daf_D": {
+     "mean_pct_S": 63.01466393552331,
+     "interval95": [
+      55.279196586873496,
+      74.23721391277644
+     ]
+    },
+    "oracle": {
+     "mean_pct_S": 63.01466393552331,
+     "interval95": [
+      54.97005894636451,
+      72.30901596487392
+     ]
+    }
+   },
+   "differences": {
+    "daf_minus_total_loss": {
+     "mean_pct_S": -12.721512654983194,
+     "interval95": [
+      -19.779574946274188,
+      -5.9129643652933455
+     ]
+    },
+    "daf_minus_keep": {
+     "mean_pct_S": -18.357155156248886,
+     "interval95": [
+      -26.243245450030525,
+      -8.719662849154828
+     ]
+    },
+    "daf_minus_same_menu": {
+     "mean_pct_S": 0.0,
+     "interval95": [
+      0.0,
+      3.122738517625675
+     ]
+    },
+    "daf_minus_oracle": {
+     "mean_pct_S": 0.0,
+     "interval95": [
+      0.0,
+      4.40772561506111
+     ]
+    },
+    "daf_A_minus_total_loss": {
+     "mean_pct_S": 4.869211647904422,
+     "interval95": [
+      -2.657943958749971,
+      8.717939207930405
+     ]
+    },
+    "daf_B_minus_total_loss": {
+     "mean_pct_S": -1.5617836257173252,
+     "interval95": [
+      -8.076852650897617,
+      4.628368315116431
+     ]
+    },
+    "daf_C_minus_total_loss": {
+     "mean_pct_S": -12.721512654983194,
+     "interval95": [
+      -19.77231411106222,
+      -5.913754567597047
+     ]
+    },
+    "daf_D_minus_total_loss": {
+     "mean_pct_S": -12.721512654983194,
+     "interval95": [
+      -19.779574946274188,
+      -5.9129643652933455
+     ]
+    }
+   },
+   "models": {
+    "keep": {
+     "point_window_mean": 1.0,
+     "interval95": [
+      1.0,
+      1.0
+     ]
+    },
+    "total_loss": {
+     "point_window_mean": 5.753181642884689,
+     "interval95": [
+      2.5301511785162316,
+      6.0
+     ]
+    },
+    "daf": {
+     "point_window_mean": 1.0,
+     "interval95": [
+      1.0,
+      1.805250721946316
+     ]
+    },
+    "same_menu": {
+     "point_window_mean": 1.0,
+     "interval95": [
+      1.0,
+      1.6459302896190375
+     ]
+    },
+    "daf_A": {
+     "point_window_mean": 3.277284998071732,
+     "interval95": [
+      1.0,
+      5.562668582389853
+     ]
+    },
+    "daf_B": {
+     "point_window_mean": 5.720401079830312,
+     "interval95": [
+      3.2457973441787433,
+      6.0
+     ]
+    },
+    "daf_C": {
+     "point_window_mean": 1.0,
+     "interval95": [
+      1.0,
+      1.8055449544626379
+     ]
+    },
+    "daf_D": {
+     "point_window_mean": 1.0,
+     "interval95": [
+      1.0,
+      1.805250721946316
+     ]
+    }
+   },
+   "oracle_system": "nominal without the periodic term",
+   "choice_share_point_windows": {
+    "total_loss": {
+     "N/N": 0.04936367142306209,
+     "C/C": 0.9506363285769379
+    },
+    "daf": {
+     "nominal without the periodic term": 1.0
+    }
+   }
+  },
+  "m5_WI_1:ref": {
+   "source": "M5 WI_1",
+   "key": "m5_WI_1:ref",
+   "cost_ratio": "4:1",
+   "S": 12.140376266280752,
+   "n": 2764,
+   "clusters": 321,
+   "reading_level": 0.95,
+   "seed": 20261136,
+   "menu": [
+    "fixed last week x N",
+    "fixed last week x NB(10)",
+    "N/N",
+    "NB(10) nominal",
+    "nominal without the trend",
+    "nominal without the periodic term",
+    "dispersion-only class",
+    "curvature-only class",
+    "fixed last week x C",
+    "N/C",
+    "C/N",
+    "C/C"
+   ],
+   "nested_menus": {
+    "A": [
+     "N/N",
+     "C/C"
+    ],
+    "B": [
+     "N/N",
+     "N/C",
+     "C/N",
+     "C/C"
+    ],
+    "C": [
+     "N/N",
+     "NB(10) nominal",
+     "nominal without the trend",
+     "nominal without the periodic term",
+     "dispersion-only class",
+     "curvature-only class",
+     "N/C",
+     "C/N",
+     "C/C"
+    ],
+    "D": [
+     "fixed last week x N",
+     "fixed last week x NB(10)",
+     "N/N",
+     "NB(10) nominal",
+     "nominal without the trend",
+     "nominal without the periodic term",
+     "dispersion-only class",
+     "curvature-only class",
+     "fixed last week x C",
+     "N/C",
+     "C/N",
+     "C/C"
+    ]
+   },
+   "deployment_start_weeks": [
+    16,
+    32,
+    48,
+    64,
+    80,
+    96,
+    112,
+    128,
+    144,
+    160,
+    176,
+    192,
+    208,
+    224,
+    240,
+    256
+   ],
+   "deployment_windows": 2672,
+   "policies": {
+    "keep": {
+     "mean_pct_S": 83.5165346979185,
+     "interval95": [
+      70.11416023346196,
+      98.36476085095146
+     ]
+    },
+    "total_loss": {
+     "mean_pct_S": 81.95052260480827,
+     "interval95": [
+      70.33618759914476,
+      94.02037605741569
+     ]
+    },
+    "daf": {
+     "mean_pct_S": 66.3119805805007,
+     "interval95": [
+      58.43158173480668,
+      75.10955877465233
+     ]
+    },
+    "same_menu": {
+     "mean_pct_S": 65.59371125433006,
+     "interval95": [
+      58.207334603602604,
+      74.86289919454006
+     ]
+    },
+    "daf_A": {
+     "mean_pct_S": 83.5165346979185,
+     "interval95": [
+      70.15265989825922,
+      96.14235842957748
+     ]
+    },
+    "daf_B": {
+     "mean_pct_S": 78.04474047494475,
+     "interval95": [
+      65.39476244964288,
+      92.24070497566788
+     ]
+    },
+    "daf_C": {
+     "mean_pct_S": 66.3119805805007,
+     "interval95": [
+      58.417479205104044,
+      75.09635256180623
+     ]
+    },
+    "daf_D": {
+     "mean_pct_S": 66.3119805805007,
+     "interval95": [
+      58.43158173480668,
+      75.10955877465233
+     ]
+    },
+    "oracle": {
+     "mean_pct_S": 64.87544192815942,
+     "interval95": [
+      57.72158673710805,
+      72.96984860299345
+     ]
+    }
+   },
+   "differences": {
+    "daf_minus_total_loss": {
+     "mean_pct_S": -15.638542024307569,
+     "interval95": [
+      -21.59407908935992,
+      -9.325689319838038
+     ]
+    },
+    "daf_minus_keep": {
+     "mean_pct_S": -17.2045541174178,
+     "interval95": [
+      -26.66797966754661,
+      -8.89844538684937
+     ]
+    },
+    "daf_minus_same_menu": {
+     "mean_pct_S": 0.7182693261706419,
+     "interval95": [
+      -0.3359350410511369,
+      1.2205702465272457
+     ]
+    },
+    "daf_minus_oracle": {
+     "mean_pct_S": 1.4365386523412838,
+     "interval95": [
+      0.0,
+      3.529223475738535
+     ]
+    },
+    "daf_A_minus_total_loss": {
+     "mean_pct_S": 1.5660120931102313,
+     "interval95": [
+      -3.0177376899196915,
+      5.3481043056878645
+     ]
+    },
+    "daf_B_minus_total_loss": {
+     "mean_pct_S": -3.9057821298635247,
+     "interval95": [
+      -8.922984488550398,
+      1.9494178885047757
+     ]
+    },
+    "daf_C_minus_total_loss": {
+     "mean_pct_S": -15.638542024307569,
+     "interval95": [
+      -21.594536010255432,
+      -9.329272968871226
+     ]
+    },
+    "daf_D_minus_total_loss": {
+     "mean_pct_S": -15.638542024307569,
+     "interval95": [
+      -21.59407908935992,
+      -9.325689319838038
+     ]
+    }
+   },
+   "models": {
+    "keep": {
+     "point_window_mean": 1.0,
+     "interval95": [
+      1.0,
+      1.0
+     ]
+    },
+    "total_loss": {
+     "point_window_mean": 4.965194610778443,
+     "interval95": [
+      1.0,
+      5.818188554683553
+     ]
+    },
+    "daf": {
+     "point_window_mean": 1.0,
+     "interval95": [
+      1.0,
+      1.152051556808382
+     ]
+    },
+    "same_menu": {
+     "point_window_mean": 1.0,
+     "interval95": [
+      1.0,
+      1.1471966421724353
+     ]
+    },
+    "daf_A": {
+     "point_window_mean": 1.0,
+     "interval95": [
+      1.0,
+      5.0771706127347755
+     ]
+    },
+    "daf_B": {
+     "point_window_mean": 5.483532934131737,
+     "interval95": [
+      4.985772855030106,
+      6.0
+     ]
+    },
+    "daf_C": {
+     "point_window_mean": 1.0,
+     "interval95": [
+      1.0,
+      1.1560673263416312
+     ]
+    },
+    "daf_D": {
+     "point_window_mean": 1.0,
+     "interval95": [
+      1.0,
+      1.152051556808382
+     ]
+    }
+   },
+   "oracle_system": "nominal without the periodic term",
+   "choice_share_point_windows": {
+    "total_loss": {
+     "N/N": 0.20696107784431136,
+     "C/C": 0.7930389221556886
+    },
+    "daf": {
+     "N/N": 0.0344311377245509,
+     "nominal without the trend": 0.10553892215568862,
+     "nominal without the periodic term": 0.8600299401197605
+    }
+   }
+  },
+  "m5_WI_1:c2": {
+   "source": "M5 WI_1",
+   "key": "m5_WI_1:c2",
+   "cost_ratio": "2:1",
+   "S": 8.704775687409551,
+   "n": 2764,
+   "clusters": 321,
+   "reading_level": 0.95,
+   "seed": 20261136,
+   "menu": [
+    "fixed last week x N",
+    "fixed last week x NB(10)",
+    "N/N",
+    "NB(10) nominal",
+    "nominal without the trend",
+    "nominal without the periodic term",
+    "N/C",
+    "C/N",
+    "C/C"
+   ],
+   "nested_menus": {
+    "A": [
+     "N/N",
+     "C/C"
+    ],
+    "B": [
+     "N/N",
+     "N/C",
+     "C/N",
+     "C/C"
+    ],
+    "C": [
+     "N/N",
+     "NB(10) nominal",
+     "nominal without the trend",
+     "nominal without the periodic term",
+     "N/C",
+     "C/N",
+     "C/C"
+    ],
+    "D": [
+     "fixed last week x N",
+     "fixed last week x NB(10)",
+     "N/N",
+     "NB(10) nominal",
+     "nominal without the trend",
+     "nominal without the periodic term",
+     "N/C",
+     "C/N",
+     "C/C"
+    ]
+   },
+   "deployment_start_weeks": [
+    16,
+    32,
+    48,
+    64,
+    80,
+    96,
+    112,
+    128,
+    144,
+    160,
+    176,
+    192,
+    208,
+    224,
+    240,
+    256
+   ],
+   "deployment_windows": 2672,
+   "policies": {
+    "keep": {
+     "mean_pct_S": 82.85337678757199,
+     "interval95": [
+      70.22167006488161,
+      96.83200085660651
+     ]
+    },
+    "total_loss": {
+     "mean_pct_S": 81.31849766800563,
+     "interval95": [
+      70.23245887245432,
+      93.89694609351237
+     ]
+    },
+    "daf": {
+     "mean_pct_S": 66.49853037068009,
+     "interval95": [
+      59.37149834037693,
+      75.85242755745064
+     ]
+    },
+    "same_menu": {
+     "mean_pct_S": 66.49853037068009,
+     "interval95": [
+      59.25246835026285,
+      75.63969596197208
+     ]
+    },
+    "daf_A": {
+     "mean_pct_S": 82.85337678757199,
+     "interval95": [
+      70.24494491301918,
+      95.5421277776543
+     ]
+    },
+    "daf_B": {
+     "mean_pct_S": 77.27277987665568,
+     "interval95": [
+      65.13156514887413,
+      91.7441616179762
+     ]
+    },
+    "daf_C": {
+     "mean_pct_S": 66.5802186151388,
+     "interval95": [
+      59.3715377195643,
+      75.93686877686113
+     ]
+    },
+    "daf_D": {
+     "mean_pct_S": 66.49853037068009,
+     "interval95": [
+      59.37149834037693,
+      75.85242755745064
+     ]
+    },
+    "oracle": {
+     "mean_pct_S": 65.9482095659056,
+     "interval95": [
+      58.52671010001917,
+      74.03573016189617
+     ]
+    }
+   },
+   "differences": {
+    "daf_minus_total_loss": {
+     "mean_pct_S": -14.819967297325547,
+     "interval95": [
+      -20.42084999445332,
+      -8.809443301883926
+     ]
+    },
+    "daf_minus_keep": {
+     "mean_pct_S": -16.354846416891903,
+     "interval95": [
+      -24.216335435842467,
+      -8.037914305350407
+     ]
+    },
+    "daf_minus_same_menu": {
+     "mean_pct_S": 0.0,
+     "interval95": [
+      -0.37252399445169193,
+      1.1251833022791202
+     ]
+    },
+    "daf_minus_oracle": {
+     "mean_pct_S": 0.5503208047744863,
+     "interval95": [
+      0.0,
+      3.0124230028080317
+     ]
+    },
+    "daf_A_minus_total_loss": {
+     "mean_pct_S": 1.5348791195663551,
+     "interval95": [
+      -2.6643811509348847,
+      4.172227709640495
+     ]
+    },
+    "daf_B_minus_total_loss": {
+     "mean_pct_S": -4.045717791349958,
+     "interval95": [
+      -8.443141745852788,
+      1.3389828978398248
+     ]
+    },
+    "daf_C_minus_total_loss": {
+     "mean_pct_S": -14.73827905286683,
+     "interval95": [
+      -20.46817496082217,
+      -8.745791415327721
+     ]
+    },
+    "daf_D_minus_total_loss": {
+     "mean_pct_S": -14.819967297325547,
+     "interval95": [
+      -20.42084999445332,
+      -8.809443301883926
+     ]
+    }
+   },
+   "models": {
+    "keep": {
+     "point_window_mean": 1.0,
+     "interval95": [
+      1.0,
+      1.0
+     ]
+    },
+    "total_loss": {
+     "point_window_mean": 5.438622754491018,
+     "interval95": [
+      1.132322064534803,
+      6.0
+     ]
+    },
+    "daf": {
+     "point_window_mean": 1.0,
+     "interval95": [
+      1.0,
+      1.197455515151354
+     ]
+    },
+    "same_menu": {
+     "point_window_mean": 1.0,
+     "interval95": [
+      1.0,
+      1.202016585202066
+     ]
+    },
+    "daf_A": {
+     "point_window_mean": 1.0,
+     "interval95": [
+      1.0,
+      5.338614950097949
+     ]
+    },
+    "daf_B": {
+     "point_window_mean": 5.483532934131737,
+     "interval95": [
+      5.236363433792942,
+      6.0
+     ]
+    },
+    "daf_C": {
+     "point_window_mean": 1.0,
+     "interval95": [
+      1.0,
+      1.2717203763514335
+     ]
+    },
+    "daf_D": {
+     "point_window_mean": 1.0,
+     "interval95": [
+      1.0,
+      1.197455515151354
+     ]
+    }
+   },
+   "oracle_system": "nominal without the periodic term",
+   "choice_share_point_windows": {
+    "total_loss": {
+     "N/N": 0.1122754491017964,
+     "C/C": 0.8877245508982036
+    },
+    "daf": {
+     "fixed last week x NB(10)": 0.19498502994011976,
+     "nominal without the trend": 0.03817365269461078,
+     "nominal without the periodic term": 0.7668413173652695
+    }
+   }
+  },
+  "m5_WI_1:c9": {
+   "source": "M5 WI_1",
+   "key": "m5_WI_1:c9",
+   "cost_ratio": "9:1",
+   "S": 17.349493487698986,
+   "n": 2764,
+   "clusters": 321,
+   "reading_level": 0.95,
+   "seed": 20261136,
+   "menu": [
+    "fixed last week x N",
+    "fixed last week x NB(10)",
+    "N/N",
+    "NB(10) nominal",
+    "nominal without the trend",
+    "nominal without the periodic term",
+    "N/C",
+    "C/N",
+    "C/C"
+   ],
+   "nested_menus": {
+    "A": [
+     "N/N",
+     "C/C"
+    ],
+    "B": [
+     "N/N",
+     "N/C",
+     "C/N",
+     "C/C"
+    ],
+    "C": [
+     "N/N",
+     "NB(10) nominal",
+     "nominal without the trend",
+     "nominal without the periodic term",
+     "N/C",
+     "C/N",
+     "C/C"
+    ],
+    "D": [
+     "fixed last week x N",
+     "fixed last week x NB(10)",
+     "N/N",
+     "NB(10) nominal",
+     "nominal without the trend",
+     "nominal without the periodic term",
+     "N/C",
+     "C/N",
+     "C/C"
+    ]
+   },
+   "deployment_start_weeks": [
+    16,
+    32,
+    48,
+    64,
+    80,
+    96,
+    112,
+    128,
+    144,
+    160,
+    176,
+    192,
+    208,
+    224,
+    240,
+    256
+   ],
+   "deployment_windows": 2672,
+   "policies": {
+    "keep": {
+     "mean_pct_S": 85.50656017905384,
+     "interval95": [
+      69.86264674252293,
+      103.08809668459419
+     ]
+    },
+    "total_loss": {
+     "mean_pct_S": 78.81297920487174,
+     "interval95": [
+      68.71098900334545,
+      91.01130939968789
+     ]
+    },
+    "daf": {
+     "mean_pct_S": 65.16480426976052,
+     "interval95": [
+      56.70492153933656,
+      74.66779145252623
+     ]
+    },
+    "same_menu": {
+     "mean_pct_S": 64.53060742592889,
+     "interval95": [
+      56.37863221448696,
+      74.02161135254278
+     ]
+    },
+    "daf_A": {
+     "mean_pct_S": 83.37099937839632,
+     "interval95": [
+      69.79211317666712,
+      96.35061513822573
+     ]
+    },
+    "daf_B": {
+     "mean_pct_S": 77.89835518519621,
+     "interval95": [
+      64.31232476461295,
+      91.83691657085042
+     ]
+    },
+    "daf_C": {
+     "mean_pct_S": 65.16480426976052,
+     "interval95": [
+      56.70407180714324,
+      74.66779145252623
+     ]
+    },
+    "daf_D": {
+     "mean_pct_S": 65.16480426976052,
+     "interval95": [
+      56.70492153933656,
+      74.66779145252623
+     ]
+    },
+    "oracle": {
+     "mean_pct_S": 63.01845780849362,
+     "interval95": [
+      55.457166532901645,
+      71.3742781855288
+     ]
+    }
+   },
+   "differences": {
+    "daf_minus_total_loss": {
+     "mean_pct_S": -13.648174935111214,
+     "interval95": [
+      -20.526532557360763,
+      -8.067220482768015
+     ]
+    },
+    "daf_minus_keep": {
+     "mean_pct_S": -20.341755909293312,
+     "interval95": [
+      -32.710752969493086,
+      -9.247856247000593
+     ]
+    },
+    "daf_minus_same_menu": {
+     "mean_pct_S": 0.6341968438316314,
+     "interval95": [
+      -0.6814203952705531,
+      2.324272128103375
+     ]
+    },
+    "daf_minus_oracle": {
+     "mean_pct_S": 2.1463464612669014,
+     "interval95": [
+      0.0,
+      5.147144666318623
+     ]
+    },
+    "daf_A_minus_total_loss": {
+     "mean_pct_S": 4.558020173524582,
+     "interval95": [
+      -2.2182335378231315,
+      8.860599438535596
+     ]
+    },
+    "daf_B_minus_total_loss": {
+     "mean_pct_S": -0.9146240196755286,
+     "interval95": [
+      -8.6535223017131,
+      4.713180986188109
+     ]
+    },
+    "daf_C_minus_total_loss": {
+     "mean_pct_S": -13.648174935111214,
+     "interval95": [
+      -20.531123869163935,
+      -8.11963618418565
+     ]
+    },
+    "daf_D_minus_total_loss": {
+     "mean_pct_S": -13.648174935111214,
+     "interval95": [
+      -20.526532557360763,
+      -8.067220482768015
+     ]
+    }
+   },
+   "models": {
+    "keep": {
+     "point_window_mean": 1.0,
+     "interval95": [
+      1.0,
+      1.0
+     ]
+    },
+    "total_loss": {
+     "point_window_mean": 4.811751497005988,
+     "interval95": [
+      1.4507427827271269,
+      5.617422350300134
+     ]
+    },
+    "daf": {
+     "point_window_mean": 1.0,
+     "interval95": [
+      1.0,
+      1.29974169469666
+     ]
+    },
+    "same_menu": {
+     "point_window_mean": 1.0,
+     "interval95": [
+      1.0,
+      1.2183584599795505
+     ]
+    },
+    "daf_A": {
+     "point_window_mean": 3.123877245508982,
+     "interval95": [
+      1.0,
+      4.897721556482126
+     ]
+    },
+    "daf_B": {
+     "point_window_mean": 5.285179640718563,
+     "interval95": [
+      3.8920719935035932,
+      5.841963827586956
+     ]
+    },
+    "daf_C": {
+     "point_window_mean": 1.0,
+     "interval95": [
+      1.0,
+      1.3064494328166036
+     ]
+    },
+    "daf_D": {
+     "point_window_mean": 1.0,
+     "interval95": [
+      1.0,
+      1.29974169469666
+     ]
+    }
+   },
+   "oracle_system": "nominal without the periodic term",
+   "choice_share_point_windows": {
+    "total_loss": {
+     "N/N": 0.2376497005988024,
+     "C/C": 0.7623502994011976
+    },
+    "daf": {
+     "N/N": 0.0344311377245509,
+     "nominal without the trend": 0.10553892215568862,
+     "nominal without the periodic term": 0.8600299401197605
+    }
+   }
+  },
+  "retail:ref": {
+   "source": "gift retail",
+   "key": "retail:ref",
+   "cost_ratio": "4:1",
+   "S": 60.42927155268434,
+   "n": 4489,
+   "clusters": 1842,
+   "reading_level": 0.9875,
+   "seed": 20261131,
+   "menu": [
+    "fixed last week x N",
+    "fixed last week x NB(10)",
+    "N/N",
+    "NB(10) nominal",
+    "nominal without the trend",
+    "nominal without the periodic term",
+    "dispersion-only class",
+    "curvature-only class",
+    "fixed last week x C",
+    "N/C",
+    "C/N",
+    "C/C"
+   ],
+   "nested_menus": {
+    "A": [
+     "N/N",
+     "C/C"
+    ],
+    "B": [
+     "N/N",
+     "N/C",
+     "C/N",
+     "C/C"
+    ],
+    "C": [
+     "N/N",
+     "NB(10) nominal",
+     "nominal without the trend",
+     "nominal without the periodic term",
+     "dispersion-only class",
+     "curvature-only class",
+     "N/C",
+     "C/N",
+     "C/C"
+    ],
+    "D": [
+     "fixed last week x N",
+     "fixed last week x NB(10)",
+     "N/N",
+     "NB(10) nominal",
+     "nominal without the trend",
+     "nominal without the periodic term",
+     "dispersion-only class",
+     "curvature-only class",
+     "fixed last week x C",
+     "N/C",
+     "C/N",
+     "C/C"
+    ]
+   },
+   "deployment_start_weeks": [
+    16,
+    32,
+    48,
+    64,
+    80
+   ],
+   "deployment_windows": 3877,
+   "policies": {
+    "keep": {
+     "mean_pct_S": 82.11519579090263,
+     "interval95": [
+      77.5268798654122,
+      86.81305851591061
+     ]
+    },
+    "total_loss": {
+     "mean_pct_S": 73.45392346960087,
+     "interval95": [
+      69.59576666402431,
+      77.37958911620164
+     ]
+    },
+    "daf": {
+     "mean_pct_S": 73.9964267773268,
+     "interval95": [
+      70.05453812246363,
+      78.70871774377028
+     ]
+    },
+    "same_menu": {
+     "mean_pct_S": 73.53715568439752,
+     "interval95": [
+      70.03010631085439,
+      78.64759503118441
+     ]
+    },
+    "daf_A": {
+     "mean_pct_S": 73.45392346960087,
+     "interval95": [
+      69.91439625928506,
+      78.47545559652299
+     ]
+    },
+    "daf_B": {
+     "mean_pct_S": 74.93289590175691,
+     "interval95": [
+      70.46777959837124,
+      78.69826487866395
+     ]
+    },
+    "daf_C": {
+     "mean_pct_S": 74.06301254916411,
+     "interval95": [
+      70.22577328680097,
+      79.3424330174664
+     ]
+    },
+    "daf_D": {
+     "mean_pct_S": 73.9964267773268,
+     "interval95": [
+      70.05453812246363,
+      78.70871774377028
+     ]
+    },
+    "oracle": {
+     "mean_pct_S": 72.64379657891337,
+     "interval95": [
+      68.63246615091782,
+      76.40423008866097
+     ]
+    }
+   },
+   "differences": {
+    "daf_minus_total_loss": {
+     "mean_pct_S": 0.5425033077259371,
+     "interval95": [
+      -0.8843549937949833,
+      3.037938925452766
+     ]
+    },
+    "daf_minus_keep": {
+     "mean_pct_S": -8.118769013575829,
+     "interval95": [
+      -10.993702521198474,
+      -4.3244189793855785
+     ]
+    },
+    "daf_minus_same_menu": {
+     "mean_pct_S": 0.4592710929292849,
+     "interval95": [
+      -0.8406994674553872,
+      0.8440471414492535
+     ]
+    },
+    "daf_minus_oracle": {
+     "mean_pct_S": 1.3526301984134363,
+     "interval95": [
+      0.393733233621239,
+      3.8932598391462685
+     ]
+    },
+    "daf_A_minus_total_loss": {
+     "mean_pct_S": 0.0,
+     "interval95": [
+      0.0,
+      2.641123364446399
+     ]
+    },
+    "daf_B_minus_total_loss": {
+     "mean_pct_S": 1.4789724321560414,
+     "interval95": [
+      0.0,
+      2.402457990915157
+     ]
+    },
+    "daf_C_minus_total_loss": {
+     "mean_pct_S": 0.6090890795632475,
+     "interval95": [
+      -0.7692236259764079,
+      3.6422967110340942
+     ]
+    },
+    "daf_D_minus_total_loss": {
+     "mean_pct_S": 0.5425033077259371,
+     "interval95": [
+      -0.8843549937949833,
+      3.037938925452766
+     ]
+    }
+   },
+   "models": {
+    "keep": {
+     "point_window_mean": 1.0,
+     "interval95": [
+      1.0,
+      1.0
+     ]
+    },
+    "total_loss": {
+     "point_window_mean": 6.0,
+     "interval95": [
+      5.027956380609045,
+      6.0
+     ]
+    },
+    "daf": {
+     "point_window_mean": 1.9943255094144958,
+     "interval95": [
+      1.0,
+      6.0
+     ]
+    },
+    "same_menu": {
+     "point_window_mean": 5.068867681196802,
+     "interval95": [
+      1.9674352105971742,
+      6.0
+     ]
+    },
+    "daf_A": {
+     "point_window_mean": 6.0,
+     "interval95": [
+      4.056057636877035,
+      6.0
+     ]
+    },
+    "daf_B": {
+     "point_window_mean": 6.0,
+     "interval95": [
+      6.0,
+      6.0
+     ]
+    },
+    "daf_C": {
+     "point_window_mean": 3.993293783853495,
+     "interval95": [
+      1.0,
+      6.0
+     ]
+    },
+    "daf_D": {
+     "point_window_mean": 1.9943255094144958,
+     "interval95": [
+      1.0,
+      6.0
+     ]
+    }
+   },
+   "oracle_system": "fixed last week x C",
+   "choice_share_point_windows": {
+    "total_loss": {
+     "C/C": 1.0
+    },
+    "daf": {
+     "fixed last week x NB(10)": 0.8011348981171008,
+     "N/C": 0.19886510188289916
+    }
+   }
+  },
+  "grocery:ref": {
+   "source": "grocery",
+   "key": "grocery:ref",
+   "cost_ratio": "4:1",
+   "S": 30.542973286875725,
+   "n": 1722,
+   "clusters": 117,
+   "reading_level": 0.95,
+   "seed": 20261133,
+   "menu": [
+    "fixed last week x N",
+    "fixed last week x NB(10)",
+    "N/N",
+    "NB(10) nominal",
+    "nominal without the trend",
+    "nominal without the periodic term",
+    "dispersion-only class",
+    "curvature-only class",
+    "fixed last week x C",
+    "N/C",
+    "C/N",
+    "C/C"
+   ],
+   "nested_menus": {
+    "A": [
+     "N/N",
+     "C/C"
+    ],
+    "B": [
+     "N/N",
+     "N/C",
+     "C/N",
+     "C/C"
+    ],
+    "C": [
+     "N/N",
+     "NB(10) nominal",
+     "nominal without the trend",
+     "nominal without the periodic term",
+     "dispersion-only class",
+     "curvature-only class",
+     "N/C",
+     "C/N",
+     "C/C"
+    ],
+    "D": [
+     "fixed last week x N",
+     "fixed last week x NB(10)",
+     "N/N",
+     "NB(10) nominal",
+     "nominal without the trend",
+     "nominal without the periodic term",
+     "dispersion-only class",
+     "curvature-only class",
+     "fixed last week x C",
+     "N/C",
+     "C/N",
+     "C/C"
+    ]
+   },
+   "deployment_start_weeks": [
+    16,
+    32,
+    48,
+    64,
+    80,
+    96,
+    112,
+    128,
+    144,
+    160,
+    176,
+    192,
+    208,
+    224,
+    240
+   ],
+   "deployment_windows": 1612,
+   "policies": {
+    "keep": {
+     "mean_pct_S": 94.02608584678511,
+     "interval95": [
+      79.39844098241429,
+      110.7195315630103
+     ]
+    },
+    "total_loss": {
+     "mean_pct_S": 80.61903109509745,
+     "interval95": [
+      69.49658088170592,
+      93.93800836897522
+     ]
+    },
+    "daf": {
+     "mean_pct_S": 73.74184773057475,
+     "interval95": [
+      61.86625563103868,
+      86.41240186994229
+     ]
+    },
+    "same_menu": {
+     "mean_pct_S": 71.84077164398488,
+     "interval95": [
+      60.844418926594635,
+      85.56601773113736
+     ]
+    },
+    "daf_A": {
+     "mean_pct_S": 87.10218800577569,
+     "interval95": [
+      72.41131775222622,
+      99.82787536596217
+     ]
+    },
+    "daf_B": {
+     "mean_pct_S": 83.63109929639313,
+     "interval95": [
+      71.91745062862366,
+      98.32908889867701
+     ]
+    },
+    "daf_C": {
+     "mean_pct_S": 73.74184773057475,
+     "interval95": [
+      61.85984455545268,
+      86.48578867401339
+     ]
+    },
+    "daf_D": {
+     "mean_pct_S": 73.74184773057475,
+     "interval95": [
+      61.86625563103868,
+      86.41240186994229
+     ]
+    },
+    "oracle": {
+     "mean_pct_S": 69.71830956013189,
+     "interval95": [
+      58.887299086987596,
+      82.63946702461311
+     ]
+    }
+   },
+   "differences": {
+    "daf_minus_total_loss": {
+     "mean_pct_S": -6.877183364522708,
+     "interval95": [
+      -14.75184643421517,
+      -2.919874622870569
+     ]
+    },
+    "daf_minus_keep": {
+     "mean_pct_S": -20.28423811621036,
+     "interval95": [
+      -27.437946794861354,
+      -15.027981958081263
+     ]
+    },
+    "daf_minus_same_menu": {
+     "mean_pct_S": 1.9010760865898675,
+     "interval95": [
+      -0.7323467301668145,
+      2.9356088426330635
+     ]
+    },
+    "daf_minus_oracle": {
+     "mean_pct_S": 4.023538170442862,
+     "interval95": [
+      1.533818338633387,
+      5.461711814041679
+     ]
+    },
+    "daf_A_minus_total_loss": {
+     "mean_pct_S": 6.4831569106782325,
+     "interval95": [
+      -0.31860086045329555,
+      10.25676054662843
+     ]
+    },
+    "daf_B_minus_total_loss": {
+     "mean_pct_S": 3.0120682012956763,
+     "interval95": [
+      -1.5387619016211425,
+      8.603433116954092
+     ]
+    },
+    "daf_C_minus_total_loss": {
+     "mean_pct_S": -6.877183364522708,
+     "interval95": [
+      -14.778857303549652,
+      -2.8487384671526246
+     ]
+    },
+    "daf_D_minus_total_loss": {
+     "mean_pct_S": -6.877183364522708,
+     "interval95": [
+      -14.75184643421517,
+      -2.919874622870569
+     ]
+    }
+   },
+   "models": {
+    "keep": {
+     "point_window_mean": 1.0,
+     "interval95": [
+      1.0,
+      1.0
+     ]
+    },
+    "total_loss": {
+     "point_window_mean": 5.013647642679901,
+     "interval95": [
+      4.332305699936517,
+      5.688679245283019
+     ]
+    },
+    "daf": {
+     "point_window_mean": 1.0,
+     "interval95": [
+      1.0,
+      1.128519365161274
+     ]
+    },
+    "same_menu": {
+     "point_window_mean": 1.0,
+     "interval95": [
+      1.0,
+      1.246737550927262
+     ]
+    },
+    "daf_A": {
+     "point_window_mean": 4.343672456575683,
+     "interval95": [
+      4.309418716859014,
+      5.363640574990173
+     ]
+    },
+    "daf_B": {
+     "point_window_mean": 4.681761786600497,
+     "interval95": [
+      4.324004539219789,
+      5.372671095363496
+     ]
+    },
+    "daf_C": {
+     "point_window_mean": 1.0,
+     "interval95": [
+      1.0,
+      1.128519365161274
+     ]
+    },
+    "daf_D": {
+     "point_window_mean": 1.0,
+     "interval95": [
+      1.0,
+      1.128519365161274
+     ]
+    }
+   },
+   "oracle_system": "nominal without the periodic term",
+   "choice_share_point_windows": {
+    "total_loss": {
+     "N/N": 0.19727047146401985,
+     "C/C": 0.8027295285359801
+    },
+    "daf": {
+     "N/N": 0.12779156327543426,
+     "nominal without the periodic term": 0.8722084367245657
+    }
+   }
+  },
+  "m5:ref": {
+   "source": "M5 CA_1",
+   "key": "m5:ref",
+   "cost_ratio": "4:1",
+   "S": 14.863321228128095,
+   "n": 3029,
+   "clusters": 325,
+   "reading_level": 0.95,
+   "seed": 20261134,
+   "menu": [
+    "fixed last week x N",
+    "fixed last week x NB(10)",
+    "N/N",
+    "NB(10) nominal",
+    "nominal without the trend",
+    "nominal without the periodic term",
+    "dispersion-only class",
+    "curvature-only class",
+    "fixed last week x C",
+    "N/C",
+    "C/N",
+    "C/C"
+   ],
+   "nested_menus": {
+    "A": [
+     "N/N",
+     "C/C"
+    ],
+    "B": [
+     "N/N",
+     "N/C",
+     "C/N",
+     "C/C"
+    ],
+    "C": [
+     "N/N",
+     "NB(10) nominal",
+     "nominal without the trend",
+     "nominal without the periodic term",
+     "dispersion-only class",
+     "curvature-only class",
+     "N/C",
+     "C/N",
+     "C/C"
+    ],
+    "D": [
+     "fixed last week x N",
+     "fixed last week x NB(10)",
+     "N/N",
+     "NB(10) nominal",
+     "nominal without the trend",
+     "nominal without the periodic term",
+     "dispersion-only class",
+     "curvature-only class",
+     "fixed last week x C",
+     "N/C",
+     "C/N",
+     "C/C"
+    ]
+   },
+   "deployment_start_weeks": [
+    16,
+    32,
+    48,
+    64,
+    80,
+    96,
+    112,
+    128,
+    144,
+    160,
+    176,
+    192,
+    208,
+    224,
+    240,
+    256
+   ],
+   "deployment_windows": 2915,
+   "policies": {
+    "keep": {
+     "mean_pct_S": 74.69086867523572,
+     "interval95": [
+      64.79277942576343,
+      85.27777121868627
+     ]
+    },
+    "total_loss": {
+     "mean_pct_S": 76.11262866732326,
+     "interval95": [
+      65.75572913728152,
+      87.08301955761947
+     ]
+    },
+    "daf": {
+     "mean_pct_S": 63.92842250136519,
+     "interval95": [
+      55.91695760557635,
+      74.0765900002625
+     ]
+    },
+    "same_menu": {
+     "mean_pct_S": 63.92842250136519,
+     "interval95": [
+      55.86381087517913,
+      73.0777712622834
+     ]
+    },
+    "daf_A": {
+     "mean_pct_S": 74.69086867523572,
+     "interval95": [
+      64.88588995050715,
+      86.14348069032285
+     ]
+    },
+    "daf_B": {
+     "mean_pct_S": 74.850124258765,
+     "interval95": [
+      63.53537464536226,
+      86.97600825273933
+     ]
+    },
+    "daf_C": {
+     "mean_pct_S": 63.20831029758059,
+     "interval95": [
+      55.8559544315898,
+      73.84154188974402
+     ]
+    },
+    "daf_D": {
+     "mean_pct_S": 63.92842250136519,
+     "interval95": [
+      55.91695760557635,
+      74.0765900002625
+     ]
+    },
+    "oracle": {
+     "mean_pct_S": 63.20831029758059,
+     "interval95": [
+      55.36893270639153,
+      71.67695932577654
+     ]
+    }
+   },
+   "differences": {
+    "daf_minus_total_loss": {
+     "mean_pct_S": -12.184206165958074,
+     "interval95": [
+      -16.59946151229793,
+      -6.341986492519034
+     ]
+    },
+    "daf_minus_keep": {
+     "mean_pct_S": -10.76244617387053,
+     "interval95": [
+      -14.999820450757147,
+      -5.472352954687066
+     ]
+    },
+    "daf_minus_same_menu": {
+     "mean_pct_S": 0.0,
+     "interval95": [
+      -0.24030062653847878,
+      2.370089900188278
+     ]
+    },
+    "daf_minus_oracle": {
+     "mean_pct_S": 0.720112203784602,
+     "interval95": [
+      0.0,
+      3.6241389647008466
+     ]
+    },
+    "daf_A_minus_total_loss": {
+     "mean_pct_S": -1.4217599920875443,
+     "interval95": [
+      -3.1947940775732873,
+      2.212496546165748
+     ]
+    },
+    "daf_B_minus_total_loss": {
+     "mean_pct_S": -1.2625044085582573,
+     "interval95": [
+      -4.359417273981589,
+      2.0732057432614845
+     ]
+    },
+    "daf_C_minus_total_loss": {
+     "mean_pct_S": -12.904318369742676,
+     "interval95": [
+      -16.67604844700002,
+      -6.407437401272411
+     ]
+    },
+    "daf_D_minus_total_loss": {
+     "mean_pct_S": -12.184206165958074,
+     "interval95": [
+      -16.59946151229793,
+      -6.341986492519034
+     ]
+    }
+   },
+   "models": {
+    "keep": {
+     "point_window_mean": 1.0,
+     "interval95": [
+      1.0,
+      1.0
+     ]
+    },
+    "total_loss": {
+     "point_window_mean": 2.876500857632933,
+     "interval95": [
+      1.0,
+      6.0
+     ]
+    },
+    "daf": {
+     "point_window_mean": 1.0,
+     "interval95": [
+      1.0,
+      1.189189912868956
+     ]
+    },
+    "same_menu": {
+     "point_window_mean": 1.0,
+     "interval95": [
+      1.0,
+      1.1932054576367679
+     ]
+    },
+    "daf_A": {
+     "point_window_mean": 1.0,
+     "interval95": [
+      1.0,
+      4.558651705941215
+     ]
+    },
+    "daf_B": {
+     "point_window_mean": 2.4082332761578042,
+     "interval95": [
+      1.1735693574112571,
+      6.0
+     ]
+    },
+    "daf_C": {
+     "point_window_mean": 1.0,
+     "interval95": [
+      1.0,
+      1.2092225614981986
+     ]
+    },
+    "daf_D": {
+     "point_window_mean": 1.0,
+     "interval95": [
+      1.0,
+      1.189189912868956
+     ]
+    }
+   },
+   "oracle_system": "nominal without the periodic term",
+   "choice_share_point_windows": {
+    "total_loss": {
+     "N/N": 0.6246998284734134,
+     "C/C": 0.3753001715265866
+    },
+    "daf": {
+     "fixed last week x NB(10)": 0.05248713550600343,
+     "nominal without the periodic term": 0.9475128644939965
+    }
+   }
+  }
+ }
+}

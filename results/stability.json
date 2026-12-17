@@ -1,0 +1,3221 @@
+{
+ "description": "Readings of the rule table across settings (Section 5.6 of the main text; Supplementary Material, Section D.8 and Tables S39 and S40).",
+ "rule_table": "daf/RULE_TABLE.md",
+ "units": "% of the setting's own S",
+ "delta_pct_S": 2.0,
+ "bootstrap": {
+  "resamples": 10000,
+  "seed": 20261129,
+  "one_matrix_per_source": true
+ },
+ "checks": {
+  "compared": 53,
+  "all_equal": true
+ },
+ "cells": [
+  {
+   "source": "retail",
+   "setting": "ref",
+   "setting_name": "reference (prior 1, 4:1, seasonal term, two initial weeks)",
+   "n": 4489,
+   "S": 60.42927155268434,
+   "S_reference": 60.42927155268434,
+   "reading_level": 0.9875,
+   "contrasts": {
+    "total": {
+     "mean": -8.220682943373136,
+     "ci95": [
+      -10.606756077168274,
+      -5.8052536503658105
+     ],
+     "ci98_75": [
+      -11.22836732789929,
+      -5.1749416642489345
+     ]
+    },
+    "D_N": {
+     "mean": -5.010561550059536,
+     "ci95": [
+      -6.707773619079473,
+      -3.3739929824733297
+     ],
+     "ci98_75": [
+      -7.127673940968535,
+      -2.9173606811355843
+     ]
+    },
+    "G_C": {
+     "mean": -3.2101213933135986,
+     "ci95": [
+      -5.1190005819759055,
+      -1.2768973677534459
+     ],
+     "ci98_75": [
+      -5.658210550423564,
+      -0.7251886898885582
+     ]
+    },
+    "G_N": {
+     "mean": 0.36569136680834746,
+     "ci95": [
+      -1.6650840661072233,
+      2.4308115941263937
+     ],
+     "ci98_75": [
+      -2.2497438280234827,
+      2.9514907911745554
+     ]
+    },
+    "D_C": {
+     "mean": -8.586374310181482,
+     "ci95": [
+      -10.259822076117654,
+      -6.910859393395639
+     ],
+     "ci98_75": [
+      -10.7631210756962,
+      -6.519621971138694
+     ]
+    },
+    "I": {
+     "mean": -3.575812760121946,
+     "ci95": [
+      -5.016421015091317,
+      -2.1111981193213802
+     ],
+     "ci98_75": [
+      -5.389200630755778,
+      -1.7482701186153826
+     ]
+    }
+   },
+   "variant_means": {
+    "fixed last week x N": -1.3702367040591001,
+    "NB(10) nominal": -8.567205004663302,
+    "fixed last week x NB(10)": -8.412744639045664,
+    "dispersion-only class": -6.948504609849336,
+    "curvature-only class": -1.5143751359361812,
+    "fixed last week x C": -8.989298366553987,
+    "nominal without the trend": -5.057378892382782,
+    "nominal without the periodic term": -5.229902642046397
+   },
+   "systems_present": [
+    "C/C",
+    "C/N",
+    "N/C",
+    "N/N",
+    "NB(10) nominal",
+    "curvature-only class",
+    "dispersion-only class",
+    "fixed last week x C",
+    "fixed last week x N",
+    "fixed last week x NB(10)",
+    "nominal without the periodic term",
+    "nominal without the trend"
+   ],
+   "sign": "-",
+   "total_status": "gain",
+   "reading": "decision model",
+   "flags": [
+    "interaction"
+   ],
+   "reading_at_95": "decision model",
+   "total_status_at_95": "gain",
+   "class_minus_nb10": {
+    "mean": 0.34652206129016766,
+    "ci": [
+     -1.1504280700942484,
+     1.8467872522547049
+    ],
+    "equivalent": true,
+    "status_nb10_vs_class": "equivalent"
+   },
+   "reference_rule": {
+    "N": {
+     "status": "reference rule suffices",
+     "sufficient": true,
+     "mean": 1.3702367040591001
+    },
+    "NB(10)": {
+     "status": "reference rule suffices",
+     "sufficient": true,
+     "mean": -0.1544603656176387
+    },
+    "C": {
+     "status": "reference rule suffices",
+     "sufficient": true,
+     "mean": 0.7686154231808514
+    }
+   },
+   "recommended": "fixed last week x NB(10)",
+   "recommended_models": 1,
+   "hidden_component_gain": []
+  },
+  {
+   "source": "retail",
+   "setting": "p0.5",
+   "setting_name": "prior scale 0.5",
+   "n": 4489,
+   "S": 51.647137447092895,
+   "S_reference": 60.42927155268434,
+   "reading_level": 0.95,
+   "contrasts": {
+    "total": {
+     "mean": -2.5594796501095556,
+     "ci95": [
+      -4.611953819432783,
+      -0.5187908907414712
+     ],
+     "ci98_75": [
+      -5.222289487992746,
+      -0.04365602119349332
+     ]
+    },
+    "D_N": {
+     "mean": 0.6698469660633872,
+     "ci95": [
+      -1.4028952099367933,
+      2.681582522085464
+     ],
+     "ci98_75": [
+      -2.0081461586458436,
+      3.2487578399996275
+     ]
+    },
+    "G_C": {
+     "mean": -3.2293266161729437,
+     "ci95": [
+      -4.5028006472968185,
+      -1.9271488539949582
+     ],
+     "ci98_75": [
+      -4.814270016374337,
+      -1.568128905460808
+     ]
+    },
+    "G_N": {
+     "mean": -0.7371335898276427,
+     "ci95": [
+      -2.3480962027152614,
+      0.8128714536746589
+     ],
+     "ci98_75": [
+      -2.7849669235217545,
+      1.2312928602030908
+     ]
+    },
+    "D_C": {
+     "mean": -1.822346060281914,
+     "ci95": [
+      -3.2319991979293743,
+      -0.4420615117658552
+     ],
+     "ci98_75": [
+      -3.6101983794007464,
+      -0.0699422800862081
+     ]
+    },
+    "I": {
+     "mean": -2.4921930263453014,
+     "ci95": [
+      -3.7614029066361114,
+      -1.1723845065559375
+     ],
+     "ci98_75": [
+      -4.05062586232247,
+      -0.7785241267075522
+     ]
+    }
+   },
+   "variant_means": {
+    "fixed last week x N": -0.7371335898276427,
+    "NB(10) nominal": -0.11818291609875589,
+    "fixed last week x NB(10)": -0.11818291609875589
+   },
+   "systems_present": [
+    "C/C",
+    "C/N",
+    "N/C",
+    "N/N",
+    "NB(10) nominal",
+    "fixed last week x N",
+    "fixed last week x NB(10)"
+   ],
+   "sign": "-",
+   "total_status": "gain within margin",
+   "reading": "joint replacement",
+   "flags": [
+    "interaction"
+   ],
+   "reading_at_95": "joint replacement",
+   "total_status_at_95": "gain within margin",
+   "class_minus_nb10": {
+    "mean": -2.441296734010801,
+    "ci": [
+     -3.459972139301256,
+     -1.4330255132870795
+    ],
+    "equivalent": false,
+    "status_nb10_vs_class": "inconclusive"
+   },
+   "reference_rule": {
+    "N": {
+     "status": "reference rule suffices",
+     "sufficient": true,
+     "mean": 0.7371335898276427
+    },
+    "NB(10)": {
+     "status": "reference rule suffices",
+     "sufficient": true,
+     "mean": 0.0
+    }
+   },
+   "recommended": "C/C",
+   "recommended_models": 6,
+   "hidden_component_gain": []
+  },
+  {
+   "source": "retail",
+   "setting": "p2",
+   "setting_name": "prior scale 2",
+   "n": 4489,
+   "S": 78.54778347070616,
+   "S_reference": 60.42927155268434,
+   "reading_level": 0.95,
+   "contrasts": {
+    "total": {
+     "mean": -1.828979498072893,
+     "ci95": [
+      -3.0651878308780294,
+      -0.6201709339153187
+     ],
+     "ci98_75": [
+      -3.4260691051222185,
+      -0.3074039853567221
+     ]
+    },
+    "D_N": {
+     "mean": -2.4472420668120627,
+     "ci95": [
+      -3.637256268867491,
+      -1.3129202413440846
+     ],
+     "ci98_75": [
+      -3.9836840295666276,
+      -0.9987382124836219
+     ]
+    },
+    "G_C": {
+     "mean": 0.61826256873917,
+     "ci95": [
+      0.28049086906377707,
+      0.9750256123804188
+     ],
+     "ci98_75": [
+      0.20014869336462823,
+      1.0837054572058524
+     ]
+    },
+    "G_N": {
+     "mean": 0.7699921440948835,
+     "ci95": [
+      0.2751878599416957,
+      1.2873080219543571
+     ],
+     "ci98_75": [
+      0.15096719800826336,
+      1.448875756453721
+     ]
+    },
+    "D_C": {
+     "mean": -2.598971642167776,
+     "ci95": [
+      -3.7439533367627362,
+      -1.4962779463298266
+     ],
+     "ci98_75": [
+      -4.033883103600766,
+      -1.202483724460422
+     ]
+    },
+    "I": {
+     "mean": -0.1517295753557137,
+     "ci95": [
+      -0.47150971400038916,
+      0.19841995060279466
+     ],
+     "ci98_75": [
+      -0.5493228412465355,
+      0.3114448882725549
+     ]
+    }
+   },
+   "variant_means": {
+    "fixed last week x N": 5.688299239083269,
+    "NB(10) nominal": -5.560109018408911,
+    "fixed last week x NB(10)": -10.002240492794975
+   },
+   "systems_present": [
+    "C/C",
+    "C/N",
+    "N/C",
+    "N/N",
+    "NB(10) nominal",
+    "fixed last week x N",
+    "fixed last week x NB(10)"
+   ],
+   "sign": "-",
+   "total_status": "gain within margin",
+   "reading": "joint replacement",
+   "flags": [],
+   "reading_at_95": "joint replacement",
+   "total_status_at_95": "gain within margin",
+   "class_minus_nb10": {
+    "mean": 3.7311295203360175,
+    "ci": [
+     2.9952962113487196,
+     4.473285272809282
+    ],
+    "equivalent": false,
+    "status_nb10_vs_class": "better than the class system"
+   },
+   "reference_rule": {
+    "N": {
+     "status": "measurement rule adds value",
+     "sufficient": false,
+     "mean": -5.688299239083269
+    },
+    "NB(10)": {
+     "status": "measurement rule defect",
+     "sufficient": true,
+     "mean": 4.442131474386064
+    }
+   },
+   "recommended": "fixed last week x NB(10)",
+   "recommended_models": 1,
+   "hidden_component_gain": [
+    "NB(10) nominal",
+    "fixed last week x NB(10)"
+   ]
+  },
+  {
+   "source": "retail",
+   "setting": "c2",
+   "setting_name": "cost ratio 2:1",
+   "n": 4489,
+   "S": 42.692581866785474,
+   "S_reference": 60.42927155268434,
+   "reading_level": 0.95,
+   "contrasts": {
+    "total": {
+     "mean": -4.721180086304508,
+     "ci95": [
+      -6.8773197613867,
+      -2.5910195663047033
+     ],
+     "ci98_75": [
+      -7.410859230169497,
+      -1.9641840900320973
+     ]
+    },
+    "D_N": {
+     "mean": 0.24002462861406632,
+     "ci95": [
+      -0.9364184359687114,
+      1.3999873959601747
+     ],
+     "ci98_75": [
+      -1.24181744808599,
+      1.7290952900824
+     ]
+    },
+    "G_C": {
+     "mean": -4.9612047149185745,
+     "ci95": [
+      -6.7830701654715755,
+      -3.1802880873401533
+     ],
+     "ci98_75": [
+      -7.259778924553533,
+      -2.6475020587555838
+     ]
+    },
+    "G_N": {
+     "mean": 0.5520566458123528,
+     "ci95": [
+      -1.439726104251342,
+      2.5589241341458533
+     ],
+     "ci98_75": [
+      -2.0655102750993577,
+      3.1549357290710383
+     ]
+    },
+    "D_C": {
+     "mean": -5.273236732116861,
+     "ci95": [
+      -6.645590273560267,
+      -3.90975980052477
+     ],
+     "ci98_75": [
+      -7.016078111209596,
+      -3.5384092873007935
+     ]
+    },
+    "I": {
+     "mean": -5.513261360730928,
+     "ci95": [
+      -6.870679897683472,
+      -4.198258287449387
+     ],
+     "ci98_75": [
+      -7.226438485327871,
+      -3.851210733299214
+     ]
+    }
+   },
+   "variant_means": {
+    "fixed last week x N": -0.11583797293983203,
+    "NB(10) nominal": -7.300401258563923,
+    "fixed last week x NB(10)": -7.301444843905723,
+    "nominal without the trend": -5.315501938459772,
+    "nominal without the periodic term": -6.1274113343803975
+   },
+   "systems_present": [
+    "C/C",
+    "C/N",
+    "N/C",
+    "N/N",
+    "NB(10) nominal",
+    "fixed last week x N",
+    "fixed last week x NB(10)",
+    "nominal without the periodic term",
+    "nominal without the trend"
+   ],
+   "sign": "-",
+   "total_status": "gain",
+   "reading": "joint replacement",
+   "flags": [
+    "interaction"
+   ],
+   "reading_at_95": "joint replacement",
+   "total_status_at_95": "gain",
+   "class_minus_nb10": {
+    "mean": 2.5792211722594143,
+    "ci": [
+     1.4705931934639502,
+     3.693757684320278
+    ],
+    "equivalent": false,
+    "status_nb10_vs_class": "noninferior"
+   },
+   "reference_rule": {
+    "N": {
+     "status": "inconclusive",
+     "sufficient": false,
+     "mean": 0.11583797293983203
+    },
+    "NB(10)": {
+     "status": "reference rule suffices",
+     "sufficient": true,
+     "mean": 0.0010435853418003305
+    }
+   },
+   "recommended": "fixed last week x NB(10)",
+   "recommended_models": 1,
+   "hidden_component_gain": []
+  },
+  {
+   "source": "retail",
+   "setting": "c9",
+   "setting_name": "cost ratio 9:1",
+   "n": 4489,
+   "S": 95.957451548229,
+   "S_reference": 60.42927155268434,
+   "reading_level": 0.95,
+   "contrasts": {
+    "total": {
+     "mean": -16.89622591136916,
+     "ci95": [
+      -20.178073083388945,
+      -13.61178208568055
+     ],
+     "ci98_75": [
+      -21.138045191136786,
+      -12.732243019447454
+     ]
+    },
+    "D_N": {
+     "mean": -15.843186234338472,
+     "ci95": [
+      -18.436614912848654,
+      -13.34779183171297
+     ],
+     "ci98_75": [
+      -19.15854290123506,
+      -12.681657861937204
+     ]
+    },
+    "G_C": {
+     "mean": -1.0530396770306882,
+     "ci95": [
+      -3.392241433127565,
+      1.335747121405203
+     ],
+     "ci98_75": [
+      -4.0399591566780035,
+      2.0256191917348625
+     ]
+    },
+    "G_N": {
+     "mean": -1.3908202612634153,
+     "ci95": [
+      -3.9672588730123017,
+      1.2532423264045762
+     ],
+     "ci98_75": [
+      -4.6707699514467125,
+      1.9862936525870583
+     ]
+    },
+    "D_C": {
+     "mean": -15.505405650105747,
+     "ci95": [
+      -17.86129275630549,
+      -13.182803763356459
+     ],
+     "ci98_75": [
+      -18.510623554168593,
+      -12.60021000819741
+     ]
+    },
+    "I": {
+     "mean": 0.33778058423272733,
+     "ci95": [
+      -1.5413810860993418,
+      2.245457004386163
+     ],
+     "ci98_75": [
+      -2.0573192482573353,
+      2.8304603908386206
+     ]
+    }
+   },
+   "variant_means": {
+    "fixed last week x N": -3.7121041524957463,
+    "NB(10) nominal": -13.58760124711842,
+    "fixed last week x NB(10)": -13.305769199518053,
+    "nominal without the trend": -3.7190687006242547,
+    "nominal without the periodic term": -4.44152449315501
+   },
+   "systems_present": [
+    "C/C",
+    "C/N",
+    "N/C",
+    "N/N",
+    "NB(10) nominal",
+    "fixed last week x N",
+    "fixed last week x NB(10)",
+    "nominal without the periodic term",
+    "nominal without the trend"
+   ],
+   "sign": "-",
+   "total_status": "gain",
+   "reading": "decision model",
+   "flags": [],
+   "reading_at_95": "decision model",
+   "total_status_at_95": "gain",
+   "class_minus_nb10": {
+    "mean": -3.3086246642507424,
+    "ci": [
+     -4.562228386163044,
+     -2.0225628959315687
+    ],
+    "equivalent": false,
+    "status_nb10_vs_class": "worse"
+   },
+   "reference_rule": {
+    "N": {
+     "status": "reference rule suffices",
+     "sufficient": true,
+     "mean": 3.7121041524957463
+    },
+    "NB(10)": {
+     "status": "reference rule suffices",
+     "sufficient": true,
+     "mean": -0.28183204760036495
+    }
+   },
+   "recommended": "C/C",
+   "recommended_models": 6,
+   "hidden_component_gain": []
+  },
+  {
+   "source": "retail",
+   "setting": "nosin",
+   "setting_name": "without the seasonal term",
+   "n": 4489,
+   "S": 60.42927155268434,
+   "S_reference": 60.42927155268434,
+   "reading_level": 0.95,
+   "contrasts": {
+    "total": {
+     "mean": -4.343322261830595,
+     "ci95": [
+      -5.422399429779586,
+      -3.2775870466286743
+     ],
+     "ci98_75": [
+      -5.7452026690598625,
+      -3.0405744797812213
+     ]
+    },
+    "D_N": {
+     "mean": -4.576303051974623,
+     "ci95": [
+      -5.719348761172445,
+      -3.4726414613367864
+     ],
+     "ci98_75": [
+      -6.0410885378601344,
+      -3.241621190110325
+     ]
+    },
+    "G_C": {
+     "mean": 0.23298079014402787,
+     "ci95": [
+      -0.17052130227768114,
+      0.6598825611775611
+     ],
+     "ci98_75": [
+      -0.28416969791608254,
+      0.7678908723282785
+     ]
+    },
+    "G_N": {
+     "mean": -0.23998495946797804,
+     "ci95": [
+      -0.5740817227681715,
+      0.03760239566650197
+     ],
+     "ci98_75": [
+      -0.6850911681477424,
+      0.09521581819536405
+     ]
+    },
+    "D_C": {
+     "mean": -4.103337302362617,
+     "ci95": [
+      -5.146742682195285,
+      -3.101141396272168
+     ],
+     "ci98_75": [
+      -5.4180187699943225,
+      -2.8580012971023963
+     ]
+    },
+    "I": {
+     "mean": 0.4729657496120058,
+     "ci95": [
+      0.07015918877116509,
+      0.9172200643533462
+     ],
+     "ci98_75": [
+      -0.039388306665841165,
+      1.0654899941157057
+     ]
+    }
+   },
+   "variant_means": {
+    "fixed last week x N": -0.23998495946797804,
+    "NB(10) nominal": -3.870725152709323,
+    "fixed last week x NB(10)": -3.870725152709323,
+    "nominal without the trend": 1.7853258966258339
+   },
+   "systems_present": [
+    "C/C",
+    "C/N",
+    "N/C",
+    "N/N",
+    "NB(10) nominal",
+    "fixed last week x N",
+    "fixed last week x NB(10)",
+    "nominal without the trend"
+   ],
+   "sign": "-",
+   "total_status": "gain",
+   "reading": "decision model",
+   "flags": [
+    "interaction"
+   ],
+   "reading_at_95": "decision model",
+   "total_status_at_95": "gain",
+   "class_minus_nb10": {
+    "mean": -0.47259710912127173,
+    "ci": [
+     -1.0720696404588617,
+     0.11357141862357803
+    ],
+    "equivalent": true,
+    "status_nb10_vs_class": "equivalent"
+   },
+   "reference_rule": {
+    "N": {
+     "status": "reference rule suffices",
+     "sufficient": true,
+     "mean": 0.23998495946797804
+    },
+    "NB(10)": {
+     "status": "reference rule suffices",
+     "sufficient": true,
+     "mean": 0.0
+    }
+   },
+   "recommended": "fixed last week x NB(10)",
+   "recommended_models": 1,
+   "hidden_component_gain": []
+  },
+  {
+   "source": "retail",
+   "setting": "w6",
+   "setting_name": "six initial weeks",
+   "n": 4489,
+   "S": 59.6464691468033,
+   "S_reference": 60.42927155268434,
+   "reading_level": 0.95,
+   "contrasts": {
+    "total": {
+     "mean": -11.917700268531071,
+     "ci95": [
+      -14.166792675860664,
+      -9.664885797428129
+     ],
+     "ci98_75": [
+      -14.840391490979204,
+      -9.103824101992254
+     ]
+    },
+    "D_N": {
+     "mean": -12.00621468293539,
+     "ci95": [
+      -13.709316612849976,
+      -10.356420564002473
+     ],
+     "ci98_75": [
+      -14.217404382783263,
+      -9.921040397343186
+     ]
+    },
+    "G_C": {
+     "mean": 0.08851441440432041,
+     "ci95": [
+      -1.3496823176717585,
+      1.54396129052934
+     ],
+     "ci98_75": [
+      -1.732481937117614,
+      1.9495990051927656
+     ]
+    },
+    "G_N": {
+     "mean": -3.9652216781884793,
+     "ci95": [
+      -5.803981670537993,
+      -2.159504236017278
+     ],
+     "ci98_75": [
+      -6.314998490878271,
+      -1.6796292113324993
+     ]
+    },
+    "D_C": {
+     "mean": -7.952478590342591,
+     "ci95": [
+      -9.234853510181926,
+      -6.702403550975272
+     ],
+     "ci98_75": [
+      -9.606981144373922,
+      -6.376157738394693
+     ]
+    },
+    "I": {
+     "mean": 4.0537360925928,
+     "ci95": [
+      2.9247835238235296,
+      5.203866790652275
+     ],
+     "ci98_75": [
+      2.630409180993389,
+      5.515820656707604
+     ]
+    }
+   },
+   "variant_means": {
+    "fixed last week x N": -3.9652216781884793,
+    "NB(10) nominal": -11.548329990700383,
+    "fixed last week x NB(10)": -11.771670158691032
+   },
+   "systems_present": [
+    "C/C",
+    "C/N",
+    "N/C",
+    "N/N",
+    "NB(10) nominal",
+    "fixed last week x N",
+    "fixed last week x NB(10)"
+   ],
+   "sign": "-",
+   "total_status": "gain",
+   "reading": "either module alone",
+   "flags": [
+    "interaction"
+   ],
+   "reading_at_95": "either module alone",
+   "total_status_at_95": "gain",
+   "class_minus_nb10": {
+    "mean": -0.36937027783068704,
+    "ci": [
+     -1.1096165208728141,
+     0.3603876433704844
+    ],
+    "equivalent": true,
+    "status_nb10_vs_class": "equivalent"
+   },
+   "reference_rule": {
+    "N": {
+     "status": "measurement rule defect",
+     "sufficient": true,
+     "mean": 3.9652216781884793
+    },
+    "NB(10)": {
+     "status": "reference rule suffices",
+     "sufficient": true,
+     "mean": 0.2233401679906481
+    }
+   },
+   "recommended": "fixed last week x NB(10)",
+   "recommended_models": 1,
+   "hidden_component_gain": []
+  },
+  {
+   "source": "stw",
+   "setting": "ref",
+   "setting_name": "reference (prior 1, 4:1, seasonal term, two initial weeks)",
+   "n": 1554,
+   "S": 10.01029601029601,
+   "S_reference": 10.01029601029601,
+   "reading_level": 0.95,
+   "contrasts": {
+    "total": {
+     "mean": 21.310105425559268,
+     "ci95": [
+      16.672973209726557,
+      25.96437813773048
+     ],
+     "ci98_75": [
+      15.51410263358887,
+      27.221978592020772
+     ]
+    },
+    "D_N": {
+     "mean": 28.16276677809206,
+     "ci95": [
+      23.489544149868856,
+      32.881004077771
+     ],
+     "ci98_75": [
+      22.122665562089928,
+      34.13497785534794
+     ]
+    },
+    "G_C": {
+     "mean": -6.8526613525327855,
+     "ci95": [
+      -8.894833805439658,
+      -4.834950326425331
+     ],
+     "ci98_75": [
+      -9.489438634552787,
+      -4.3608736631261165
+     ]
+    },
+    "G_N": {
+     "mean": -1.3113911031113394,
+     "ci95": [
+      -3.889892172905527,
+      1.1360783540714923
+     ],
+     "ci98_75": [
+      -4.584916566217048,
+      1.867224948255645
+     ]
+    },
+    "D_C": {
+     "mean": 22.621496528670612,
+     "ci95": [
+      18.570735915302308,
+      26.7204877312902
+     ],
+     "ci98_75": [
+      17.4514569283941,
+      27.781301441265533
+     ]
+    },
+    "I": {
+     "mean": -5.541270249421446,
+     "ci95": [
+      -8.158935159039922,
+      -2.8605409415674923
+     ],
+     "ci98_75": [
+      -8.903667831419614,
+      -2.1629862862681764
+     ]
+    }
+   },
+   "variant_means": {
+    "fixed last week x N": -1.5428130624839291,
+    "NB(10) nominal": 1.2149652867060945,
+    "fixed last week x NB(10)": 1.2149652867060945,
+    "dispersion-only class": -3.1499100025713553,
+    "curvature-only class": 17.4595011571098,
+    "fixed last week x C": 20.564412445358705,
+    "nominal without the trend": -9.205451272820778,
+    "nominal without the periodic term": -4.859861146824376
+   },
+   "systems_present": [
+    "C/C",
+    "C/N",
+    "N/C",
+    "N/N",
+    "NB(10) nominal",
+    "curvature-only class",
+    "dispersion-only class",
+    "fixed last week x C",
+    "fixed last week x N",
+    "fixed last week x NB(10)",
+    "nominal without the periodic term",
+    "nominal without the trend"
+   ],
+   "sign": "+",
+   "total_status": "harm",
+   "reading": "decision model",
+   "flags": [
+    "interaction",
+    "offsetting_decision_first"
+   ],
+   "reading_at_95": "decision model",
+   "total_status_at_95": "harm",
+   "class_minus_nb10": {
+    "mean": 20.09514013885318,
+    "ci": [
+     17.112266992759487,
+     23.18088138064935
+    ],
+    "equivalent": false,
+    "status_nb10_vs_class": "better than the class system"
+   },
+   "reference_rule": {
+    "N": {
+     "status": "inconclusive",
+     "sufficient": false,
+     "mean": 1.5428130624839291
+    },
+    "NB(10)": {
+     "status": "reference rule suffices",
+     "sufficient": true,
+     "mean": 0.0
+    },
+    "C": {
+     "status": "reference rule suffices",
+     "sufficient": true,
+     "mean": 0.7456929802005658
+    }
+   },
+   "recommended": "nominal without the trend",
+   "recommended_models": 1,
+   "hidden_component_gain": [
+    "nominal without the trend"
+   ]
+  },
+  {
+   "source": "stw",
+   "setting": "p0.5",
+   "setting_name": "prior scale 0.5",
+   "n": 1554,
+   "S": 7.8043758043758045,
+   "S_reference": 10.01029601029601,
+   "reading_level": 0.95,
+   "contrasts": {
+    "total": {
+     "mean": 22.575857519788922,
+     "ci95": [
+      18.461815791370405,
+      26.72493403693931
+     ],
+     "ci98_75": [
+      17.37744695011488,
+      27.869101171037308
+     ]
+    },
+    "D_N": {
+     "mean": 29.59267810026385,
+     "ci95": [
+      24.703602960936223,
+      34.6117170932566
+     ],
+     "ci98_75": [
+      23.306561325629353,
+      35.9128104380172
+     ]
+    },
+    "G_C": {
+     "mean": -7.016820580474933,
+     "ci95": [
+      -8.992533715401393,
+      -5.178226762610343
+     ],
+     "ci98_75": [
+      -9.59764584777947,
+      -4.715023892171018
+     ]
+    },
+    "G_N": {
+     "mean": 0.6678759894459104,
+     "ci95": [
+      -1.3077923195142853,
+      2.572567991912131
+     ],
+     "ci98_75": [
+      -1.9255106321241295,
+      3.1230186683236556
+     ]
+    },
+    "D_C": {
+     "mean": 21.907981530343005,
+     "ci95": [
+      18.098604348685367,
+      25.708271746399472
+     ],
+     "ci98_75": [
+      17.02530355435559,
+      26.730140882804417
+     ]
+    },
+    "I": {
+     "mean": -7.6846965699208445,
+     "ci95": [
+      -10.523178768768412,
+      -4.8682258392573585
+     ],
+     "ci98_75": [
+      -11.500866919501942,
+      -4.122191905779234
+     ]
+    }
+   },
+   "variant_means": {
+    "fixed last week x N": 0.6678759894459104,
+    "NB(10) nominal": 4.724604221635885,
+    "fixed last week x NB(10)": 4.724604221635885
+   },
+   "systems_present": [
+    "C/C",
+    "C/N",
+    "N/C",
+    "N/N",
+    "NB(10) nominal",
+    "fixed last week x N",
+    "fixed last week x NB(10)"
+   ],
+   "sign": "+",
+   "total_status": "harm",
+   "reading": "decision model",
+   "flags": [
+    "interaction",
+    "offsetting_decision_first"
+   ],
+   "reading_at_95": "decision model",
+   "total_status_at_95": "harm",
+   "class_minus_nb10": {
+    "mean": 17.851253298153033,
+    "ci": [
+     14.516674152315224,
+     21.051049695869963
+    ],
+    "equivalent": false,
+    "status_nb10_vs_class": "better than the class system"
+   },
+   "reference_rule": {
+    "N": {
+     "status": "inconclusive",
+     "sufficient": false,
+     "mean": -0.6678759894459104
+    },
+    "NB(10)": {
+     "status": "reference rule suffices",
+     "sufficient": true,
+     "mean": 0.0
+    }
+   },
+   "recommended": "N/N",
+   "recommended_models": 1,
+   "hidden_component_gain": []
+  },
+  {
+   "source": "stw",
+   "setting": "p2",
+   "setting_name": "prior scale 2",
+   "n": 1554,
+   "S": 15.892535392535393,
+   "S_reference": 10.01029601029601,
+   "reading_level": 0.95,
+   "contrasts": {
+    "total": {
+     "mean": 18.119609669190588,
+     "ci95": [
+      14.913155502268202,
+      21.352539934145074
+     ],
+     "ci98_75": [
+      14.132274257245399,
+      22.29735590539014
+     ]
+    },
+    "D_N": {
+     "mean": 18.237032837996516,
+     "ci95": [
+      15.046001077606242,
+      21.46597228466971
+     ],
+     "ci98_75": [
+      14.267996474991982,
+      22.373872587821012
+     ]
+    },
+    "G_C": {
+     "mean": -0.11742316880592783,
+     "ci95": [
+      -0.30873297913531916,
+      0.05267186660340063
+     ],
+     "ci98_75": [
+      -0.36477357017731904,
+      0.09265174840967533
+     ]
+    },
+    "G_N": {
+     "mean": -0.016196299145645215,
+     "ci95": [
+      -0.18209118959083123,
+      0.14943353032522175
+     ],
+     "ci98_75": [
+      -0.22704672349496416,
+      0.19726221924892848
+     ]
+    },
+    "D_C": {
+     "mean": 18.135805968336236,
+     "ci95": [
+      14.946629992386903,
+      21.366261696881406
+     ],
+     "ci98_75": [
+      14.174740143409021,
+      22.295244453197544
+     ]
+    },
+    "I": {
+     "mean": -0.10122686966028263,
+     "ci95": [
+      -0.2310984069089693,
+      0.024063340618117296
+     ],
+     "ci98_75": [
+      -0.267930857006075,
+      0.05667009958222617
+     ]
+    }
+   },
+   "variant_means": {
+    "fixed last week x N": 8.53544964975503,
+    "NB(10) nominal": 2.8464995748471487,
+    "fixed last week x NB(10)": 13.013726363525935
+   },
+   "systems_present": [
+    "C/C",
+    "C/N",
+    "N/C",
+    "N/N",
+    "NB(10) nominal",
+    "fixed last week x N",
+    "fixed last week x NB(10)"
+   ],
+   "sign": "+",
+   "total_status": "harm",
+   "reading": "decision model",
+   "flags": [],
+   "reading_at_95": "decision model",
+   "total_status_at_95": "harm",
+   "class_minus_nb10": {
+    "mean": 15.273110094343444,
+    "ci": [
+     13.781897668762458,
+     16.78214408645978
+    ],
+    "equivalent": false,
+    "status_nb10_vs_class": "better than the class system"
+   },
+   "reference_rule": {
+    "N": {
+     "status": "measurement rule adds value",
+     "sufficient": false,
+     "mean": -8.53544964975503
+    },
+    "NB(10)": {
+     "status": "measurement rule adds value",
+     "sufficient": false,
+     "mean": -10.167226788678786
+    }
+   },
+   "recommended": "N/N",
+   "recommended_models": 1,
+   "hidden_component_gain": []
+  },
+  {
+   "source": "stw",
+   "setting": "c2",
+   "setting_name": "cost ratio 2:1",
+   "n": 1554,
+   "S": 7.1441441441441444,
+   "S_reference": 10.01029601029601,
+   "reading_level": 0.95,
+   "contrasts": {
+    "total": {
+     "mean": 14.537921095298143,
+     "ci95": [
+      10.177501469407678,
+      18.879185611699327
+     ],
+     "ci98_75": [
+      8.967789684958202,
+      20.070742462674897
+     ]
+    },
+    "D_N": {
+     "mean": 22.329310034228065,
+     "ci95": [
+      17.994185457155254,
+      26.725818608321323
+     ],
+     "ci98_75": [
+      16.840092347539045,
+      27.868284449646
+     ]
+    },
+    "G_C": {
+     "mean": -7.791388938929923,
+     "ci95": [
+      -10.513742609014288,
+      -5.206526969802271
+     ],
+     "ci98_75": [
+      -11.29268234432257,
+      -4.542870259579054
+     ]
+    },
+    "G_N": {
+     "mean": -2.621149342460818,
+     "ci95": [
+      -5.332808945385866,
+      -0.07200124456882451
+     ],
+     "ci98_75": [
+      -5.960150042332961,
+      0.6413843467462058
+     ]
+    },
+    "D_C": {
+     "mean": 17.159070437758963,
+     "ci95": [
+      13.079757092602016,
+      21.26543472052191
+     ],
+     "ci98_75": [
+      11.94149103337906,
+      22.319752461441464
+     ]
+    },
+    "I": {
+     "mean": -5.170239596469105,
+     "ci95": [
+      -7.901831227037529,
+      -2.529211341960642
+     ],
+     "ci98_75": [
+      -8.599412517372807,
+      -1.8630252328021741
+     ]
+    }
+   },
+   "variant_means": {
+    "fixed last week x N": -2.6211493424608174,
+    "NB(10) nominal": -3.6930282831922177,
+    "fixed last week x NB(10)": -3.6930282831922177,
+    "nominal without the trend": -9.304629796433074,
+    "nominal without the periodic term": -4.918032786885245
+   },
+   "systems_present": [
+    "C/C",
+    "C/N",
+    "N/C",
+    "N/N",
+    "NB(10) nominal",
+    "fixed last week x N",
+    "fixed last week x NB(10)",
+    "nominal without the periodic term",
+    "nominal without the trend"
+   ],
+   "sign": "+",
+   "total_status": "harm",
+   "reading": "decision model",
+   "flags": [
+    "interaction",
+    "offsetting_decision_first"
+   ],
+   "reading_at_95": "decision model",
+   "total_status_at_95": "harm",
+   "class_minus_nb10": {
+    "mean": 18.23094937849036,
+    "ci": [
+     14.766162227782461,
+     21.835779161445977
+    ],
+    "equivalent": false,
+    "status_nb10_vs_class": "better than the class system"
+   },
+   "reference_rule": {
+    "N": {
+     "status": "reference rule suffices",
+     "sufficient": true,
+     "mean": 2.6211493424608174
+    },
+    "NB(10)": {
+     "status": "reference rule suffices",
+     "sufficient": true,
+     "mean": 0.0
+    }
+   },
+   "recommended": "nominal without the trend",
+   "recommended_models": 1,
+   "hidden_component_gain": [
+    "nominal without the trend"
+   ]
+  },
+  {
+   "source": "stw",
+   "setting": "c9",
+   "setting_name": "cost ratio 9:1",
+   "n": 1554,
+   "S": 13.865508365508365,
+   "S_reference": 10.01029601029601,
+   "reading_level": 0.95,
+   "contrasts": {
+    "total": {
+     "mean": 29.17807583422287,
+     "ci95": [
+      24.210250105103363,
+      34.1154486102013
+     ],
+     "ci98_75": [
+      22.89936620262621,
+      35.51011856191235
+     ]
+    },
+    "D_N": {
+     "mean": 35.50842344641946,
+     "ci95": [
+      30.352849629246602,
+      40.64654834723147
+     ],
+     "ci98_75": [
+      28.878709062214288,
+      41.93395351780987
+     ]
+    },
+    "G_C": {
+     "mean": -6.330347612196594,
+     "ci95": [
+      -8.070879551162053,
+      -4.628673670097889
+     ],
+     "ci98_75": [
+      -8.527309404910957,
+      -4.207659047926355
+     ]
+    },
+    "G_N": {
+     "mean": -0.34807629832459264,
+     "ci95": [
+      -3.0717802009300823,
+      2.150062287868071
+     ],
+     "ci98_75": [
+      -3.850712454506587,
+      2.825599206595617
+     ]
+    },
+    "D_C": {
+     "mean": 29.526152132547455,
+     "ci95": [
+      25.284092808774275,
+      33.85481808255789
+     ],
+     "ci98_75": [
+      24.04428037919794,
+      34.8741483003421
+     ]
+    },
+    "I": {
+     "mean": -5.982271313872,
+     "ci95": [
+      -8.646289813843513,
+      -3.127851490331659
+     ],
+     "ci98_75": [
+      -9.429139286354706,
+      -2.2553188809435074
+     ]
+    }
+   },
+   "variant_means": {
+    "fixed last week x N": 1.18810043161461,
+    "NB(10) nominal": 9.34236784703207,
+    "fixed last week x NB(10)": 9.34236784703207,
+    "nominal without the trend": -8.539471852230008,
+    "nominal without the periodic term": -4.710632570659489
+   },
+   "systems_present": [
+    "C/C",
+    "C/N",
+    "N/C",
+    "N/N",
+    "NB(10) nominal",
+    "fixed last week x N",
+    "fixed last week x NB(10)",
+    "nominal without the periodic term",
+    "nominal without the trend"
+   ],
+   "sign": "+",
+   "total_status": "harm",
+   "reading": "decision model",
+   "flags": [
+    "interaction",
+    "offsetting_decision_first"
+   ],
+   "reading_at_95": "decision model",
+   "total_status_at_95": "harm",
+   "class_minus_nb10": {
+    "mean": 19.835707987190794,
+    "ci": [
+     17.505120452743306,
+     22.249892996539675
+    ],
+    "equivalent": false,
+    "status_nb10_vs_class": "better than the class system"
+   },
+   "reference_rule": {
+    "N": {
+     "status": "inconclusive",
+     "sufficient": false,
+     "mean": -1.18810043161461
+    },
+    "NB(10)": {
+     "status": "reference rule suffices",
+     "sufficient": true,
+     "mean": 0.0
+    }
+   },
+   "recommended": "nominal without the trend",
+   "recommended_models": 1,
+   "hidden_component_gain": [
+    "nominal without the trend"
+   ]
+  },
+  {
+   "source": "stw",
+   "setting": "nosin",
+   "setting_name": "without the seasonal term",
+   "n": 1554,
+   "S": 10.01029601029601,
+   "S_reference": 10.01029601029601,
+   "reading_level": 0.95,
+   "contrasts": {
+    "total": {
+     "mean": 6.4991000257135525,
+     "ci95": [
+      3.9388648177014214,
+      9.018416609213245
+     ],
+     "ci98_75": [
+      3.2495013917102633,
+      9.640192064163262
+     ]
+    },
+    "D_N": {
+     "mean": 6.4991000257135525,
+     "ci95": [
+      3.9388648177014214,
+      9.018416609213245
+     ],
+     "ci98_75": [
+      3.2495013917102633,
+      9.640192064163262
+     ]
+    },
+    "G_C": {
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "ci98_75": [
+      0.0,
+      0.0
+     ]
+    },
+    "G_N": {
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "ci98_75": [
+      0.0,
+      0.0
+     ]
+    },
+    "D_C": {
+     "mean": 6.4991000257135525,
+     "ci95": [
+      3.9388648177014214,
+      9.018416609213245
+     ],
+     "ci98_75": [
+      3.2495013917102633,
+      9.640192064163262
+     ]
+    },
+    "I": {
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "ci98_75": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "variant_means": {
+    "fixed last week x N": 0.0,
+    "NB(10) nominal": 1.8256621239393163,
+    "fixed last week x NB(10)": 1.8256621239393163,
+    "nominal without the trend": -2.230650552841348
+   },
+   "systems_present": [
+    "C/C",
+    "C/N",
+    "N/C",
+    "N/N",
+    "NB(10) nominal",
+    "fixed last week x N",
+    "fixed last week x NB(10)",
+    "nominal without the trend"
+   ],
+   "sign": "+",
+   "total_status": "harm",
+   "reading": "decision model",
+   "flags": [],
+   "reading_at_95": "decision model",
+   "total_status_at_95": "harm",
+   "class_minus_nb10": {
+    "mean": 4.6734379017742365,
+    "ci": [
+     3.6641325903408637,
+     5.656986994477927
+    ],
+    "equivalent": false,
+    "status_nb10_vs_class": "better than the class system"
+   },
+   "reference_rule": {
+    "N": {
+     "status": "reference rule suffices",
+     "sufficient": true,
+     "mean": 0.0
+    },
+    "NB(10)": {
+     "status": "reference rule suffices",
+     "sufficient": true,
+     "mean": 0.0
+    }
+   },
+   "recommended": "nominal without the trend",
+   "recommended_models": 1,
+   "hidden_component_gain": []
+  },
+  {
+   "source": "stw",
+   "setting": "w6",
+   "setting_name": "six initial weeks",
+   "n": 1554,
+   "S": 9.5990990990991,
+   "S_reference": 10.01029601029601,
+   "reading_level": 0.95,
+   "contrasts": {
+    "total": {
+     "mean": 8.647851444660455,
+     "ci95": [
+      6.092030482192288,
+      11.067087689111696
+     ],
+     "ci98_75": [
+      5.349310556580207,
+      11.667160003763552
+     ]
+    },
+    "D_N": {
+     "mean": 8.654555205470269,
+     "ci95": [
+      6.096964674871462,
+      11.073861566962307
+     ],
+     "ci98_75": [
+      5.3527417983230565,
+      11.677163176549467
+     ]
+    },
+    "G_C": {
+     "mean": -0.006703760809814306,
+     "ci95": [
+      -0.027146955826583535,
+      0.013476900774193314
+     ],
+     "ci98_75": [
+      -0.04006786268635166,
+      0.02021535116128997
+     ]
+    },
+    "G_N": {
+     "mean": 0.013407521619628613,
+     "ci95": [
+      -0.013442121675421203,
+      0.04732219992807269
+     ],
+     "ci98_75": [
+      -0.02018923313653378,
+      0.06066592537032702
+     ]
+    },
+    "D_C": {
+     "mean": 8.634443923040825,
+     "ci95": [
+      6.078023476271875,
+      11.052503612349382
+     ],
+     "ci98_75": [
+      5.329252665336272,
+      11.655166059108842
+     ]
+    },
+    "I": {
+     "mean": -0.02011128242944292,
+     "ci95": [
+      -0.046896147967305485,
+      0.0
+     ],
+     "ci98_75": [
+      -0.05383795503075675,
+      0.0
+     ]
+    }
+   },
+   "variant_means": {
+    "fixed last week x N": 0.013407521619628613,
+    "NB(10) nominal": 1.9574981564657776,
+    "fixed last week x NB(10)": 1.9574981564657776
+   },
+   "systems_present": [
+    "C/C",
+    "C/N",
+    "N/C",
+    "N/N",
+    "NB(10) nominal",
+    "fixed last week x N",
+    "fixed last week x NB(10)"
+   ],
+   "sign": "+",
+   "total_status": "harm",
+   "reading": "decision model",
+   "flags": [],
+   "reading_at_95": "decision model",
+   "total_status_at_95": "harm",
+   "class_minus_nb10": {
+    "mean": 6.690353288194678,
+    "ci": [
+     5.144932520877289,
+     8.269716038626681
+    ],
+    "equivalent": false,
+    "status_nb10_vs_class": "better than the class system"
+   },
+   "reference_rule": {
+    "N": {
+     "status": "reference rule suffices",
+     "sufficient": true,
+     "mean": -0.013407521619628613
+    },
+    "NB(10)": {
+     "status": "reference rule suffices",
+     "sufficient": true,
+     "mean": 0.0
+    }
+   },
+   "recommended": "fixed last week x N",
+   "recommended_models": 1,
+   "hidden_component_gain": []
+  },
+  {
+   "source": "grocery",
+   "setting": "ref",
+   "setting_name": "reference (prior 1, 4:1, seasonal term, two initial weeks)",
+   "n": 1722,
+   "S": 30.542973286875725,
+   "S_reference": 30.542973286875725,
+   "reading_level": 0.95,
+   "contrasts": {
+    "total": {
+     "mean": -13.657191748265042,
+     "ci95": [
+      -19.992289726442124,
+      -7.895928766728295
+     ],
+     "ci98_75": [
+      -21.900417291255916,
+      -6.553602198210412
+     ]
+    },
+    "D_N": {
+     "mean": 4.072630478182337,
+     "ci95": [
+      0.4343089144773648,
+      7.612880914469515
+     ],
+     "ci98_75": [
+      -0.4542560722147786,
+      8.562559571675731
+     ]
+    },
+    "G_C": {
+     "mean": -17.729822226447382,
+     "ci95": [
+      -22.09859009056753,
+      -13.728779229908966
+     ],
+     "ci98_75": [
+      -23.427750052567045,
+      -12.727548330903762
+     ]
+    },
+    "G_N": {
+     "mean": -12.326266755395,
+     "ci95": [
+      -16.734174060770506,
+      -8.301361602502999
+     ],
+     "ci98_75": [
+      -17.981880415106495,
+      -7.261747549662985
+     ]
+    },
+    "D_C": {
+     "mean": -1.3309249928700448,
+     "ci95": [
+      -4.422909359411419,
+      1.581133129498192
+     ],
+     "ci98_75": [
+      -5.220937391991425,
+      2.3047941471122515
+     ]
+    },
+    "I": {
+     "mean": -5.403555471052383,
+     "ci95": [
+      -7.519784255675673,
+      -3.37741143424093
+     ],
+     "ci98_75": [
+      -8.156084451600083,
+      -2.8067568570689225
+     ]
+    }
+   },
+   "variant_means": {
+    "fixed last week x N": -15.455841810057994,
+    "NB(10) nominal": -18.246981652248312,
+    "fixed last week x NB(10)": -20.271888962829166,
+    "dispersion-only class": -13.236999714801788,
+    "curvature-only class": 1.9374465253351085,
+    "fixed last week x C": -15.480558988497009,
+    "nominal without the trend": -9.966726875178251,
+    "nominal without the periodic term": -21.811959311721647
+   },
+   "systems_present": [
+    "C/C",
+    "C/N",
+    "N/C",
+    "N/N",
+    "NB(10) nominal",
+    "curvature-only class",
+    "dispersion-only class",
+    "fixed last week x C",
+    "fixed last week x N",
+    "fixed last week x NB(10)",
+    "nominal without the periodic term",
+    "nominal without the trend"
+   ],
+   "sign": "-",
+   "total_status": "gain",
+   "reading": "measurement rule",
+   "flags": [
+    "interaction"
+   ],
+   "reading_at_95": "measurement rule",
+   "total_status_at_95": "gain",
+   "class_minus_nb10": {
+    "mean": 4.589789903983268,
+    "ci": [
+     0.740264177569153,
+     8.287645668948251
+    ],
+    "equivalent": false,
+    "status_nb10_vs_class": "noninferior"
+   },
+   "reference_rule": {
+    "N": {
+     "status": "measurement rule defect",
+     "sufficient": true,
+     "mean": 15.455841810057994
+    },
+    "NB(10)": {
+     "status": "reference rule suffices",
+     "sufficient": true,
+     "mean": 2.0249073105808537
+    },
+    "C": {
+     "status": "reference rule suffices",
+     "sufficient": true,
+     "mean": 1.823367240231961
+    }
+   },
+   "recommended": "nominal without the periodic term",
+   "recommended_models": 1,
+   "hidden_component_gain": []
+  },
+  {
+   "source": "grocery",
+   "setting": "c2",
+   "setting_name": "cost ratio 2:1",
+   "n": 1722,
+   "S": 21.670731707317074,
+   "S_reference": 30.542973286875725,
+   "reading_level": 0.95,
+   "contrasts": {
+    "total": {
+     "mean": -13.516627810381326,
+     "ci95": [
+      -18.828694292858433,
+      -8.56431673648746
+     ],
+     "ci98_75": [
+      -20.350036195915184,
+      -7.243937676842133
+     ]
+    },
+    "D_N": {
+     "mean": 5.498834311439826,
+     "ci95": [
+      3.075429084257423,
+      8.065994100472537
+     ],
+     "ci98_75": [
+      2.476227892473098,
+      8.705318479358542
+     ]
+    },
+    "G_C": {
+     "mean": -19.015462121821155,
+     "ci95": [
+      -23.68683093173401,
+      -14.787142536767973
+     ],
+     "ci98_75": [
+      -24.998618858530993,
+      -13.729005923516016
+     ]
+    },
+    "G_N": {
+     "mean": -12.249108985181014,
+     "ci95": [
+      -16.581603444595412,
+      -8.367258343899628
+     ],
+     "ci98_75": [
+      -17.86239448327734,
+      -7.436661477075845
+     ]
+    },
+    "D_C": {
+     "mean": -1.2675188252003105,
+     "ci95": [
+      -3.5917773278105627,
+      1.0148688269184782
+     ],
+     "ci98_75": [
+      -4.297264119509708,
+      1.6098155705941173
+     ]
+    },
+    "I": {
+     "mean": -6.766353136640137,
+     "ci95": [
+      -8.95080686107221,
+      -4.737010654159434
+     ],
+     "ci98_75": [
+      -9.585424127509915,
+      -4.273080315092732
+     ]
+    }
+   },
+   "variant_means": {
+    "fixed last week x N": -15.01996409143286,
+    "NB(10) nominal": -19.299514966369212,
+    "fixed last week x NB(10)": -21.35219872980143,
+    "nominal without the trend": -12.967280328000642,
+    "nominal without the periodic term": -22.300828040839296
+   },
+   "systems_present": [
+    "C/C",
+    "C/N",
+    "N/C",
+    "N/N",
+    "NB(10) nominal",
+    "fixed last week x N",
+    "fixed last week x NB(10)",
+    "nominal without the periodic term",
+    "nominal without the trend"
+   ],
+   "sign": "-",
+   "total_status": "gain",
+   "reading": "measurement rule",
+   "flags": [
+    "interaction",
+    "offsetting_decision_first"
+   ],
+   "reading_at_95": "measurement rule",
+   "total_status_at_95": "gain",
+   "class_minus_nb10": {
+    "mean": 5.782887155987888,
+    "ci": [
+     2.4679560681142583,
+     9.148264598671593
+    ],
+    "equivalent": false,
+    "status_nb10_vs_class": "better than the class system"
+   },
+   "reference_rule": {
+    "N": {
+     "status": "measurement rule defect",
+     "sufficient": true,
+     "mean": 15.01996409143286
+    },
+    "NB(10)": {
+     "status": "reference rule suffices",
+     "sufficient": true,
+     "mean": 2.0526837634322157
+    }
+   },
+   "recommended": "nominal without the periodic term",
+   "recommended_models": 1,
+   "hidden_component_gain": []
+  },
+  {
+   "source": "grocery",
+   "setting": "c9",
+   "setting_name": "cost ratio 9:1",
+   "n": 1722,
+   "S": 46.33507549361208,
+   "S_reference": 30.542973286875725,
+   "reading_level": 0.95,
+   "contrasts": {
+    "total": {
+     "mean": -18.45993808670368,
+     "ci95": [
+      -28.006228780685532,
+      -10.26506299180033
+     ],
+     "ci98_75": [
+      -31.000200343616232,
+      -8.309596186142295
+     ]
+    },
+    "D_N": {
+     "mean": -1.4387948213412876,
+     "ci95": [
+      -7.137892665087066,
+      3.7372388049549055
+     ],
+     "ci98_75": [
+      -8.809261499499518,
+      5.1101312219213435
+     ]
+    },
+    "G_C": {
+     "mean": -17.02114326536239,
+     "ci95": [
+      -21.99271196605526,
+      -12.676327372129728
+     ],
+     "ci98_75": [
+      -23.353181449451085,
+      -11.59326626989184
+     ]
+    },
+    "G_N": {
+     "mean": -13.619671884595617,
+     "ci95": [
+      -19.645126686628963,
+      -8.261556700743892
+     ],
+     "ci98_75": [
+      -21.74151376390349,
+      -6.995592319737704
+     ]
+    },
+    "D_C": {
+     "mean": -4.840266202108059,
+     "ci95": [
+      -9.029940795092994,
+      -1.0638880240907713
+     ],
+     "ci98_75": [
+      -10.387833366090867,
+      -0.10541892612152387
+     ]
+    },
+    "I": {
+     "mean": -3.4014713807667727,
+     "ci95": [
+      -6.236103265735696,
+      -0.333865645321241
+     ],
+     "ci98_75": [
+      -7.072259577759557,
+      0.4253626375816503
+     ]
+    }
+   },
+   "variant_means": {
+    "fixed last week x N": -16.834400731930465,
+    "NB(10) nominal": -20.99662860795348,
+    "fixed last week x NB(10)": -22.34142550978205,
+    "nominal without the trend": -5.513291305819098,
+    "nominal without the periodic term": -22.1459098371956
+   },
+   "systems_present": [
+    "C/C",
+    "C/N",
+    "N/C",
+    "N/N",
+    "NB(10) nominal",
+    "fixed last week x N",
+    "fixed last week x NB(10)",
+    "nominal without the periodic term",
+    "nominal without the trend"
+   ],
+   "sign": "-",
+   "total_status": "gain",
+   "reading": "measurement rule",
+   "flags": [
+    "interaction"
+   ],
+   "reading_at_95": "measurement rule",
+   "total_status_at_95": "gain",
+   "class_minus_nb10": {
+    "mean": 2.5366905212497963,
+    "ci": [
+     -1.4641388108807514,
+     5.878274090850871
+    ],
+    "equivalent": false,
+    "status_nb10_vs_class": "noninferior"
+   },
+   "reference_rule": {
+    "N": {
+     "status": "measurement rule defect",
+     "sufficient": true,
+     "mean": 16.834400731930465
+    },
+    "NB(10)": {
+     "status": "reference rule suffices",
+     "sufficient": true,
+     "mean": 1.344796901828573
+    }
+   },
+   "recommended": "fixed last week x NB(10)",
+   "recommended_models": 1,
+   "hidden_component_gain": []
+  },
+  {
+   "source": "grocery",
+   "setting": "nosin",
+   "setting_name": "without the seasonal term",
+   "n": 1722,
+   "S": 30.542973286875725,
+   "S_reference": 30.542973286875725,
+   "reading_level": 0.95,
+   "contrasts": {
+    "total": {
+     "mean": 0.3574484266565263,
+     "ci95": [
+      -1.7356332386540518,
+      2.2050106465992387
+     ],
+     "ci98_75": [
+      -2.3101767292475315,
+      2.665517887484619
+     ]
+    },
+    "D_N": {
+     "mean": 0.5133567829641603,
+     "ci95": [
+      -1.5945786000306958,
+      2.3717343860924567
+     ],
+     "ci98_75": [
+      -2.15405326184259,
+      2.8307868187067964
+     ]
+    },
+    "G_C": {
+     "mean": -0.15590835630763383,
+     "ci95": [
+      -0.3347261883632704,
+      -0.014905043782431612
+     ],
+     "ci98_75": [
+      -0.3985667024600107,
+      0.009735616834454567
+     ]
+    },
+    "G_N": {
+     "mean": 0.022815857020629337,
+     "ci95": [
+      -0.009457452812386918,
+      0.06185160263966708
+     ],
+     "ci98_75": [
+      -0.015826608924455497,
+      0.07627721747396321
+     ]
+    },
+    "D_C": {
+     "mean": 0.3346325696358973,
+     "ci95": [
+      -1.757023882595843,
+      2.1746158718887245
+     ],
+     "ci98_75": [
+      -2.3345208432432556,
+      2.6384520483050347
+     ]
+    },
+    "I": {
+     "mean": -0.17872421332826316,
+     "ci95": [
+      -0.37307447942001354,
+      -0.027413688795889762
+     ],
+     "ci98_75": [
+      -0.44112758825749926,
+      0.007546213312038439
+     ]
+    }
+   },
+   "variant_means": {
+    "fixed last week x N": 0.022815857020629337,
+    "NB(10) nominal": -1.0837532084798935,
+    "fixed last week x NB(10)": -1.0837532084798935,
+    "nominal without the trend": 9.879266089932504
+   },
+   "systems_present": [
+    "C/C",
+    "C/N",
+    "N/C",
+    "N/N",
+    "NB(10) nominal",
+    "fixed last week x N",
+    "fixed last week x NB(10)",
+    "nominal without the trend"
+   ],
+   "sign": "+",
+   "total_status": "not detectable",
+   "reading": "none",
+   "flags": [
+    "interaction"
+   ],
+   "reading_at_95": "none",
+   "total_status_at_95": "not detectable",
+   "class_minus_nb10": {
+    "mean": 1.4412016351364199,
+    "ci": [
+     0.15903710917442085,
+     2.6517286545993857
+    ],
+    "equivalent": false,
+    "status_nb10_vs_class": "noninferior"
+   },
+   "reference_rule": {
+    "N": {
+     "status": "reference rule suffices",
+     "sufficient": true,
+     "mean": -0.022815857020629337
+    },
+    "NB(10)": {
+     "status": "reference rule suffices",
+     "sufficient": true,
+     "mean": 0.0
+    }
+   },
+   "recommended": "fixed last week x NB(10)",
+   "recommended_models": 1,
+   "hidden_component_gain": []
+  },
+  {
+   "source": "grocery",
+   "setting": "w6",
+   "setting_name": "six initial weeks",
+   "n": 1722,
+   "S": 32.05981416957027,
+   "S_reference": 30.542973286875725,
+   "reading_level": 0.95,
+   "contrasts": {
+    "total": {
+     "mean": -9.799481949752748,
+     "ci95": [
+      -14.927140721065184,
+      -5.211341467780124
+     ],
+     "ci98_75": [
+      -16.545518978389524,
+      -4.160926755279559
+     ]
+    },
+    "D_N": {
+     "mean": -4.149836071512671,
+     "ci95": [
+      -6.778756227432911,
+      -1.654406194677559
+     ],
+     "ci98_75": [
+      -7.535238376144423,
+      -1.122183678542675
+     ]
+    },
+    "G_C": {
+     "mean": -5.6496458782400785,
+     "ci95": [
+      -9.201359537268013,
+      -2.572092689802359
+     ],
+     "ci98_75": [
+      -10.337111873295461,
+      -1.8207972157636918
+     ]
+    },
+    "G_N": {
+     "mean": -9.428152227072655,
+     "ci95": [
+      -14.37625083492728,
+      -5.184382297772082
+     ],
+     "ci98_75": [
+      -15.821870001601672,
+      -4.173187955402091
+     ]
+    },
+    "D_C": {
+     "mean": -0.37132972268009473,
+     "ci95": [
+      -2.581141808138857,
+      1.6754551300762626
+     ],
+     "ci98_75": [
+      -3.2304162251465702,
+      2.2439410974454503
+     ]
+    },
+    "I": {
+     "mean": 3.778506348832576,
+     "ci95": [
+      2.054753406907049,
+      5.718270207115926
+     ],
+     "ci98_75": [
+      1.6769605542087012,
+      6.303369016419323
+     ]
+    }
+   },
+   "variant_means": {
+    "fixed last week x N": -9.428152227072655,
+    "NB(10) nominal": -13.001974387305959,
+    "fixed last week x NB(10)": -12.837140217726013
+   },
+   "systems_present": [
+    "C/C",
+    "C/N",
+    "N/C",
+    "N/N",
+    "NB(10) nominal",
+    "fixed last week x N",
+    "fixed last week x NB(10)"
+   ],
+   "sign": "-",
+   "total_status": "gain",
+   "reading": "measurement rule",
+   "flags": [
+    "interaction"
+   ],
+   "reading_at_95": "measurement rule",
+   "total_status_at_95": "gain",
+   "class_minus_nb10": {
+    "mean": 3.202492437553209,
+    "ci": [
+     1.6423429029419523,
+     4.709941053782255
+    ],
+    "equivalent": false,
+    "status_nb10_vs_class": "noninferior"
+   },
+   "reference_rule": {
+    "N": {
+     "status": "measurement rule defect",
+     "sufficient": true,
+     "mean": 9.428152227072655
+    },
+    "NB(10)": {
+     "status": "reference rule suffices",
+     "sufficient": true,
+     "mean": -0.16483416957994457
+    }
+   },
+   "recommended": "fixed last week x NB(10)",
+   "recommended_models": 1,
+   "hidden_component_gain": []
+  },
+  {
+   "source": "m5",
+   "setting": "ref",
+   "setting_name": "reference (prior 1, 4:1, seasonal term, two initial weeks)",
+   "n": 3029,
+   "S": 14.863321228128095,
+   "S_reference": 14.863321228128095,
+   "reading_level": 0.95,
+   "contrasts": {
+    "total": {
+     "mean": 1.8657959618844535,
+     "ci95": [
+      -2.4433503094302513,
+      6.106122934454747
+     ],
+     "ci98_75": [
+      -3.589166990272209,
+      7.393689861006075
+     ]
+    },
+    "D_N": {
+     "mean": 12.08102885320184,
+     "ci95": [
+      8.244900583202158,
+      15.807211411345218
+     ],
+     "ci98_75": [
+      7.295633761562979,
+      16.963619397731136
+     ]
+    },
+    "G_C": {
+     "mean": -10.215232891317385,
+     "ci95": [
+      -12.967985647274261,
+      -7.6881190413074885
+     ],
+     "ci98_75": [
+      -13.87041879318345,
+      -7.027304721933309
+     ]
+    },
+    "G_N": {
+     "mean": -1.657004509006908,
+     "ci95": [
+      -4.30911377410861,
+      1.2690045326601422
+     ],
+     "ci98_75": [
+      -5.04026395797281,
+      2.1598525630793635
+     ]
+    },
+    "D_C": {
+     "mean": 3.5228004708913616,
+     "ci95": [
+      -0.12579244971142928,
+      6.843347410905711
+     ],
+     "ci98_75": [
+      -1.087733992742486,
+      7.8129411873366275
+     ]
+    },
+    "I": {
+     "mean": -8.558228382310478,
+     "ci95": [
+      -11.422874311057196,
+      -5.992952409420669
+     ],
+     "ci98_75": [
+      -12.288973393791789,
+      -5.411219164368129
+     ]
+    }
+   },
+   "variant_means": {
+    "fixed last week x N": -3.3584327313920173,
+    "NB(10) nominal": -8.30057084471691,
+    "fixed last week x NB(10)": -8.833655405255325,
+    "dispersion-only class": -5.019879611736745,
+    "curvature-only class": 6.505852824237579,
+    "nominal without the trend": -5.488549787876768,
+    "nominal without the periodic term": -12.260944892383554
+   },
+   "systems_present": [
+    "C/C",
+    "C/N",
+    "N/C",
+    "N/N",
+    "NB(10) nominal",
+    "curvature-only class",
+    "dispersion-only class",
+    "fixed last week x N",
+    "fixed last week x NB(10)",
+    "nominal without the periodic term",
+    "nominal without the trend"
+   ],
+   "sign": "+",
+   "total_status": "not detectable",
+   "reading": "offsetting",
+   "flags": [
+    "interaction",
+    "offsetting_decision_first"
+   ],
+   "reading_at_95": "offsetting",
+   "total_status_at_95": "not detectable",
+   "class_minus_nb10": {
+    "mean": 10.166366806601363,
+    "ci": [
+     7.35946231425782,
+     13.166922309460713
+    ],
+    "equivalent": false,
+    "status_nb10_vs_class": "better than the class system"
+   },
+   "reference_rule": {
+    "N": {
+     "status": "reference rule suffices",
+     "sufficient": true,
+     "mean": 3.3584327313920173
+    },
+    "NB(10)": {
+     "status": "reference rule suffices",
+     "sufficient": true,
+     "mean": 0.5330845605384154
+    }
+   },
+   "recommended": "nominal without the periodic term",
+   "recommended_models": 1,
+   "hidden_component_gain": [
+    "NB(10) nominal",
+    "fixed last week x NB(10)",
+    "dispersion-only class",
+    "nominal without the trend",
+    "nominal without the periodic term"
+   ]
+  },
+  {
+   "source": "m5",
+   "setting": "c2",
+   "setting_name": "cost ratio 2:1",
+   "n": 3029,
+   "S": 10.713766919775503,
+   "S_reference": 14.863321228128095,
+   "reading_level": 0.95,
+   "contrasts": {
+    "total": {
+     "mean": 1.6794034265992854,
+     "ci95": [
+      -1.860725558462533,
+      5.322916529430926
+     ],
+     "ci98_75": [
+      -2.7815667210676502,
+      6.279357290847763
+     ]
+    },
+    "D_N": {
+     "mean": 12.412177985948476,
+     "ci95": [
+      9.640715083779401,
+      15.311403506167704
+     ],
+     "ci98_75": [
+      8.899877719579704,
+      16.20695234997234
+     ]
+    },
+    "G_C": {
+     "mean": -10.732774559349194,
+     "ci95": [
+      -13.601865209809473,
+      -8.119306420541573
+     ],
+     "ci98_75": [
+      -14.448373123827826,
+      -7.51168647740438
+     ]
+    },
+    "G_N": {
+     "mean": -2.200172562553926,
+     "ci95": [
+      -4.670010739472481,
+      0.40813042925710047
+     ],
+     "ci98_75": [
+      -5.265522169542165,
+      1.1613795191620568
+     ]
+    },
+    "D_C": {
+     "mean": 3.8795759891532113,
+     "ci95": [
+      1.2043376123674436,
+      6.421533308602554
+     ],
+     "ci98_75": [
+      0.5061061037168255,
+      7.231128806256572
+     ]
+    },
+    "I": {
+     "mean": -8.532601996795266,
+     "ci95": [
+      -11.263950893154904,
+      -6.083337079077296
+     ],
+     "ci98_75": [
+      -12.091565084176521,
+      -5.558015672243811
+     ]
+    }
+   },
+   "variant_means": {
+    "fixed last week x N": -3.8580056699124863,
+    "NB(10) nominal": -9.321459386170346,
+    "fixed last week x NB(10)": -10.014791076050784,
+    "nominal without the trend": -6.71761370639714,
+    "nominal without the periodic term": -12.393689140884998
+   },
+   "systems_present": [
+    "C/C",
+    "C/N",
+    "N/C",
+    "N/N",
+    "NB(10) nominal",
+    "fixed last week x N",
+    "fixed last week x NB(10)",
+    "nominal without the periodic term",
+    "nominal without the trend"
+   ],
+   "sign": "+",
+   "total_status": "not detectable",
+   "reading": "offsetting",
+   "flags": [
+    "interaction",
+    "offsetting_decision_first"
+   ],
+   "reading_at_95": "offsetting",
+   "total_status_at_95": "not detectable",
+   "class_minus_nb10": {
+    "mean": 11.000862812769629,
+    "ci": [
+     7.8037068564059595,
+     14.580842328550762
+    ],
+    "equivalent": false,
+    "status_nb10_vs_class": "better than the class system"
+   },
+   "reference_rule": {
+    "N": {
+     "status": "reference rule suffices",
+     "sufficient": true,
+     "mean": 3.8580056699124863
+    },
+    "NB(10)": {
+     "status": "reference rule suffices",
+     "sufficient": true,
+     "mean": 0.6933316898804387
+    }
+   },
+   "recommended": "nominal without the periodic term",
+   "recommended_models": 1,
+   "hidden_component_gain": [
+    "NB(10) nominal",
+    "fixed last week x NB(10)",
+    "nominal without the trend",
+    "nominal without the periodic term"
+   ]
+  },
+  {
+   "source": "m5",
+   "setting": "c9",
+   "setting_name": "cost ratio 9:1",
+   "n": 3029,
+   "S": 21.1442720369759,
+   "S_reference": 14.863321228128095,
+   "reading_level": 0.95,
+   "contrasts": {
+    "total": {
+     "mean": -1.3443462511320001,
+     "ci95": [
+      -7.076468307817314,
+      3.7614501877100888
+     ],
+     "ci98_75": [
+      -8.917329356554303,
+      5.128673443654215
+     ]
+    },
+    "D_N": {
+     "mean": 8.347125503544326,
+     "ci95": [
+      3.231686610104955,
+      12.847896735653846
+     ],
+     "ci98_75": [
+      1.6582292871203836,
+      14.001660643501046
+     ]
+    },
+    "G_C": {
+     "mean": -9.691471754676327,
+     "ci95": [
+      -12.150518825919782,
+      -7.4700309791015735
+     ],
+     "ci98_75": [
+      -12.929173699047086,
+      -6.931109824859642
+     ]
+    },
+    "G_N": {
+     "mean": -2.086000687006215,
+     "ci95": [
+      -5.188347374148447,
+      0.981716043250743
+     ],
+     "ci98_75": [
+      -5.998691516963751,
+      1.9474227698170505
+     ]
+    },
+    "D_C": {
+     "mean": 0.7416544358742142,
+     "ci95": [
+      -4.590290166106424,
+      5.339809689057838
+     ],
+     "ci98_75": [
+      -6.3012188707428995,
+      6.3239042008644875
+     ]
+    },
+    "I": {
+     "mean": -7.605471067670112,
+     "ci95": [
+      -10.912941355967392,
+      -4.653611751537235
+     ],
+     "ci98_75": [
+      -11.94644060602763,
+      -3.911992033426619
+     ]
+    }
+   },
+   "variant_means": {
+    "fixed last week x N": -3.5724323142741152,
+    "NB(10) nominal": -9.324547981138558,
+    "fixed last week x NB(10)": -9.410423757923994,
+    "nominal without the trend": -2.1484557973956218,
+    "nominal without the periodic term": -12.386409767979265
+   },
+   "systems_present": [
+    "C/C",
+    "C/N",
+    "N/C",
+    "N/N",
+    "NB(10) nominal",
+    "fixed last week x N",
+    "fixed last week x NB(10)",
+    "nominal without the periodic term",
+    "nominal without the trend"
+   ],
+   "sign": "-",
+   "total_status": "not detectable",
+   "reading": "offsetting",
+   "flags": [
+    "interaction",
+    "offsetting_decision_first"
+   ],
+   "reading_at_95": "offsetting",
+   "total_status_at_95": "not detectable",
+   "class_minus_nb10": {
+    "mean": 7.980201730006557,
+    "ci": [
+     5.571322059446614,
+     10.443458446405371
+    ],
+    "equivalent": false,
+    "status_nb10_vs_class": "better than the class system"
+   },
+   "reference_rule": {
+    "N": {
+     "status": "reference rule suffices",
+     "sufficient": true,
+     "mean": 3.5724323142741152
+    },
+    "NB(10)": {
+     "status": "reference rule suffices",
+     "sufficient": true,
+     "mean": 0.08587577678543548
+    }
+   },
+   "recommended": "nominal without the periodic term",
+   "recommended_models": 1,
+   "hidden_component_gain": [
+    "NB(10) nominal",
+    "fixed last week x NB(10)",
+    "nominal without the periodic term"
+   ]
+  },
+  {
+   "source": "m5",
+   "setting": "w6",
+   "setting_name": "six initial weeks",
+   "n": 3029,
+   "S": 14.83030703202377,
+   "S_reference": 14.863321228128095,
+   "reading_level": 0.95,
+   "contrasts": {
+    "total": {
+     "mean": -1.9723514614545523,
+     "ci95": [
+      -6.441967803385727,
+      2.000614668505269
+     ],
+     "ci98_75": [
+      -7.894292957517944,
+      2.816309323186787
+     ]
+    },
+    "D_N": {
+     "mean": -0.8236682175374545,
+     "ci95": [
+      -4.641212789531331,
+      2.514729507271143
+     ],
+     "ci98_75": [
+      -5.716134430590829,
+      3.2956389813330746
+     ]
+    },
+    "G_C": {
+     "mean": -1.148683243917099,
+     "ci95": [
+      -3.488100600101552,
+      0.440193275189289
+     ],
+     "ci98_75": [
+      -4.196912215274036,
+      0.6855879765453785
+     ]
+    },
+    "G_N": {
+     "mean": -3.960285835132789,
+     "ci95": [
+      -7.263023717542235,
+      -1.265170271320435
+     ],
+     "ci98_75": [
+      -8.31608132632331,
+      -0.7282422789806644
+     ]
+    },
+    "D_C": {
+     "mean": 1.987934373678236,
+     "ci95": [
+      -0.7401630373097323,
+      4.413816526143623
+     ],
+     "ci98_75": [
+      -1.5906800078511045,
+      4.977737877529291
+     ]
+    },
+    "I": {
+     "mean": 2.8116025912156903,
+     "ci95": [
+      0.8270949696135983,
+      5.3790977264111755
+     ],
+     "ci98_75": [
+      0.4216000346131005,
+      6.170401522330507
+     ]
+    }
+   },
+   "variant_means": {
+    "fixed last week x N": -3.960285835132789,
+    "NB(10) nominal": -8.178802787115156,
+    "fixed last week x NB(10)": -8.28343091204559
+   },
+   "systems_present": [
+    "C/C",
+    "C/N",
+    "N/C",
+    "N/N",
+    "NB(10) nominal",
+    "fixed last week x N",
+    "fixed last week x NB(10)"
+   ],
+   "sign": "-",
+   "total_status": "not detectable",
+   "reading": "none",
+   "flags": [
+    "interaction"
+   ],
+   "reading_at_95": "none",
+   "total_status_at_95": "not detectable",
+   "class_minus_nb10": {
+    "mean": 6.206451325660604,
+    "ci": [
+     4.5055243143567045,
+     8.052829431258756
+    ],
+    "equivalent": false,
+    "status_nb10_vs_class": "better than the class system"
+   },
+   "reference_rule": {
+    "N": {
+     "status": "reference rule suffices",
+     "sufficient": true,
+     "mean": 3.960285835132789
+    },
+    "NB(10)": {
+     "status": "reference rule suffices",
+     "sufficient": true,
+     "mean": 0.10462812493043343
+    }
+   },
+   "recommended": "fixed last week x NB(10)",
+   "recommended_models": 1,
+   "hidden_component_gain": [
+    "NB(10) nominal",
+    "fixed last week x NB(10)"
+   ]
+  }
+ ],
+ "comparison_with_reference": [
+  {
+   "source": "retail",
+   "setting": "p0.5",
+   "sign_kept": true,
+   "direction_kept": true,
+   "reading_kept": false,
+   "reading_kept_at_95": false,
+   "nb10_equivalence_kept": false,
+   "reference_rule_kept": {
+    "N": true,
+    "NB(10)": true
+   }
+  },
+  {
+   "source": "retail",
+   "setting": "p2",
+   "sign_kept": true,
+   "direction_kept": true,
+   "reading_kept": false,
+   "reading_kept_at_95": false,
+   "nb10_equivalence_kept": false,
+   "reference_rule_kept": {
+    "N": false,
+    "NB(10)": true
+   }
+  },
+  {
+   "source": "retail",
+   "setting": "c2",
+   "sign_kept": true,
+   "direction_kept": true,
+   "reading_kept": false,
+   "reading_kept_at_95": false,
+   "nb10_equivalence_kept": false,
+   "reference_rule_kept": {
+    "N": false,
+    "NB(10)": true
+   }
+  },
+  {
+   "source": "retail",
+   "setting": "c9",
+   "sign_kept": true,
+   "direction_kept": true,
+   "reading_kept": true,
+   "reading_kept_at_95": true,
+   "nb10_equivalence_kept": false,
+   "reference_rule_kept": {
+    "N": true,
+    "NB(10)": true
+   }
+  },
+  {
+   "source": "retail",
+   "setting": "nosin",
+   "sign_kept": true,
+   "direction_kept": true,
+   "reading_kept": true,
+   "reading_kept_at_95": true,
+   "nb10_equivalence_kept": true,
+   "reference_rule_kept": {
+    "N": true,
+    "NB(10)": true
+   }
+  },
+  {
+   "source": "retail",
+   "setting": "w6",
+   "sign_kept": true,
+   "direction_kept": true,
+   "reading_kept": false,
+   "reading_kept_at_95": false,
+   "nb10_equivalence_kept": true,
+   "reference_rule_kept": {
+    "N": true,
+    "NB(10)": true
+   }
+  },
+  {
+   "source": "stw",
+   "setting": "p0.5",
+   "sign_kept": true,
+   "direction_kept": true,
+   "reading_kept": true,
+   "reading_kept_at_95": true,
+   "nb10_equivalence_kept": true,
+   "reference_rule_kept": {
+    "N": true,
+    "NB(10)": true
+   }
+  },
+  {
+   "source": "stw",
+   "setting": "p2",
+   "sign_kept": true,
+   "direction_kept": true,
+   "reading_kept": true,
+   "reading_kept_at_95": true,
+   "nb10_equivalence_kept": true,
+   "reference_rule_kept": {
+    "N": true,
+    "NB(10)": false
+   }
+  },
+  {
+   "source": "stw",
+   "setting": "c2",
+   "sign_kept": true,
+   "direction_kept": true,
+   "reading_kept": true,
+   "reading_kept_at_95": true,
+   "nb10_equivalence_kept": true,
+   "reference_rule_kept": {
+    "N": false,
+    "NB(10)": true
+   }
+  },
+  {
+   "source": "stw",
+   "setting": "c9",
+   "sign_kept": true,
+   "direction_kept": true,
+   "reading_kept": true,
+   "reading_kept_at_95": true,
+   "nb10_equivalence_kept": true,
+   "reference_rule_kept": {
+    "N": true,
+    "NB(10)": true
+   }
+  },
+  {
+   "source": "stw",
+   "setting": "nosin",
+   "sign_kept": true,
+   "direction_kept": true,
+   "reading_kept": true,
+   "reading_kept_at_95": true,
+   "nb10_equivalence_kept": true,
+   "reference_rule_kept": {
+    "N": false,
+    "NB(10)": true
+   }
+  },
+  {
+   "source": "stw",
+   "setting": "w6",
+   "sign_kept": true,
+   "direction_kept": true,
+   "reading_kept": true,
+   "reading_kept_at_95": true,
+   "nb10_equivalence_kept": true,
+   "reference_rule_kept": {
+    "N": false,
+    "NB(10)": true
+   }
+  },
+  {
+   "source": "grocery",
+   "setting": "c2",
+   "sign_kept": true,
+   "direction_kept": true,
+   "reading_kept": true,
+   "reading_kept_at_95": true,
+   "nb10_equivalence_kept": true,
+   "reference_rule_kept": {
+    "N": true,
+    "NB(10)": true
+   }
+  },
+  {
+   "source": "grocery",
+   "setting": "c9",
+   "sign_kept": true,
+   "direction_kept": true,
+   "reading_kept": true,
+   "reading_kept_at_95": true,
+   "nb10_equivalence_kept": true,
+   "reference_rule_kept": {
+    "N": true,
+    "NB(10)": true
+   }
+  },
+  {
+   "source": "grocery",
+   "setting": "nosin",
+   "sign_kept": false,
+   "direction_kept": false,
+   "reading_kept": false,
+   "reading_kept_at_95": false,
+   "nb10_equivalence_kept": true,
+   "reference_rule_kept": {
+    "N": true,
+    "NB(10)": true
+   }
+  },
+  {
+   "source": "grocery",
+   "setting": "w6",
+   "sign_kept": true,
+   "direction_kept": true,
+   "reading_kept": true,
+   "reading_kept_at_95": true,
+   "nb10_equivalence_kept": true,
+   "reference_rule_kept": {
+    "N": true,
+    "NB(10)": true
+   }
+  },
+  {
+   "source": "m5",
+   "setting": "c2",
+   "sign_kept": true,
+   "direction_kept": true,
+   "reading_kept": true,
+   "reading_kept_at_95": true,
+   "nb10_equivalence_kept": true,
+   "reference_rule_kept": {
+    "N": true,
+    "NB(10)": true
+   }
+  },
+  {
+   "source": "m5",
+   "setting": "c9",
+   "sign_kept": false,
+   "direction_kept": true,
+   "reading_kept": true,
+   "reading_kept_at_95": true,
+   "nb10_equivalence_kept": true,
+   "reference_rule_kept": {
+    "N": true,
+    "NB(10)": true
+   }
+  },
+  {
+   "source": "m5",
+   "setting": "w6",
+   "sign_kept": false,
+   "direction_kept": true,
+   "reading_kept": false,
+   "reading_kept_at_95": false,
+   "nb10_equivalence_kept": true,
+   "reference_rule_kept": {
+    "N": true,
+    "NB(10)": true
+   }
+  }
+ ],
+ "summary": {
+  "cells": 23,
+  "cells_compared": 19,
+  "sign_kept": 16,
+  "direction_kept": 18,
+  "reading_kept": 13,
+  "reading_kept_at_95": 13,
+  "nb10_equivalence_kept": 15,
+  "recommended_single_model": 21
+ }
+}

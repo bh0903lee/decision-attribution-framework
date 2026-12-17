@@ -1,0 +1,735 @@
+{
+  "experiment": "v5",
+  "topic": "daf",
+  "protocol_version": 10,
+  "robust_kappas": [
+    0.0,
+    0.25,
+    0.5
+  ],
+  "robust_sizes": [
+    null,
+    10
+  ],
+  "robust_kappas_m": [
+    0.0,
+    0.15,
+    0.3
+  ],
+  "robust_sigma_scales": [
+    0.5,
+    1.0,
+    2.0
+  ],
+  "maintenance_grid_refine": 8,
+  "observation_steps": 20,
+  "target": 0.8,
+  "action_cost": 0.01,
+  "intervention": 0.4,
+  "reward_steps": 10,
+  "depth": 500,
+  "tasks": [
+    "retail",
+    "stw"
+  ],
+  "instances_per_seed": 10,
+  "real_instances_per_seed": 50,
+  "split": "test",
+  "conditions": {
+    "inventory": [
+      {
+        "name": "inv_k0.0_ps0.5",
+        "true_kappa": 0.0,
+        "belief_kappa": 0.0,
+        "prior_scale": 0.5,
+        "cost": [
+          4.0,
+          1.0
+        ],
+        "primary": false
+      },
+      {
+        "name": "inv_k0.05_ps0.5",
+        "true_kappa": 0.05,
+        "belief_kappa": 0.0,
+        "prior_scale": 0.5,
+        "cost": [
+          4.0,
+          1.0
+        ],
+        "primary": false
+      },
+      {
+        "name": "inv_k0.1_ps0.5",
+        "true_kappa": 0.1,
+        "belief_kappa": 0.0,
+        "prior_scale": 0.5,
+        "cost": [
+          4.0,
+          1.0
+        ],
+        "primary": false
+      },
+      {
+        "name": "inv_k0.15_ps0.5",
+        "true_kappa": 0.15,
+        "belief_kappa": 0.0,
+        "prior_scale": 0.5,
+        "cost": [
+          4.0,
+          1.0
+        ],
+        "primary": false
+      },
+      {
+        "name": "inv_k0.2_ps0.5",
+        "true_kappa": 0.2,
+        "belief_kappa": 0.0,
+        "prior_scale": 0.5,
+        "cost": [
+          4.0,
+          1.0
+        ],
+        "primary": false
+      },
+      {
+        "name": "inv_k0.3_ps0.5",
+        "true_kappa": 0.3,
+        "belief_kappa": 0.0,
+        "prior_scale": 0.5,
+        "cost": [
+          4.0,
+          1.0
+        ],
+        "primary": false
+      },
+      {
+        "name": "inv_k0.4_ps0.5",
+        "true_kappa": 0.4,
+        "belief_kappa": 0.0,
+        "prior_scale": 0.5,
+        "cost": [
+          4.0,
+          1.0
+        ],
+        "primary": false
+      },
+      {
+        "name": "inv_k0.5_ps0.5",
+        "true_kappa": 0.5,
+        "belief_kappa": 0.0,
+        "prior_scale": 0.5,
+        "cost": [
+          4.0,
+          1.0
+        ],
+        "primary": false
+      },
+      {
+        "name": "inv_k0.0_ps1.0",
+        "true_kappa": 0.0,
+        "belief_kappa": 0.0,
+        "prior_scale": 1.0,
+        "cost": [
+          4.0,
+          1.0
+        ],
+        "primary": false
+      },
+      {
+        "name": "inv_k0.05_ps1.0",
+        "true_kappa": 0.05,
+        "belief_kappa": 0.0,
+        "prior_scale": 1.0,
+        "cost": [
+          4.0,
+          1.0
+        ],
+        "primary": false
+      },
+      {
+        "name": "inv_k0.1_ps1.0",
+        "true_kappa": 0.1,
+        "belief_kappa": 0.0,
+        "prior_scale": 1.0,
+        "cost": [
+          4.0,
+          1.0
+        ],
+        "primary": false
+      },
+      {
+        "name": "inv_k0.15_ps1.0",
+        "true_kappa": 0.15,
+        "belief_kappa": 0.0,
+        "prior_scale": 1.0,
+        "cost": [
+          4.0,
+          1.0
+        ],
+        "primary": false
+      },
+      {
+        "name": "inv_k0.2_ps1.0",
+        "true_kappa": 0.2,
+        "belief_kappa": 0.0,
+        "prior_scale": 1.0,
+        "cost": [
+          4.0,
+          1.0
+        ],
+        "primary": false
+      },
+      {
+        "name": "inv_k0.3_ps1.0",
+        "true_kappa": 0.3,
+        "belief_kappa": 0.0,
+        "prior_scale": 1.0,
+        "cost": [
+          4.0,
+          1.0
+        ],
+        "primary": false
+      },
+      {
+        "name": "inv_k0.4_ps1.0",
+        "true_kappa": 0.4,
+        "belief_kappa": 0.0,
+        "prior_scale": 1.0,
+        "cost": [
+          4.0,
+          1.0
+        ],
+        "primary": false
+      },
+      {
+        "name": "inv_k0.5_ps1.0",
+        "true_kappa": 0.5,
+        "belief_kappa": 0.0,
+        "prior_scale": 1.0,
+        "cost": [
+          4.0,
+          1.0
+        ],
+        "primary": false
+      },
+      {
+        "name": "inv_k0.0_ps2.0",
+        "true_kappa": 0.0,
+        "belief_kappa": 0.0,
+        "prior_scale": 2.0,
+        "cost": [
+          4.0,
+          1.0
+        ],
+        "primary": false
+      },
+      {
+        "name": "inv_k0.05_ps2.0",
+        "true_kappa": 0.05,
+        "belief_kappa": 0.0,
+        "prior_scale": 2.0,
+        "cost": [
+          4.0,
+          1.0
+        ],
+        "primary": false
+      },
+      {
+        "name": "inv_k0.1_ps2.0",
+        "true_kappa": 0.1,
+        "belief_kappa": 0.0,
+        "prior_scale": 2.0,
+        "cost": [
+          4.0,
+          1.0
+        ],
+        "primary": false
+      },
+      {
+        "name": "inv_k0.15_ps2.0",
+        "true_kappa": 0.15,
+        "belief_kappa": 0.0,
+        "prior_scale": 2.0,
+        "cost": [
+          4.0,
+          1.0
+        ],
+        "primary": false
+      },
+      {
+        "name": "inv_k0.2_ps2.0",
+        "true_kappa": 0.2,
+        "belief_kappa": 0.0,
+        "prior_scale": 2.0,
+        "cost": [
+          4.0,
+          1.0
+        ],
+        "primary": false
+      },
+      {
+        "name": "inv_k0.3_ps2.0",
+        "true_kappa": 0.3,
+        "belief_kappa": 0.0,
+        "prior_scale": 2.0,
+        "cost": [
+          4.0,
+          1.0
+        ],
+        "primary": false
+      },
+      {
+        "name": "inv_k0.4_ps2.0",
+        "true_kappa": 0.4,
+        "belief_kappa": 0.0,
+        "prior_scale": 2.0,
+        "cost": [
+          4.0,
+          1.0
+        ],
+        "primary": false
+      },
+      {
+        "name": "inv_k0.5_ps2.0",
+        "true_kappa": 0.5,
+        "belief_kappa": 0.0,
+        "prior_scale": 2.0,
+        "cost": [
+          4.0,
+          1.0
+        ],
+        "primary": false
+      }
+    ],
+    "maintenance": [
+      {
+        "name": "m_k0.0_pc0.0",
+        "true_kappa": 0.0,
+        "true_sigma": 0.1,
+        "belief_kappa": 0.0,
+        "prior_concentration": 0.0,
+        "primary": false
+      },
+      {
+        "name": "m_k0.05_pc0.0",
+        "true_kappa": 0.05,
+        "true_sigma": 0.1,
+        "belief_kappa": 0.0,
+        "prior_concentration": 0.0,
+        "primary": false
+      },
+      {
+        "name": "m_k0.1_pc0.0",
+        "true_kappa": 0.1,
+        "true_sigma": 0.1,
+        "belief_kappa": 0.0,
+        "prior_concentration": 0.0,
+        "primary": false
+      },
+      {
+        "name": "m_k0.15_pc0.0",
+        "true_kappa": 0.15,
+        "true_sigma": 0.1,
+        "belief_kappa": 0.0,
+        "prior_concentration": 0.0,
+        "primary": true
+      },
+      {
+        "name": "m_k0.2_pc0.0",
+        "true_kappa": 0.2,
+        "true_sigma": 0.1,
+        "belief_kappa": 0.0,
+        "prior_concentration": 0.0,
+        "primary": false
+      },
+      {
+        "name": "m_k0.3_pc0.0",
+        "true_kappa": 0.3,
+        "true_sigma": 0.1,
+        "belief_kappa": 0.0,
+        "prior_concentration": 0.0,
+        "primary": false
+      },
+      {
+        "name": "m_k0.0_pc1.0",
+        "true_kappa": 0.0,
+        "true_sigma": 0.1,
+        "belief_kappa": 0.0,
+        "prior_concentration": 1.0,
+        "primary": false
+      },
+      {
+        "name": "m_k0.05_pc1.0",
+        "true_kappa": 0.05,
+        "true_sigma": 0.1,
+        "belief_kappa": 0.0,
+        "prior_concentration": 1.0,
+        "primary": false
+      },
+      {
+        "name": "m_k0.1_pc1.0",
+        "true_kappa": 0.1,
+        "true_sigma": 0.1,
+        "belief_kappa": 0.0,
+        "prior_concentration": 1.0,
+        "primary": false
+      },
+      {
+        "name": "m_k0.15_pc1.0",
+        "true_kappa": 0.15,
+        "true_sigma": 0.1,
+        "belief_kappa": 0.0,
+        "prior_concentration": 1.0,
+        "primary": false
+      },
+      {
+        "name": "m_k0.2_pc1.0",
+        "true_kappa": 0.2,
+        "true_sigma": 0.1,
+        "belief_kappa": 0.0,
+        "prior_concentration": 1.0,
+        "primary": false
+      },
+      {
+        "name": "m_k0.3_pc1.0",
+        "true_kappa": 0.3,
+        "true_sigma": 0.1,
+        "belief_kappa": 0.0,
+        "prior_concentration": 1.0,
+        "primary": false
+      },
+      {
+        "name": "m_k0.0_pc4.0",
+        "true_kappa": 0.0,
+        "true_sigma": 0.1,
+        "belief_kappa": 0.0,
+        "prior_concentration": 4.0,
+        "primary": false
+      },
+      {
+        "name": "m_k0.05_pc4.0",
+        "true_kappa": 0.05,
+        "true_sigma": 0.1,
+        "belief_kappa": 0.0,
+        "prior_concentration": 4.0,
+        "primary": false
+      },
+      {
+        "name": "m_k0.1_pc4.0",
+        "true_kappa": 0.1,
+        "true_sigma": 0.1,
+        "belief_kappa": 0.0,
+        "prior_concentration": 4.0,
+        "primary": false
+      },
+      {
+        "name": "m_k0.15_pc4.0",
+        "true_kappa": 0.15,
+        "true_sigma": 0.1,
+        "belief_kappa": 0.0,
+        "prior_concentration": 4.0,
+        "primary": false
+      },
+      {
+        "name": "m_k0.2_pc4.0",
+        "true_kappa": 0.2,
+        "true_sigma": 0.1,
+        "belief_kappa": 0.0,
+        "prior_concentration": 4.0,
+        "primary": false
+      },
+      {
+        "name": "m_k0.3_pc4.0",
+        "true_kappa": 0.3,
+        "true_sigma": 0.1,
+        "belief_kappa": 0.0,
+        "prior_concentration": 4.0,
+        "primary": false
+      }
+    ],
+    "retail": [
+      {
+        "belief_kappa": 0.0,
+        "cost": [
+          4.0,
+          1.0
+        ],
+        "prior_scale": 1.0,
+        "primary": true,
+        "name": "retail_nb2",
+        "belief_size": 2
+      },
+      {
+        "belief_kappa": 0.0,
+        "cost": [
+          4.0,
+          1.0
+        ],
+        "prior_scale": 1.0,
+        "primary": false,
+        "name": "retail_nb5",
+        "belief_size": 5
+      },
+      {
+        "belief_kappa": 0.0,
+        "cost": [
+          4.0,
+          1.0
+        ],
+        "prior_scale": 1.0,
+        "primary": false,
+        "name": "retail_nb20",
+        "belief_size": 20
+      },
+      {
+        "belief_kappa": 0.0,
+        "cost": [
+          4.0,
+          1.0
+        ],
+        "prior_scale": 1.0,
+        "primary": false,
+        "name": "retail_nb50",
+        "belief_size": 50
+      },
+      {
+        "belief_kappa": 0.0,
+        "cost": [
+          4.0,
+          1.0
+        ],
+        "prior_scale": 1.0,
+        "primary": false,
+        "name": "retail_dispgrid",
+        "robust_kappas": [
+          0.0
+        ],
+        "robust_sizes": [
+          null,
+          2,
+          5,
+          10,
+          20,
+          50
+        ]
+      }
+    ],
+    "turbofan": [
+      {
+        "name": "turbofan_pc0",
+        "belief_kappa": 0.0,
+        "prior_concentration": 0.0,
+        "primary": true
+      }
+    ],
+    "stw": [
+      {
+        "belief_kappa": 0.0,
+        "cost": [
+          4.0,
+          1.0
+        ],
+        "prior_scale": 1.0,
+        "primary": false,
+        "name": "stw_ps1"
+      },
+      {
+        "belief_kappa": 0.0,
+        "cost": [
+          4.0,
+          1.0
+        ],
+        "prior_scale": 1.0,
+        "primary": false,
+        "name": "stw_nb2",
+        "belief_size": 2
+      },
+      {
+        "belief_kappa": 0.0,
+        "cost": [
+          4.0,
+          1.0
+        ],
+        "prior_scale": 1.0,
+        "primary": false,
+        "name": "stw_nb5",
+        "belief_size": 5
+      },
+      {
+        "belief_kappa": 0.0,
+        "cost": [
+          4.0,
+          1.0
+        ],
+        "prior_scale": 1.0,
+        "primary": false,
+        "name": "stw_nb10",
+        "belief_size": 10
+      },
+      {
+        "belief_kappa": 0.0,
+        "cost": [
+          4.0,
+          1.0
+        ],
+        "prior_scale": 1.0,
+        "primary": false,
+        "name": "stw_nb20",
+        "belief_size": 20
+      },
+      {
+        "belief_kappa": 0.0,
+        "cost": [
+          4.0,
+          1.0
+        ],
+        "prior_scale": 1.0,
+        "primary": false,
+        "name": "stw_nb50",
+        "belief_size": 50
+      },
+      {
+        "belief_kappa": 0.0,
+        "cost": [
+          4.0,
+          1.0
+        ],
+        "prior_scale": 1.0,
+        "primary": false,
+        "name": "stw_curv",
+        "robust_sizes": [
+          null
+        ]
+      },
+      {
+        "belief_kappa": 0.0,
+        "cost": [
+          4.0,
+          1.0
+        ],
+        "prior_scale": 1.0,
+        "primary": false,
+        "name": "stw_disp",
+        "robust_kappas": [
+          0.0
+        ]
+      },
+      {
+        "belief_kappa": 0.0,
+        "cost": [
+          4.0,
+          1.0
+        ],
+        "prior_scale": 1.0,
+        "primary": false,
+        "name": "stw_dispgrid",
+        "robust_kappas": [
+          0.0
+        ],
+        "robust_sizes": [
+          null,
+          2,
+          5,
+          10,
+          20,
+          50
+        ]
+      }
+    ]
+  },
+  "stage": "main",
+  "seeds": [
+    97001,
+    97002,
+    97003,
+    97004,
+    97005,
+    97006,
+    97007,
+    97008,
+    97009,
+    97010,
+    97011,
+    97012,
+    97013,
+    97014,
+    97015,
+    97016,
+    97017,
+    97018,
+    97019,
+    97020,
+    97021,
+    97022,
+    97023,
+    97024,
+    97025,
+    97026,
+    97027,
+    97028,
+    97029,
+    97030,
+    97031,
+    97032,
+    97033,
+    97034,
+    97035,
+    97036,
+    97037,
+    97038,
+    97039,
+    97040,
+    97041,
+    97042,
+    97043,
+    97044,
+    97045,
+    97046,
+    97047,
+    97048,
+    97049,
+    97050,
+    97051,
+    97052,
+    97053,
+    97054,
+    97055,
+    97056,
+    97057,
+    97058,
+    97059,
+    97060,
+    97061,
+    97062,
+    97063,
+    97064,
+    97065,
+    97066,
+    97067,
+    97068,
+    97069,
+    97070,
+    97071,
+    97072,
+    97073,
+    97074,
+    97075,
+    97076,
+    97077,
+    97078,
+    97079,
+    97080,
+    97081,
+    97082,
+    97083,
+    97084,
+    97085,
+    97086,
+    97087,
+    97088,
+    97089,
+    97090
+  ],
+  "real_block_base": 97001
+}

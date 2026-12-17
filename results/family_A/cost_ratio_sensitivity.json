@@ -1,0 +1,881 @@
+{
+ "cells": [
+  {
+   "source": "gift_retail",
+   "cost_ratio": "2:1",
+   "critical_fractile": 0.6666666666666666,
+   "n": 4489,
+   "clusters": 1842,
+   "S": 42.692581866785474,
+   "total": {
+    "mean": -0.0023011056786696378,
+    "interval": [
+     -0.009801143516337617,
+     0.004948923001839381
+    ],
+    "level": 0.95
+   },
+   "D_N": {
+    "mean": -0.0037986506441530523,
+    "interval": [
+     -0.011320646507322764,
+     0.0036345418685040337
+    ],
+    "level": 0.95
+   },
+   "G_C": {
+    "mean": 0.0014975449654834147,
+    "interval": [
+     -0.0023387613420007905,
+     0.005450761424730232
+    ],
+    "level": 0.95
+   },
+   "G_N": {
+    "mean": 4.696134038101301e-05,
+    "interval": [
+     -0.002756041490813091,
+     0.0028502783637492715
+    ],
+    "level": 0.95
+   },
+   "D_C": {
+    "mean": -0.0023480670190506505,
+    "interval": [
+     -0.009123315473138965,
+     0.004403832074090479
+    ],
+    "level": 0.95
+   },
+   "interaction": {
+    "mean": 0.001450583625102402,
+    "interval": [
+     -0.001789071563527192,
+     0.004685736907112376
+    ],
+    "level": 0.95
+   },
+   "nb": {
+    "mean": -0.01916022687545331,
+    "interval": [
+     -0.02677335614121008,
+     -0.01151426335800403
+    ],
+    "level": 0.95
+   },
+   "class_minus_nb": {
+    "mean": 0.01685912119678367,
+    "interval": [
+     0.011594318897320363,
+     0.02204427576341605
+    ],
+    "level": 0.95
+   },
+   "nb_no_measurement": {
+    "mean": -0.15732049027639358,
+    "interval": [
+     -0.1762373485100706,
+     -0.13891192659352722
+    ],
+    "level": 0.95
+   },
+   "class_vs_nominal": {
+    "better": 0.3577634216974827,
+    "same": 0.05747382490532413,
+    "worse": 0.5847627533971932,
+    "median_difference": 1.0,
+    "mean_difference": -0.09824014257072845
+   },
+   "mean_loss": {
+    "none": 42.692581866785474,
+    "evsi": 29.693472933838272,
+    "evsi_design_bma_act": 29.531298730229448,
+    "bma_design_evsi_act": 29.695477834707063,
+    "bma_evsi": 29.59523279126754,
+    "nb10_nominal": 28.875473379371797
+   },
+   "worst_decile_loss": {
+    "none": 179.47661469933186,
+    "evsi": 135.79510022271714,
+    "evsi_design_bma_act": 127.69042316258351,
+    "bma_design_evsi_act": 135.6347438752784,
+    "bma_evsi": 128.0556792873051,
+    "nb10_nominal": 128.4632516703786
+   },
+   "mean_order": {
+    "none": 39.87213187792381,
+    "evsi": 27.519269325016708,
+    "evsi_design_bma_act": 32.065270661617284,
+    "bma_design_evsi_act": 27.690354199153486,
+    "bma_evsi": 32.00891067052796,
+    "nb10_nominal": 28.79772777901537
+   },
+   "share_orders_at_largest_order": {
+    "none": 0.04611271998217866,
+    "evsi": 0.0013366005791935842,
+    "evsi_design_bma_act": 0.001559367342392515,
+    "bma_design_evsi_act": 0.0013366005791935842,
+    "bma_evsi": 0.001559367342392515,
+    "nb10_nominal": 0.0
+   }
+  },
+  {
+   "source": "gift_retail",
+   "cost_ratio": "4:1",
+   "critical_fractile": 0.8,
+   "n": 4489,
+   "clusters": 1842,
+   "S": 60.42927155268434,
+   "total": {
+    "mean": -0.04343322261830595,
+    "interval": [
+     -0.05468746386842015,
+     -0.0327272879377811
+    ],
+    "level": 0.95
+   },
+   "D_N": {
+    "mean": -0.04576303051974622,
+    "interval": [
+     -0.057316219793671096,
+     -0.034887158850131814
+    ],
+    "level": 0.95
+   },
+   "G_C": {
+    "mean": 0.0023298079014402785,
+    "interval": [
+     -0.0017398212633771223,
+     0.0065779617689519
+    ],
+    "level": 0.95
+   },
+   "G_N": {
+    "mean": -0.0023998495946797806,
+    "interval": [
+     -0.005896432316271366,
+     0.00037619971277464515
+    ],
+    "level": 0.95
+   },
+   "D_C": {
+    "mean": -0.04103337302362616,
+    "interval": [
+     -0.051447590688065446,
+     -0.03110219844295988
+    ],
+    "level": 0.95
+   },
+   "interaction": {
+    "mean": 0.004729657496120059,
+    "interval": [
+     0.0007024592739760681,
+     0.009240092590618547
+    ],
+    "level": 0.95
+   },
+   "nb": {
+    "mean": -0.038707251527093235,
+    "interval": [
+     -0.0489227629113149,
+     -0.028842818125584625
+    ],
+    "level": 0.95
+   },
+   "class_minus_nb": {
+    "mean": -0.004725971091212717,
+    "interval": [
+     -0.01071934419932144,
+     0.001147640292569434
+    ],
+    "level": 0.95
+   },
+   "nb_no_measurement": {
+    "mean": -0.13260367092200673,
+    "interval": [
+     -0.1529021055336762,
+     -0.11289652819864544
+    ],
+    "level": 0.95
+   },
+   "class_vs_nominal": {
+    "better": 0.318333704611272,
+    "same": 0.03141011361104923,
+    "worse": 0.6502561817776787,
+    "median_difference": 2.0,
+    "mean_difference": -2.624638004009802
+   },
+   "mean_loss": {
+    "none": 60.42927155268434,
+    "evsi": 46.2294497660949,
+    "evsi_design_bma_act": 43.46402316774337,
+    "bma_design_evsi_act": 46.0844286032524,
+    "bma_evsi": 43.6048117620851,
+    "nb10_nominal": 43.89039875250612
+   },
+   "worst_decile_loss": {
+    "none": 265.87305122494433,
+    "evsi": 244.0890868596882,
+    "evsi_design_bma_act": 215.03786191536747,
+    "bma_design_evsi_act": 242.96881959910914,
+    "bma_evsi": 215.7193763919822,
+    "nb10_nominal": 225.40311804008908
+   },
+   "mean_order": {
+    "none": 44.50701715304076,
+    "evsi": 30.113388282468257,
+    "evsi_design_bma_act": 36.77210960124749,
+    "bma_design_evsi_act": 30.315883270216084,
+    "bma_evsi": 36.72243261305413,
+    "nb10_nominal": 33.15526843394966
+   },
+   "share_orders_at_largest_order": {
+    "none": 0.05635999108932947,
+    "evsi": 0.0020049008687903764,
+    "evsi_design_bma_act": 0.004009801737580753,
+    "bma_design_evsi_act": 0.0020049008687903764,
+    "bma_evsi": 0.004009801737580753,
+    "nb10_nominal": 0.0013366005791935842
+   }
+  },
+  {
+   "source": "gift_retail",
+   "cost_ratio": "9:1",
+   "critical_fractile": 0.9,
+   "n": 4489,
+   "clusters": 1842,
+   "S": 95.957451548229,
+   "total": {
+    "mean": -0.12021042221412272,
+    "interval": [
+     -0.13751818207912178,
+     -0.10331636163255467
+    ],
+    "level": 0.95
+   },
+   "D_N": {
+    "mean": -0.12545704847093345,
+    "interval": [
+     -0.14332666868928787,
+     -0.10768636849353425
+    ],
+    "level": 0.95
+   },
+   "G_C": {
+    "mean": 0.005246626256810747,
+    "interval": [
+     0.001052142287686576,
+     0.010281922234223589
+    ],
+    "level": 0.95
+   },
+   "G_N": {
+    "mean": -0.0009053912567062795,
+    "interval": [
+     -0.003346864571824627,
+     0.00162037574409379
+    ],
+    "level": 0.95
+   },
+   "D_C": {
+    "mean": -0.11930503095741643,
+    "interval": [
+     -0.13648965452526438,
+     -0.10332803554531429
+    ],
+    "level": 0.95
+   },
+   "interaction": {
+    "mean": 0.006152017513517027,
+    "interval": [
+     0.0009056879283101148,
+     0.012280350048310235
+    ],
+    "level": 0.95
+   },
+   "nb": {
+    "mean": -0.08636736134165056,
+    "interval": [
+     -0.10142870619185826,
+     -0.07172554865427508
+    ],
+    "level": 0.95
+   },
+   "class_minus_nb": {
+    "mean": -0.033843060872472165,
+    "interval": [
+     -0.04176194140467349,
+     -0.02640839193674709
+    ],
+    "level": 0.95
+   },
+   "nb_no_measurement": {
+    "mean": -0.15042495351164123,
+    "interval": [
+     -0.17733816542851882,
+     -0.12512537727624465
+    ],
+    "level": 0.95
+   },
+   "class_vs_nominal": {
+    "better": 0.27734462018266876,
+    "same": 0.01537090666072622,
+    "worse": 0.707284473156605,
+    "median_difference": 3.0,
+    "mean_difference": -11.535085765203831
+   },
+   "mean_loss": {
+    "none": 95.957451548229,
+    "evsi": 81.49565604811762,
+    "evsi_design_bma_act": 69.45711739808421,
+    "bma_design_evsi_act": 81.40877701047003,
+    "bma_evsi": 69.96057028291379,
+    "nb10_nominal": 73.2080641568278
+   },
+   "worst_decile_loss": {
+    "none": 520.5567928730512,
+    "evsi": 512.619153674833,
+    "evsi_design_bma_act": 413.1603563474388,
+    "bma_design_evsi_act": 511.89755011135856,
+    "bma_evsi": 416.3563474387528,
+    "nb10_nominal": 451.8218262806236
+   },
+   "mean_order": {
+    "none": 49.817999554466475,
+    "evsi": 33.11517041657385,
+    "evsi_design_bma_act": 42.61149476498107,
+    "bma_design_evsi_act": 33.27779015370907,
+    "bma_evsi": 42.48451770995767,
+    "nb10_nominal": 38.4163510804188
+   },
+   "share_orders_at_largest_order": {
+    "none": 0.06437959456449098,
+    "evsi": 0.00311873468478503,
+    "evsi_design_bma_act": 0.00913343729115616,
+    "bma_design_evsi_act": 0.00311873468478503,
+    "bma_evsi": 0.00913343729115616,
+    "nb10_nominal": 0.004232568500779683
+   }
+  },
+  {
+   "source": "weekly_sales",
+   "cost_ratio": "2:1",
+   "critical_fractile": 0.6666666666666666,
+   "n": 1554,
+   "clusters": 536,
+   "S": 7.1441441441441444,
+   "total": {
+    "mean": 0.06233111151143937,
+    "interval": [
+     0.04130669656672685,
+     0.08378634127042998
+    ],
+    "level": 0.95
+   },
+   "D_N": {
+    "mean": 0.06233111151143937,
+    "interval": [
+     0.04117420878796234,
+     0.08324853891738891
+    ],
+    "level": 0.95
+   },
+   "G_C": {
+    "mean": 0.0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "level": 0.95
+   },
+   "G_N": {
+    "mean": 0.0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "level": 0.95
+   },
+   "D_C": {
+    "mean": 0.06233111151143937,
+    "interval": [
+     0.041674664904343385,
+     0.08331627671682634
+    ],
+    "level": 0.95
+   },
+   "interaction": {
+    "mean": 0.0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "level": 0.95
+   },
+   "nb": {
+    "mean": -0.002792289677535579,
+    "interval": [
+     -0.01989294056831097,
+     0.014304312589998276
+    ],
+    "level": 0.95
+   },
+   "class_minus_nb": {
+    "mean": 0.06512340118897496,
+    "interval": [
+     0.051855629501922754,
+     0.07816906559837926
+    ],
+    "level": 0.95
+   },
+   "nb_no_measurement": {
+    "mean": -0.07413078724554134,
+    "interval": [
+     -0.10412763437912533,
+     -0.044906717801561774
+    ],
+    "level": 0.95
+   },
+   "class_vs_nominal": {
+    "better": 0.2438867438867439,
+    "same": 0.1036036036036036,
+    "worse": 0.6525096525096525,
+    "median_difference": 1.0,
+    "mean_difference": 0.4453024453024453
+   },
+   "mean_loss": {
+    "none": 7.1441441441441444,
+    "evsi": 5.361003861003861,
+    "evsi_design_bma_act": 5.806306306306307,
+    "bma_design_evsi_act": 5.361003861003861,
+    "bma_evsi": 5.806306306306307,
+    "nb10_nominal": 5.341055341055341
+   },
+   "worst_decile_loss": {
+    "none": 25.596153846153847,
+    "evsi": 18.256410256410255,
+    "evsi_design_bma_act": 18.314102564102566,
+    "bma_design_evsi_act": 18.256410256410255,
+    "bma_evsi": 18.314102564102566,
+    "nb10_nominal": 16.897435897435898
+   },
+   "mean_order": {
+    "none": 18.00965250965251,
+    "evsi": 15.54890604890605,
+    "evsi_design_bma_act": 17.486486486486488,
+    "bma_design_evsi_act": 15.54890604890605,
+    "bma_evsi": 17.486486486486488,
+    "nb10_nominal": 16.55984555984556
+   },
+   "share_orders_at_largest_order": {
+    "none": 0.0,
+    "evsi": 0.0,
+    "evsi_design_bma_act": 0.0,
+    "bma_design_evsi_act": 0.0,
+    "bma_evsi": 0.0,
+    "nb10_nominal": 0.0
+   }
+  },
+  {
+   "source": "weekly_sales",
+   "cost_ratio": "4:1",
+   "critical_fractile": 0.8,
+   "n": 1554,
+   "clusters": 536,
+   "S": 10.01029601029601,
+   "total": {
+    "mean": 0.06499100025713551,
+    "interval": [
+     0.038773482888054545,
+     0.0908514640064146
+    ],
+    "level": 0.95
+   },
+   "D_N": {
+    "mean": 0.06499100025713551,
+    "interval": [
+     0.038466141881883575,
+     0.09073951770912059
+    ],
+    "level": 0.95
+   },
+   "G_C": {
+    "mean": 0.0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "level": 0.95
+   },
+   "G_N": {
+    "mean": 0.0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "level": 0.95
+   },
+   "D_C": {
+    "mean": 0.06499100025713551,
+    "interval": [
+     0.03881287806486546,
+     0.09043201065049761
+    ],
+    "level": 0.95
+   },
+   "interaction": {
+    "mean": 0.0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "level": 0.95
+   },
+   "nb": {
+    "mean": 0.018256621239393162,
+    "interval": [
+     -0.006724560346709177,
+     0.04281420819851059
+    ],
+    "level": 0.95
+   },
+   "class_minus_nb": {
+    "mean": 0.046734379017742356,
+    "interval": [
+     0.03681733892238929,
+     0.056863564266256786
+    ],
+    "level": 0.95
+   },
+   "nb_no_measurement": {
+    "mean": 0.004049884289020314,
+    "interval": [
+     -0.02411561467031839,
+     0.031166861175365723
+    ],
+    "level": 0.95
+   },
+   "class_vs_nominal": {
+    "better": 0.1640926640926641,
+    "same": 0.05148005148005148,
+    "worse": 0.7844272844272844,
+    "median_difference": 2.0,
+    "mean_difference": 0.6505791505791506
+   },
+   "mean_loss": {
+    "none": 10.01029601029601,
+    "evsi": 7.156370656370656,
+    "evsi_design_bma_act": 7.806949806949807,
+    "bma_design_evsi_act": 7.156370656370656,
+    "bma_evsi": 7.806949806949807,
+    "nb10_nominal": 7.339124839124839
+   },
+   "worst_decile_loss": {
+    "none": 34.493589743589745,
+    "evsi": 24.92948717948718,
+    "evsi_design_bma_act": 23.26923076923077,
+    "bma_design_evsi_act": 24.92948717948718,
+    "bma_evsi": 23.26923076923077,
+    "nb10_nominal": 22.442307692307693
+   },
+   "mean_order": {
+    "none": 21.74903474903475,
+    "evsi": 17.60810810810811,
+    "evsi_design_bma_act": 20.153796653796654,
+    "bma_design_evsi_act": 17.60810810810811,
+    "bma_evsi": 20.153796653796654,
+    "nb10_nominal": 19.386743886743886
+   },
+   "share_orders_at_largest_order": {
+    "none": 0.0,
+    "evsi": 0.0,
+    "evsi_design_bma_act": 0.0,
+    "bma_design_evsi_act": 0.0,
+    "bma_evsi": 0.0,
+    "nb10_nominal": 0.0
+   }
+  },
+  {
+   "source": "weekly_sales",
+   "cost_ratio": "9:1",
+   "critical_fractile": 0.9,
+   "n": 1554,
+   "clusters": 536,
+   "S": 13.865508365508365,
+   "total": {
+    "mean": 0.08998932566018471,
+    "interval": [
+     0.05527436464265028,
+     0.12303951784072116
+    ],
+    "level": 0.95
+   },
+   "D_N": {
+    "mean": 0.08998932566018471,
+    "interval": [
+     0.054796011105239906,
+     0.1235651175812386
+    ],
+    "level": 0.95
+   },
+   "G_C": {
+    "mean": 0.0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "level": 0.95
+   },
+   "G_N": {
+    "mean": 0.0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "level": 0.95
+   },
+   "D_C": {
+    "mean": 0.08998932566018471,
+    "interval": [
+     0.05509998767088401,
+     0.12298221116104747
+    ],
+    "level": 0.95
+   },
+   "interaction": {
+    "mean": 0.0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "level": 0.95
+   },
+   "nb": {
+    "mean": 0.062143221794217295,
+    "interval": [
+     0.028279098834588984,
+     0.09573218443224758
+    ],
+    "level": 0.95
+   },
+   "class_minus_nb": {
+    "mean": 0.02784610386596742,
+    "interval": [
+     0.01978699015514755,
+     0.035732464277649735
+    ],
+    "level": 0.95
+   },
+   "nb_no_measurement": {
+    "mean": 0.09272752587367152,
+    "interval": [
+     0.06363103974732913,
+     0.12069983894558092
+    ],
+    "level": 0.95
+   },
+   "class_vs_nominal": {
+    "better": 0.08365508365508366,
+    "same": 0.021879021879021878,
+    "worse": 0.8944658944658944,
+    "median_difference": 2.0,
+    "mean_difference": 1.2477477477477477
+   },
+   "mean_loss": {
+    "none": 13.865508365508365,
+    "evsi": 9.241312741312742,
+    "evsi_design_bma_act": 10.489060489060488,
+    "bma_design_evsi_act": 9.241312741312742,
+    "bma_evsi": 10.489060489060488,
+    "nb10_nominal": 10.102960102960102
+   },
+   "worst_decile_loss": {
+    "none": 45.87179487179487,
+    "evsi": 33.43589743589744,
+    "evsi_design_bma_act": 29.871794871794872,
+    "bma_design_evsi_act": 33.43589743589744,
+    "bma_evsi": 29.871794871794872,
+    "nb10_nominal": 30.08974358974359
+   },
+   "mean_order": {
+    "none": 26.347490347490346,
+    "evsi": 19.966537966537967,
+    "evsi_design_bma_act": 23.453667953667953,
+    "bma_design_evsi_act": 19.966537966537967,
+    "bma_evsi": 23.453667953667953,
+    "nb10_nominal": 22.84877734877735
+   },
+   "share_orders_at_largest_order": {
+    "none": 0.0,
+    "evsi": 0.0,
+    "evsi_design_bma_act": 0.0,
+    "bma_design_evsi_act": 0.0,
+    "bma_evsi": 0.0,
+    "nb10_nominal": 0.0
+   }
+  }
+ ],
+ "checks_against_main_analysis": [
+  {
+   "source": "gift_retail",
+   "quantity": "total",
+   "here": -0.04343322261830595,
+   "stored": -0.043433222618305956,
+   "abs_diff": 6.938893903907228e-18
+  },
+  {
+   "source": "gift_retail",
+   "quantity": "D_N",
+   "here": -0.04576303051974622,
+   "stored": -0.04576303051974622,
+   "abs_diff": 0.0
+  },
+  {
+   "source": "gift_retail",
+   "quantity": "G_C",
+   "here": 0.0023298079014402785,
+   "stored": 0.0023298079014402776,
+   "abs_diff": 8.673617379884035e-19
+  },
+  {
+   "source": "gift_retail",
+   "quantity": "G_N",
+   "here": -0.0023998495946797806,
+   "stored": -0.002399849594679781,
+   "abs_diff": 4.336808689942018e-19
+  },
+  {
+   "source": "gift_retail",
+   "quantity": "D_C",
+   "here": -0.04103337302362616,
+   "stored": -0.041033373023626175,
+   "abs_diff": 1.3877787807814457e-17
+  },
+  {
+   "source": "gift_retail",
+   "quantity": "S",
+   "here": 60.42927155268434,
+   "stored": 60.42927155268434,
+   "abs_diff": 0.0
+  },
+  {
+   "source": "gift_retail",
+   "quantity": "n",
+   "here": 4489,
+   "stored": 4489,
+   "abs_diff": 0
+  },
+  {
+   "source": "gift_retail",
+   "quantity": "nb",
+   "here": -0.038707251527093235,
+   "stored": -0.038707251527093235,
+   "abs_diff": 0.0
+  },
+  {
+   "source": "gift_retail",
+   "quantity": "class_minus_nb",
+   "here": -0.004725971091212717,
+   "stored": -0.004725971091212717,
+   "abs_diff": 0.0
+  },
+  {
+   "source": "weekly_sales",
+   "quantity": "S",
+   "here": 10.01029601029601,
+   "stored": 10.01029601029601,
+   "abs_diff": 0.0
+  },
+  {
+   "source": "weekly_sales",
+   "quantity": "n",
+   "here": 1554,
+   "stored": 1554,
+   "abs_diff": 0
+  },
+  {
+   "source": "weekly_sales",
+   "quantity": "mean_loss_none",
+   "here": 10.01029601029601,
+   "stored": 10.01029601029601,
+   "abs_diff": 0.0
+  },
+  {
+   "source": "weekly_sales",
+   "quantity": "mean_loss_evsi",
+   "here": 7.156370656370656,
+   "stored": 7.156370656370656,
+   "abs_diff": 0.0
+  },
+  {
+   "source": "weekly_sales",
+   "quantity": "mean_loss_evsi_design_bma_act",
+   "here": 7.806949806949807,
+   "stored": 7.806949806949807,
+   "abs_diff": 0.0
+  },
+  {
+   "source": "weekly_sales",
+   "quantity": "mean_loss_bma_design_evsi_act",
+   "here": 7.156370656370656,
+   "stored": 7.156370656370656,
+   "abs_diff": 0.0
+  },
+  {
+   "source": "weekly_sales",
+   "quantity": "mean_loss_bma_evsi",
+   "here": 7.806949806949807,
+   "stored": 7.806949806949807,
+   "abs_diff": 0.0
+  },
+  {
+   "source": "weekly_sales",
+   "quantity": "total",
+   "here": 0.06499100025713551,
+   "stored": 0.06499100025713553,
+   "abs_diff": 1.3877787807814457e-17
+  },
+  {
+   "source": "weekly_sales",
+   "quantity": "D_N",
+   "here": 0.06499100025713551,
+   "stored": 0.06499100025713553,
+   "abs_diff": 1.3877787807814457e-17
+  },
+  {
+   "source": "weekly_sales",
+   "quantity": "G_C",
+   "here": 0.0,
+   "stored": 0.0,
+   "abs_diff": 0.0
+  },
+  {
+   "source": "weekly_sales",
+   "quantity": "G_N",
+   "here": 0.0,
+   "stored": 0.0,
+   "abs_diff": 0.0
+  },
+  {
+   "source": "weekly_sales",
+   "quantity": "D_C",
+   "here": 0.06499100025713551,
+   "stored": 0.06499100025713553,
+   "abs_diff": 1.3877787807814457e-17
+  },
+  {
+   "source": "weekly_sales",
+   "quantity": "nb",
+   "here": 0.018256621239393162,
+   "stored": 0.018256621239393166,
+   "abs_diff": 3.469446951953614e-18
+  },
+  {
+   "source": "weekly_sales",
+   "quantity": "class_minus_nb",
+   "here": 0.046734379017742356,
+   "stored": 0.04673437901774235,
+   "abs_diff": 6.938893903907228e-18
+  }
+ ]
+}

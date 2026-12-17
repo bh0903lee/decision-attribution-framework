@@ -1,0 +1,3431 @@
+{
+  "selection_rule": "abs(no_assay_belief_risk - archived evsi score) < 1e-6 * no_assay_belief_risk in the component-analysis retail_curv rows",
+  "selection_size": 58,
+  "selected_ids": [
+    "16161U:80",
+    "20971:64",
+    "20979:32",
+    "21066:0",
+    "21165:64",
+    "21524:32",
+    "21535:32",
+    "21535:80",
+    "21589:0",
+    "21653:32",
+    "21700:32",
+    "21830:16",
+    "21868:48",
+    "21913:0",
+    "21982:80",
+    "22037:64",
+    "22063:0",
+    "22080:0",
+    "22083:64",
+    "22132:0",
+    "22156:80",
+    "22175:0",
+    "22176:0",
+    "22212:64",
+    "22304:0",
+    "22333:64",
+    "22398:32",
+    "22422:32",
+    "22434:32",
+    "22435:16",
+    "22465:16",
+    "22505:32",
+    "22525:16",
+    "22610:32",
+    "22621:48",
+    "22674:80",
+    "22711:80",
+    "22821:80",
+    "23299:80",
+    "37342:64",
+    "40001:32",
+    "47559B:48",
+    "47580:32",
+    "48129:0",
+    "82582:48",
+    "82600:64",
+    "84032A:48",
+    "84050:80",
+    "84279B:0",
+    "84520D:0",
+    "84849D:32",
+    "84975:32",
+    "84988:48",
+    "84997B:32",
+    "85062:0",
+    "85062:32",
+    "85116:48",
+    "85130B:80"
+  ],
+  "completed": 58,
+  "rows": [
+    {
+      "instance_id": "16161U:80",
+      "instance": 48,
+      "elapsed_seconds": 9.56339979171753,
+      "common_full_class_grid_rows": {
+        "evsi": {
+          "task": "retail",
+          "instance": 48,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 97,
+          "regret": 97.0,
+          "score": 587.754180750435,
+          "no_assay_belief_risk": 587.7547021907668
+        },
+        "bma_evsi": {
+          "task": "retail",
+          "instance": 48,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 97,
+          "regret": 97.0,
+          "score": 676.7629157897015,
+          "no_assay_belief_risk": 587.7547021907668
+        },
+        "evsi_design_bma_act": {
+          "task": "retail",
+          "instance": 48,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi_design_bma_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 97,
+          "regret": 97.0,
+          "no_assay_belief_risk": 587.7547021907668
+        },
+        "bma_design_evsi_act": {
+          "task": "retail",
+          "instance": 48,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_design_evsi_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 97,
+          "regret": 97.0,
+          "no_assay_belief_risk": 587.7547021907668
+        }
+      },
+      "matches_v7_design": true
+    },
+    {
+      "instance_id": "20971:64",
+      "instance": 305,
+      "elapsed_seconds": 11.967055082321167,
+      "common_full_class_grid_rows": {
+        "evsi": {
+          "task": "retail",
+          "instance": 305,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 97,
+          "regret": 4.0,
+          "score": 925.5876696338129,
+          "no_assay_belief_risk": 925.5877030642552
+        },
+        "bma_evsi": {
+          "task": "retail",
+          "instance": 305,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 97,
+          "regret": 4.0,
+          "score": 1163.424955019669,
+          "no_assay_belief_risk": 925.5877030642552
+        },
+        "evsi_design_bma_act": {
+          "task": "retail",
+          "instance": 305,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi_design_bma_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 97,
+          "regret": 4.0,
+          "no_assay_belief_risk": 925.5877030642552
+        },
+        "bma_design_evsi_act": {
+          "task": "retail",
+          "instance": 305,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_design_evsi_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 97,
+          "regret": 4.0,
+          "no_assay_belief_risk": 925.5877030642552
+        }
+      },
+      "matches_v7_design": true
+    },
+    {
+      "instance_id": "20979:32",
+      "instance": 320,
+      "elapsed_seconds": 10.914225578308105,
+      "common_full_class_grid_rows": {
+        "evsi": {
+          "task": "retail",
+          "instance": 320,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 182,
+          "regret": 13.0,
+          "score": 864.061651051459,
+          "no_assay_belief_risk": 864.061651051505
+        },
+        "bma_evsi": {
+          "task": "retail",
+          "instance": 320,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 182,
+          "regret": 13.0,
+          "score": 886.3020889371961,
+          "no_assay_belief_risk": 864.061651051505
+        },
+        "evsi_design_bma_act": {
+          "task": "retail",
+          "instance": 320,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi_design_bma_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 182,
+          "regret": 13.0,
+          "no_assay_belief_risk": 864.061651051505
+        },
+        "bma_design_evsi_act": {
+          "task": "retail",
+          "instance": 320,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_design_evsi_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 182,
+          "regret": 13.0,
+          "no_assay_belief_risk": 864.061651051505
+        }
+      },
+      "matches_v7_design": true
+    },
+    {
+      "instance_id": "21066:0",
+      "instance": 430,
+      "elapsed_seconds": 6.764551401138306,
+      "common_full_class_grid_rows": {
+        "evsi": {
+          "task": "retail",
+          "instance": 430,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 71,
+          "regret": 71.0,
+          "score": 253.1994053540424,
+          "no_assay_belief_risk": 253.19940740815878
+        },
+        "bma_evsi": {
+          "task": "retail",
+          "instance": 430,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 71,
+          "regret": 71.0,
+          "score": 263.8023424073404,
+          "no_assay_belief_risk": 253.19940740815878
+        },
+        "evsi_design_bma_act": {
+          "task": "retail",
+          "instance": 430,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi_design_bma_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 71,
+          "regret": 71.0,
+          "no_assay_belief_risk": 253.19940740815878
+        },
+        "bma_design_evsi_act": {
+          "task": "retail",
+          "instance": 430,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_design_evsi_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 71,
+          "regret": 71.0,
+          "no_assay_belief_risk": 253.19940740815878
+        }
+      },
+      "matches_v7_design": true
+    },
+    {
+      "instance_id": "21165:64",
+      "instance": 550,
+      "elapsed_seconds": 9.704473733901978,
+      "common_full_class_grid_rows": {
+        "evsi": {
+          "task": "retail",
+          "instance": 550,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 86,
+          "regret": 1.0,
+          "score": 695.0694587649415,
+          "no_assay_belief_risk": 695.0695541783043
+        },
+        "bma_evsi": {
+          "task": "retail",
+          "instance": 550,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 87,
+          "regret": 2.0,
+          "score": 817.4842973232496,
+          "no_assay_belief_risk": 695.0695541783043
+        },
+        "evsi_design_bma_act": {
+          "task": "retail",
+          "instance": 550,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi_design_bma_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 87,
+          "regret": 2.0,
+          "no_assay_belief_risk": 695.0695541783043
+        },
+        "bma_design_evsi_act": {
+          "task": "retail",
+          "instance": 550,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_design_evsi_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 86,
+          "regret": 1.0,
+          "no_assay_belief_risk": 695.0695541783043
+        }
+      },
+      "matches_v7_design": true
+    },
+    {
+      "instance_id": "21524:32",
+      "instance": 983,
+      "elapsed_seconds": 7.262553691864014,
+      "common_full_class_grid_rows": {
+        "evsi": {
+          "task": "retail",
+          "instance": 983,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 138,
+          "regret": 119.0,
+          "score": 370.61324451881444,
+          "no_assay_belief_risk": 370.6135234574959
+        },
+        "bma_evsi": {
+          "task": "retail",
+          "instance": 983,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 139,
+          "regret": 120.0,
+          "score": 409.7402777300092,
+          "no_assay_belief_risk": 370.6135234574959
+        },
+        "evsi_design_bma_act": {
+          "task": "retail",
+          "instance": 983,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi_design_bma_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 139,
+          "regret": 120.0,
+          "no_assay_belief_risk": 370.6135234574959
+        },
+        "bma_design_evsi_act": {
+          "task": "retail",
+          "instance": 983,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_design_evsi_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 138,
+          "regret": 119.0,
+          "no_assay_belief_risk": 370.6135234574959
+        }
+      },
+      "matches_v7_design": true
+    },
+    {
+      "instance_id": "21535:32",
+      "instance": 1018,
+      "elapsed_seconds": 9.72691822052002,
+      "common_full_class_grid_rows": {
+        "evsi": {
+          "task": "retail",
+          "instance": 1018,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 156,
+          "regret": 90.0,
+          "score": 686.5248585006742,
+          "no_assay_belief_risk": 686.5252333389666
+        },
+        "bma_evsi": {
+          "task": "retail",
+          "instance": 1018,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 157,
+          "regret": 91.0,
+          "score": 848.9516431083356,
+          "no_assay_belief_risk": 686.5252333389666
+        },
+        "evsi_design_bma_act": {
+          "task": "retail",
+          "instance": 1018,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi_design_bma_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 157,
+          "regret": 91.0,
+          "no_assay_belief_risk": 686.5252333389666
+        },
+        "bma_design_evsi_act": {
+          "task": "retail",
+          "instance": 1018,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_design_evsi_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 156,
+          "regret": 90.0,
+          "no_assay_belief_risk": 686.5252333389666
+        }
+      },
+      "matches_v7_design": true
+    },
+    {
+      "instance_id": "21535:80",
+      "instance": 1021,
+      "elapsed_seconds": 9.810904741287231,
+      "common_full_class_grid_rows": {
+        "evsi": {
+          "task": "retail",
+          "instance": 1021,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 113,
+          "regret": 80.0,
+          "score": 723.726651055651,
+          "no_assay_belief_risk": 723.7266510557129
+        },
+        "bma_evsi": {
+          "task": "retail",
+          "instance": 1021,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 113,
+          "regret": 80.0,
+          "score": 739.7650511576252,
+          "no_assay_belief_risk": 723.7266510557129
+        },
+        "evsi_design_bma_act": {
+          "task": "retail",
+          "instance": 1021,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi_design_bma_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 113,
+          "regret": 80.0,
+          "no_assay_belief_risk": 723.7266510557129
+        },
+        "bma_design_evsi_act": {
+          "task": "retail",
+          "instance": 1021,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_design_evsi_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 113,
+          "regret": 80.0,
+          "no_assay_belief_risk": 723.7266510557129
+        }
+      },
+      "matches_v7_design": true
+    },
+    {
+      "instance_id": "21589:0",
+      "instance": 1097,
+      "elapsed_seconds": 13.280838251113892,
+      "common_full_class_grid_rows": {
+        "evsi": {
+          "task": "retail",
+          "instance": 1097,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 61,
+          "regret": 49.0,
+          "score": 775.6020809478027,
+          "no_assay_belief_risk": 775.6023860909875
+        },
+        "bma_evsi": {
+          "task": "retail",
+          "instance": 1097,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 61,
+          "regret": 49.0,
+          "score": 1177.6551531671787,
+          "no_assay_belief_risk": 775.6023860909875
+        },
+        "evsi_design_bma_act": {
+          "task": "retail",
+          "instance": 1097,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi_design_bma_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 61,
+          "regret": 49.0,
+          "no_assay_belief_risk": 775.6023860909875
+        },
+        "bma_design_evsi_act": {
+          "task": "retail",
+          "instance": 1097,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_design_evsi_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 61,
+          "regret": 49.0,
+          "no_assay_belief_risk": 775.6023860909875
+        }
+      },
+      "matches_v7_design": true
+    },
+    {
+      "instance_id": "21653:32",
+      "instance": 1174,
+      "elapsed_seconds": 9.324992179870605,
+      "common_full_class_grid_rows": {
+        "evsi": {
+          "task": "retail",
+          "instance": 1174,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi",
+          "design": 0.6,
+          "design_index": 5,
+          "action": 200,
+          "regret": 194.0,
+          "score": 640.0083404365253,
+          "no_assay_belief_risk": 640.0083404365504
+        },
+        "bma_evsi": {
+          "task": "retail",
+          "instance": 1174,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_evsi",
+          "design": 0.6,
+          "design_index": 5,
+          "action": 200,
+          "regret": 194.0,
+          "score": 644.0948490313235,
+          "no_assay_belief_risk": 640.0083404365504
+        },
+        "evsi_design_bma_act": {
+          "task": "retail",
+          "instance": 1174,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi_design_bma_act",
+          "design": 0.6,
+          "design_index": 5,
+          "action": 200,
+          "regret": 194.0,
+          "no_assay_belief_risk": 640.0083404365504
+        },
+        "bma_design_evsi_act": {
+          "task": "retail",
+          "instance": 1174,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_design_evsi_act",
+          "design": 0.6,
+          "design_index": 5,
+          "action": 200,
+          "regret": 194.0,
+          "no_assay_belief_risk": 640.0083404365504
+        }
+      },
+      "matches_v7_design": true
+    },
+    {
+      "instance_id": "21700:32",
+      "instance": 1241,
+      "elapsed_seconds": 7.391649484634399,
+      "common_full_class_grid_rows": {
+        "evsi": {
+          "task": "retail",
+          "instance": 1241,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 124,
+          "regret": 100.0,
+          "score": 411.07570181344676,
+          "no_assay_belief_risk": 411.07571933057693
+        },
+        "bma_evsi": {
+          "task": "retail",
+          "instance": 1241,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 124,
+          "regret": 100.0,
+          "score": 442.4500401016229,
+          "no_assay_belief_risk": 411.07571933057693
+        },
+        "evsi_design_bma_act": {
+          "task": "retail",
+          "instance": 1241,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi_design_bma_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 124,
+          "regret": 100.0,
+          "no_assay_belief_risk": 411.07571933057693
+        },
+        "bma_design_evsi_act": {
+          "task": "retail",
+          "instance": 1241,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_design_evsi_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 124,
+          "regret": 100.0,
+          "no_assay_belief_risk": 411.07571933057693
+        }
+      },
+      "matches_v7_design": true
+    },
+    {
+      "instance_id": "21830:16",
+      "instance": 1400,
+      "elapsed_seconds": 9.65959358215332,
+      "common_full_class_grid_rows": {
+        "evsi": {
+          "task": "retail",
+          "instance": 1400,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 200,
+          "regret": 176.0,
+          "score": 733.0432400107678,
+          "no_assay_belief_risk": 733.0432406192492
+        },
+        "bma_evsi": {
+          "task": "retail",
+          "instance": 1400,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 200,
+          "regret": 176.0,
+          "score": 791.044950544707,
+          "no_assay_belief_risk": 733.0432406192492
+        },
+        "evsi_design_bma_act": {
+          "task": "retail",
+          "instance": 1400,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi_design_bma_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 200,
+          "regret": 176.0,
+          "no_assay_belief_risk": 733.0432406192492
+        },
+        "bma_design_evsi_act": {
+          "task": "retail",
+          "instance": 1400,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_design_evsi_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 200,
+          "regret": 176.0,
+          "no_assay_belief_risk": 733.0432406192492
+        }
+      },
+      "matches_v7_design": true
+    },
+    {
+      "instance_id": "21868:48",
+      "instance": 1451,
+      "elapsed_seconds": 8.729648113250732,
+      "common_full_class_grid_rows": {
+        "evsi": {
+          "task": "retail",
+          "instance": 1451,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 122,
+          "regret": 84.0,
+          "score": 611.8232236960052,
+          "no_assay_belief_risk": 611.8236454998975
+        },
+        "bma_evsi": {
+          "task": "retail",
+          "instance": 1451,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 123,
+          "regret": 80.0,
+          "score": 705.6499947001923,
+          "no_assay_belief_risk": 611.8236454998975
+        },
+        "evsi_design_bma_act": {
+          "task": "retail",
+          "instance": 1451,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi_design_bma_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 123,
+          "regret": 80.0,
+          "no_assay_belief_risk": 611.8236454998975
+        },
+        "bma_design_evsi_act": {
+          "task": "retail",
+          "instance": 1451,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_design_evsi_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 122,
+          "regret": 84.0,
+          "no_assay_belief_risk": 611.8236454998975
+        }
+      },
+      "matches_v7_design": true
+    },
+    {
+      "instance_id": "21913:0",
+      "instance": 1541,
+      "elapsed_seconds": 10.711293935775757,
+      "common_full_class_grid_rows": {
+        "evsi": {
+          "task": "retail",
+          "instance": 1541,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 81,
+          "regret": 69.0,
+          "score": 801.5583355057812,
+          "no_assay_belief_risk": 801.5583355058114
+        },
+        "bma_evsi": {
+          "task": "retail",
+          "instance": 1541,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 81,
+          "regret": 69.0,
+          "score": 818.3983341813974,
+          "no_assay_belief_risk": 801.5583355058114
+        },
+        "evsi_design_bma_act": {
+          "task": "retail",
+          "instance": 1541,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi_design_bma_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 81,
+          "regret": 69.0,
+          "no_assay_belief_risk": 801.5583355058114
+        },
+        "bma_design_evsi_act": {
+          "task": "retail",
+          "instance": 1541,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_design_evsi_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 81,
+          "regret": 69.0,
+          "no_assay_belief_risk": 801.5583355058114
+        }
+      },
+      "matches_v7_design": true
+    },
+    {
+      "instance_id": "21982:80",
+      "instance": 1615,
+      "elapsed_seconds": 8.839553833007812,
+      "common_full_class_grid_rows": {
+        "evsi": {
+          "task": "retail",
+          "instance": 1615,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 190,
+          "regret": 155.0,
+          "score": 621.1948838440358,
+          "no_assay_belief_risk": 621.1951979518572
+        },
+        "bma_evsi": {
+          "task": "retail",
+          "instance": 1615,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 192,
+          "regret": 157.0,
+          "score": 713.3492218184364,
+          "no_assay_belief_risk": 621.1951979518572
+        },
+        "evsi_design_bma_act": {
+          "task": "retail",
+          "instance": 1615,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi_design_bma_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 192,
+          "regret": 157.0,
+          "no_assay_belief_risk": 621.1951979518572
+        },
+        "bma_design_evsi_act": {
+          "task": "retail",
+          "instance": 1615,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_design_evsi_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 190,
+          "regret": 155.0,
+          "no_assay_belief_risk": 621.1951979518572
+        }
+      },
+      "matches_v7_design": true
+    },
+    {
+      "instance_id": "22037:64",
+      "instance": 1684,
+      "elapsed_seconds": 9.334890604019165,
+      "common_full_class_grid_rows": {
+        "evsi": {
+          "task": "retail",
+          "instance": 1684,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 167,
+          "regret": 59.0,
+          "score": 733.0432400107678,
+          "no_assay_belief_risk": 733.0432406192492
+        },
+        "bma_evsi": {
+          "task": "retail",
+          "instance": 1684,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 168,
+          "regret": 60.0,
+          "score": 791.044950544707,
+          "no_assay_belief_risk": 733.0432406192492
+        },
+        "evsi_design_bma_act": {
+          "task": "retail",
+          "instance": 1684,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi_design_bma_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 168,
+          "regret": 60.0,
+          "no_assay_belief_risk": 733.0432406192492
+        },
+        "bma_design_evsi_act": {
+          "task": "retail",
+          "instance": 1684,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_design_evsi_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 167,
+          "regret": 59.0,
+          "no_assay_belief_risk": 733.0432406192492
+        }
+      },
+      "matches_v7_design": true
+    },
+    {
+      "instance_id": "22063:0",
+      "instance": 1720,
+      "elapsed_seconds": 7.3723368644714355,
+      "common_full_class_grid_rows": {
+        "evsi": {
+          "task": "retail",
+          "instance": 1720,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 164,
+          "regret": 99.0,
+          "score": 411.07570181344676,
+          "no_assay_belief_risk": 411.07571933057693
+        },
+        "bma_evsi": {
+          "task": "retail",
+          "instance": 1720,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 165,
+          "regret": 100.0,
+          "score": 442.4500401016229,
+          "no_assay_belief_risk": 411.07571933057693
+        },
+        "evsi_design_bma_act": {
+          "task": "retail",
+          "instance": 1720,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi_design_bma_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 165,
+          "regret": 100.0,
+          "no_assay_belief_risk": 411.07571933057693
+        },
+        "bma_design_evsi_act": {
+          "task": "retail",
+          "instance": 1720,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_design_evsi_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 164,
+          "regret": 99.0,
+          "no_assay_belief_risk": 411.07571933057693
+        }
+      },
+      "matches_v7_design": true
+    },
+    {
+      "instance_id": "22080:0",
+      "instance": 1779,
+      "elapsed_seconds": 9.411587715148926,
+      "common_full_class_grid_rows": {
+        "evsi": {
+          "task": "retail",
+          "instance": 1779,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 82,
+          "regret": 35.0,
+          "score": 524.3219196759648,
+          "no_assay_belief_risk": 524.3219433259507
+        },
+        "bma_evsi": {
+          "task": "retail",
+          "instance": 1779,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 83,
+          "regret": 36.0,
+          "score": 571.278228908715,
+          "no_assay_belief_risk": 524.3219433259507
+        },
+        "evsi_design_bma_act": {
+          "task": "retail",
+          "instance": 1779,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi_design_bma_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 83,
+          "regret": 36.0,
+          "no_assay_belief_risk": 524.3219433259507
+        },
+        "bma_design_evsi_act": {
+          "task": "retail",
+          "instance": 1779,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_design_evsi_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 82,
+          "regret": 35.0,
+          "no_assay_belief_risk": 524.3219433259507
+        }
+      },
+      "matches_v7_design": true
+    },
+    {
+      "instance_id": "22083:64",
+      "instance": 1793,
+      "elapsed_seconds": 12.371117353439331,
+      "common_full_class_grid_rows": {
+        "evsi": {
+          "task": "retail",
+          "instance": 1793,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 200,
+          "regret": 76.0,
+          "score": 780.8203817525782,
+          "no_assay_belief_risk": 780.8206184205321
+        },
+        "bma_evsi": {
+          "task": "retail",
+          "instance": 1793,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 200,
+          "regret": 76.0,
+          "score": 1107.827751914783,
+          "no_assay_belief_risk": 780.8206184205321
+        },
+        "evsi_design_bma_act": {
+          "task": "retail",
+          "instance": 1793,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi_design_bma_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 200,
+          "regret": 76.0,
+          "no_assay_belief_risk": 780.8206184205321
+        },
+        "bma_design_evsi_act": {
+          "task": "retail",
+          "instance": 1793,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_design_evsi_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 200,
+          "regret": 76.0,
+          "no_assay_belief_risk": 780.8206184205321
+        }
+      },
+      "matches_v7_design": true
+    },
+    {
+      "instance_id": "22132:0",
+      "instance": 1889,
+      "elapsed_seconds": 11.063581466674805,
+      "common_full_class_grid_rows": {
+        "evsi": {
+          "task": "retail",
+          "instance": 1889,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 108,
+          "regret": 82.0,
+          "score": 968.0237262364709,
+          "no_assay_belief_risk": 968.0237262365073
+        },
+        "bma_evsi": {
+          "task": "retail",
+          "instance": 1889,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 108,
+          "regret": 82.0,
+          "score": 997.7599822983786,
+          "no_assay_belief_risk": 968.0237262365073
+        },
+        "evsi_design_bma_act": {
+          "task": "retail",
+          "instance": 1889,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi_design_bma_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 108,
+          "regret": 82.0,
+          "no_assay_belief_risk": 968.0237262365073
+        },
+        "bma_design_evsi_act": {
+          "task": "retail",
+          "instance": 1889,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_design_evsi_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 108,
+          "regret": 82.0,
+          "no_assay_belief_risk": 968.0237262365073
+        }
+      },
+      "matches_v7_design": true
+    },
+    {
+      "instance_id": "22156:80",
+      "instance": 1929,
+      "elapsed_seconds": 6.551379442214966,
+      "common_full_class_grid_rows": {
+        "evsi": {
+          "task": "retail",
+          "instance": 1929,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 64,
+          "regret": 32.0,
+          "score": 274.7538366331865,
+          "no_assay_belief_risk": 274.7538374448087
+        },
+        "bma_evsi": {
+          "task": "retail",
+          "instance": 1929,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 64,
+          "regret": 32.0,
+          "score": 284.8317806536854,
+          "no_assay_belief_risk": 274.7538374448087
+        },
+        "evsi_design_bma_act": {
+          "task": "retail",
+          "instance": 1929,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi_design_bma_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 64,
+          "regret": 32.0,
+          "no_assay_belief_risk": 274.7538374448087
+        },
+        "bma_design_evsi_act": {
+          "task": "retail",
+          "instance": 1929,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_design_evsi_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 64,
+          "regret": 32.0,
+          "no_assay_belief_risk": 274.7538374448087
+        }
+      },
+      "matches_v7_design": true
+    },
+    {
+      "instance_id": "22175:0",
+      "instance": 1972,
+      "elapsed_seconds": 6.7376158237457275,
+      "common_full_class_grid_rows": {
+        "evsi": {
+          "task": "retail",
+          "instance": 1972,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 79,
+          "regret": 66.0,
+          "score": 302.4868427804146,
+          "no_assay_belief_risk": 302.4868483906514
+        },
+        "bma_evsi": {
+          "task": "retail",
+          "instance": 1972,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 79,
+          "regret": 66.0,
+          "score": 317.24944391010854,
+          "no_assay_belief_risk": 302.4868483906514
+        },
+        "evsi_design_bma_act": {
+          "task": "retail",
+          "instance": 1972,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi_design_bma_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 79,
+          "regret": 66.0,
+          "no_assay_belief_risk": 302.4868483906514
+        },
+        "bma_design_evsi_act": {
+          "task": "retail",
+          "instance": 1972,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_design_evsi_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 79,
+          "regret": 66.0,
+          "no_assay_belief_risk": 302.4868483906514
+        }
+      },
+      "matches_v7_design": true
+    },
+    {
+      "instance_id": "22176:0",
+      "instance": 1978,
+      "elapsed_seconds": 7.433251619338989,
+      "common_full_class_grid_rows": {
+        "evsi": {
+          "task": "retail",
+          "instance": 1978,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 83,
+          "regret": 71.0,
+          "score": 410.35013591522033,
+          "no_assay_belief_risk": 410.3501359821293
+        },
+        "bma_evsi": {
+          "task": "retail",
+          "instance": 1978,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 83,
+          "regret": 71.0,
+          "score": 424.09407770032374,
+          "no_assay_belief_risk": 410.3501359821293
+        },
+        "evsi_design_bma_act": {
+          "task": "retail",
+          "instance": 1978,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi_design_bma_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 83,
+          "regret": 71.0,
+          "no_assay_belief_risk": 410.3501359821293
+        },
+        "bma_design_evsi_act": {
+          "task": "retail",
+          "instance": 1978,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_design_evsi_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 83,
+          "regret": 71.0,
+          "no_assay_belief_risk": 410.3501359821293
+        }
+      },
+      "matches_v7_design": true
+    },
+    {
+      "instance_id": "22212:64",
+      "instance": 2074,
+      "elapsed_seconds": 8.982561826705933,
+      "common_full_class_grid_rows": {
+        "evsi": {
+          "task": "retail",
+          "instance": 2074,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 75,
+          "regret": 35.0,
+          "score": 661.1407935871023,
+          "no_assay_belief_risk": 661.1407935871306
+        },
+        "bma_evsi": {
+          "task": "retail",
+          "instance": 2074,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 75,
+          "regret": 35.0,
+          "score": 667.9748953883945,
+          "no_assay_belief_risk": 661.1407935871306
+        },
+        "evsi_design_bma_act": {
+          "task": "retail",
+          "instance": 2074,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi_design_bma_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 75,
+          "regret": 35.0,
+          "no_assay_belief_risk": 661.1407935871306
+        },
+        "bma_design_evsi_act": {
+          "task": "retail",
+          "instance": 2074,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_design_evsi_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 75,
+          "regret": 35.0,
+          "no_assay_belief_risk": 661.1407935871306
+        }
+      },
+      "matches_v7_design": true
+    },
+    {
+      "instance_id": "22304:0",
+      "instance": 2248,
+      "elapsed_seconds": 8.501221418380737,
+      "common_full_class_grid_rows": {
+        "evsi": {
+          "task": "retail",
+          "instance": 2248,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 64,
+          "regret": 27.0,
+          "score": 431.3646429614428,
+          "no_assay_belief_risk": 431.36464304342127
+        },
+        "bma_evsi": {
+          "task": "retail",
+          "instance": 2248,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 64,
+          "regret": 27.0,
+          "score": 447.1661516651834,
+          "no_assay_belief_risk": 431.36464304342127
+        },
+        "evsi_design_bma_act": {
+          "task": "retail",
+          "instance": 2248,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi_design_bma_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 64,
+          "regret": 27.0,
+          "no_assay_belief_risk": 431.36464304342127
+        },
+        "bma_design_evsi_act": {
+          "task": "retail",
+          "instance": 2248,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_design_evsi_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 64,
+          "regret": 27.0,
+          "no_assay_belief_risk": 431.36464304342127
+        }
+      },
+      "matches_v7_design": true
+    },
+    {
+      "instance_id": "22333:64",
+      "instance": 2325,
+      "elapsed_seconds": 11.992730617523193,
+      "common_full_class_grid_rows": {
+        "evsi": {
+          "task": "retail",
+          "instance": 2325,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 59,
+          "regret": 280.0,
+          "score": 896.8203455200559,
+          "no_assay_belief_risk": 896.8203749090228
+        },
+        "bma_evsi": {
+          "task": "retail",
+          "instance": 2325,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 59,
+          "regret": 280.0,
+          "score": 1182.6633177797205,
+          "no_assay_belief_risk": 896.8203749090228
+        },
+        "evsi_design_bma_act": {
+          "task": "retail",
+          "instance": 2325,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi_design_bma_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 59,
+          "regret": 280.0,
+          "no_assay_belief_risk": 896.8203749090228
+        },
+        "bma_design_evsi_act": {
+          "task": "retail",
+          "instance": 2325,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_design_evsi_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 59,
+          "regret": 280.0,
+          "no_assay_belief_risk": 896.8203749090228
+        }
+      },
+      "matches_v7_design": true
+    },
+    {
+      "instance_id": "22398:32",
+      "instance": 2451,
+      "elapsed_seconds": 6.462862491607666,
+      "common_full_class_grid_rows": {
+        "evsi": {
+          "task": "retail",
+          "instance": 2451,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 119,
+          "regret": 92.0,
+          "score": 258.8347079868768,
+          "no_assay_belief_risk": 258.8347535316448
+        },
+        "bma_evsi": {
+          "task": "retail",
+          "instance": 2451,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 119,
+          "regret": 92.0,
+          "score": 276.29755034740907,
+          "no_assay_belief_risk": 258.8347535316448
+        },
+        "evsi_design_bma_act": {
+          "task": "retail",
+          "instance": 2451,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi_design_bma_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 119,
+          "regret": 92.0,
+          "no_assay_belief_risk": 258.8347535316448
+        },
+        "bma_design_evsi_act": {
+          "task": "retail",
+          "instance": 2451,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_design_evsi_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 119,
+          "regret": 92.0,
+          "no_assay_belief_risk": 258.8347535316448
+        }
+      },
+      "matches_v7_design": true
+    },
+    {
+      "instance_id": "22422:32",
+      "instance": 2499,
+      "elapsed_seconds": 6.807171106338501,
+      "common_full_class_grid_rows": {
+        "evsi": {
+          "task": "retail",
+          "instance": 2499,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 93,
+          "regret": 54.0,
+          "score": 289.3161155299611,
+          "no_assay_belief_risk": 289.31611569274645
+        },
+        "bma_evsi": {
+          "task": "retail",
+          "instance": 2499,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 94,
+          "regret": 55.0,
+          "score": 297.8851523172981,
+          "no_assay_belief_risk": 289.31611569274645
+        },
+        "evsi_design_bma_act": {
+          "task": "retail",
+          "instance": 2499,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi_design_bma_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 94,
+          "regret": 55.0,
+          "no_assay_belief_risk": 289.31611569274645
+        },
+        "bma_design_evsi_act": {
+          "task": "retail",
+          "instance": 2499,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_design_evsi_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 93,
+          "regret": 54.0,
+          "no_assay_belief_risk": 289.31611569274645
+        }
+      },
+      "matches_v7_design": true
+    },
+    {
+      "instance_id": "22434:32",
+      "instance": 2540,
+      "elapsed_seconds": 7.321115255355835,
+      "common_full_class_grid_rows": {
+        "evsi": {
+          "task": "retail",
+          "instance": 2540,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 100,
+          "regret": 90.0,
+          "score": 404.59660187889864,
+          "no_assay_belief_risk": 404.59661829233823
+        },
+        "bma_evsi": {
+          "task": "retail",
+          "instance": 2540,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 100,
+          "regret": 90.0,
+          "score": 434.5299662232889,
+          "no_assay_belief_risk": 404.59661829233823
+        },
+        "evsi_design_bma_act": {
+          "task": "retail",
+          "instance": 2540,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi_design_bma_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 100,
+          "regret": 90.0,
+          "no_assay_belief_risk": 404.59661829233823
+        },
+        "bma_design_evsi_act": {
+          "task": "retail",
+          "instance": 2540,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_design_evsi_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 100,
+          "regret": 90.0,
+          "no_assay_belief_risk": 404.59661829233823
+        }
+      },
+      "matches_v7_design": true
+    },
+    {
+      "instance_id": "22435:16",
+      "instance": 2543,
+      "elapsed_seconds": 8.117543458938599,
+      "common_full_class_grid_rows": {
+        "evsi": {
+          "task": "retail",
+          "instance": 2543,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 87,
+          "regret": 74.0,
+          "score": 526.0374385136329,
+          "no_assay_belief_risk": 526.0374385136541
+        },
+        "bma_evsi": {
+          "task": "retail",
+          "instance": 2543,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 87,
+          "regret": 74.0,
+          "score": 530.8425956307782,
+          "no_assay_belief_risk": 526.0374385136541
+        },
+        "evsi_design_bma_act": {
+          "task": "retail",
+          "instance": 2543,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi_design_bma_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 87,
+          "regret": 74.0,
+          "no_assay_belief_risk": 526.0374385136541
+        },
+        "bma_design_evsi_act": {
+          "task": "retail",
+          "instance": 2543,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_design_evsi_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 87,
+          "regret": 74.0,
+          "no_assay_belief_risk": 526.0374385136541
+        }
+      },
+      "matches_v7_design": true
+    },
+    {
+      "instance_id": "22465:16",
+      "instance": 2605,
+      "elapsed_seconds": 10.358875274658203,
+      "common_full_class_grid_rows": {
+        "evsi": {
+          "task": "retail",
+          "instance": 2605,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 102,
+          "regret": 94.0,
+          "score": 874.8338868058042,
+          "no_assay_belief_risk": 874.8338868082476
+        },
+        "bma_evsi": {
+          "task": "retail",
+          "instance": 2605,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 102,
+          "regret": 94.0,
+          "score": 923.5864929287359,
+          "no_assay_belief_risk": 874.8338868082476
+        },
+        "evsi_design_bma_act": {
+          "task": "retail",
+          "instance": 2605,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi_design_bma_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 102,
+          "regret": 94.0,
+          "no_assay_belief_risk": 874.8338868082476
+        },
+        "bma_design_evsi_act": {
+          "task": "retail",
+          "instance": 2605,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_design_evsi_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 102,
+          "regret": 94.0,
+          "no_assay_belief_risk": 874.8338868082476
+        }
+      },
+      "matches_v7_design": true
+    },
+    {
+      "instance_id": "22505:32",
+      "instance": 2706,
+      "elapsed_seconds": 8.348130941390991,
+      "common_full_class_grid_rows": {
+        "evsi": {
+          "task": "retail",
+          "instance": 2706,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 114,
+          "regret": 81.0,
+          "score": 566.1658730722035,
+          "no_assay_belief_risk": 566.1658730877424
+        },
+        "bma_evsi": {
+          "task": "retail",
+          "instance": 2706,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 114,
+          "regret": 81.0,
+          "score": 586.1188048919972,
+          "no_assay_belief_risk": 566.1658730877424
+        },
+        "evsi_design_bma_act": {
+          "task": "retail",
+          "instance": 2706,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi_design_bma_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 114,
+          "regret": 81.0,
+          "no_assay_belief_risk": 566.1658730877424
+        },
+        "bma_design_evsi_act": {
+          "task": "retail",
+          "instance": 2706,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_design_evsi_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 114,
+          "regret": 81.0,
+          "no_assay_belief_risk": 566.1658730877424
+        }
+      },
+      "matches_v7_design": true
+    },
+    {
+      "instance_id": "22525:16",
+      "instance": 2748,
+      "elapsed_seconds": 8.430216312408447,
+      "common_full_class_grid_rows": {
+        "evsi": {
+          "task": "retail",
+          "instance": 2748,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 62,
+          "regret": 28.0,
+          "score": 411.5755499285743,
+          "no_assay_belief_risk": 411.57566829367056
+        },
+        "bma_evsi": {
+          "task": "retail",
+          "instance": 2748,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 62,
+          "regret": 28.0,
+          "score": 454.25468868385286,
+          "no_assay_belief_risk": 411.57566829367056
+        },
+        "evsi_design_bma_act": {
+          "task": "retail",
+          "instance": 2748,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi_design_bma_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 62,
+          "regret": 28.0,
+          "no_assay_belief_risk": 411.57566829367056
+        },
+        "bma_design_evsi_act": {
+          "task": "retail",
+          "instance": 2748,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_design_evsi_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 62,
+          "regret": 28.0,
+          "no_assay_belief_risk": 411.57566829367056
+        }
+      },
+      "matches_v7_design": true
+    },
+    {
+      "instance_id": "22610:32",
+      "instance": 2851,
+      "elapsed_seconds": 7.89508056640625,
+      "common_full_class_grid_rows": {
+        "evsi": {
+          "task": "retail",
+          "instance": 2851,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 87,
+          "regret": 51.0,
+          "score": 490.1560238259527,
+          "no_assay_belief_risk": 490.1561305684481
+        },
+        "bma_evsi": {
+          "task": "retail",
+          "instance": 2851,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 87,
+          "regret": 51.0,
+          "score": 544.1276051110895,
+          "no_assay_belief_risk": 490.1561305684481
+        },
+        "evsi_design_bma_act": {
+          "task": "retail",
+          "instance": 2851,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi_design_bma_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 87,
+          "regret": 51.0,
+          "no_assay_belief_risk": 490.1561305684481
+        },
+        "bma_design_evsi_act": {
+          "task": "retail",
+          "instance": 2851,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_design_evsi_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 87,
+          "regret": 51.0,
+          "no_assay_belief_risk": 490.1561305684481
+        }
+      },
+      "matches_v7_design": true
+    },
+    {
+      "instance_id": "22621:48",
+      "instance": 2873,
+      "elapsed_seconds": 6.662599802017212,
+      "common_full_class_grid_rows": {
+        "evsi": {
+          "task": "retail",
+          "instance": 2873,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 183,
+          "regret": 122.0,
+          "score": 295.8449993296241,
+          "no_assay_belief_risk": 295.84500125497334
+        },
+        "bma_evsi": {
+          "task": "retail",
+          "instance": 2873,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 183,
+          "regret": 122.0,
+          "score": 308.22370205681415,
+          "no_assay_belief_risk": 295.84500125497334
+        },
+        "evsi_design_bma_act": {
+          "task": "retail",
+          "instance": 2873,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi_design_bma_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 183,
+          "regret": 122.0,
+          "no_assay_belief_risk": 295.84500125497334
+        },
+        "bma_design_evsi_act": {
+          "task": "retail",
+          "instance": 2873,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_design_evsi_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 183,
+          "regret": 122.0,
+          "no_assay_belief_risk": 295.84500125497334
+        }
+      },
+      "matches_v7_design": true
+    },
+    {
+      "instance_id": "22674:80",
+      "instance": 2974,
+      "elapsed_seconds": 9.076947927474976,
+      "common_full_class_grid_rows": {
+        "evsi": {
+          "task": "retail",
+          "instance": 2974,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 83,
+          "regret": 83.0,
+          "score": 661.3080629443949,
+          "no_assay_belief_risk": 661.3080629444236
+        },
+        "bma_evsi": {
+          "task": "retail",
+          "instance": 2974,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 83,
+          "regret": 83.0,
+          "score": 665.6978812946627,
+          "no_assay_belief_risk": 661.3080629444236
+        },
+        "evsi_design_bma_act": {
+          "task": "retail",
+          "instance": 2974,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi_design_bma_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 83,
+          "regret": 83.0,
+          "no_assay_belief_risk": 661.3080629444236
+        },
+        "bma_design_evsi_act": {
+          "task": "retail",
+          "instance": 2974,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_design_evsi_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 83,
+          "regret": 83.0,
+          "no_assay_belief_risk": 661.3080629444236
+        }
+      },
+      "matches_v7_design": true
+    },
+    {
+      "instance_id": "22711:80",
+      "instance": 3030,
+      "elapsed_seconds": 9.929295063018799,
+      "common_full_class_grid_rows": {
+        "evsi": {
+          "task": "retail",
+          "instance": 3030,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 95,
+          "regret": 70.0,
+          "score": 816.6435871220331,
+          "no_assay_belief_risk": 816.6435871220662
+        },
+        "bma_evsi": {
+          "task": "retail",
+          "instance": 3030,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 95,
+          "regret": 70.0,
+          "score": 827.6940261389061,
+          "no_assay_belief_risk": 816.6435871220662
+        },
+        "evsi_design_bma_act": {
+          "task": "retail",
+          "instance": 3030,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi_design_bma_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 95,
+          "regret": 70.0,
+          "no_assay_belief_risk": 816.6435871220662
+        },
+        "bma_design_evsi_act": {
+          "task": "retail",
+          "instance": 3030,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_design_evsi_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 95,
+          "regret": 70.0,
+          "no_assay_belief_risk": 816.6435871220662
+        }
+      },
+      "matches_v7_design": true
+    },
+    {
+      "instance_id": "22821:80",
+      "instance": 3200,
+      "elapsed_seconds": 5.7615532875061035,
+      "common_full_class_grid_rows": {
+        "evsi": {
+          "task": "retail",
+          "instance": 3200,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 54,
+          "regret": 30.0,
+          "score": 154.6786782424113,
+          "no_assay_belief_risk": 154.6787807089802
+        },
+        "bma_evsi": {
+          "task": "retail",
+          "instance": 3200,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 54,
+          "regret": 30.0,
+          "score": 167.11312894501805,
+          "no_assay_belief_risk": 154.6787807089802
+        },
+        "evsi_design_bma_act": {
+          "task": "retail",
+          "instance": 3200,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi_design_bma_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 54,
+          "regret": 30.0,
+          "no_assay_belief_risk": 154.6787807089802
+        },
+        "bma_design_evsi_act": {
+          "task": "retail",
+          "instance": 3200,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_design_evsi_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 54,
+          "regret": 30.0,
+          "no_assay_belief_risk": 154.6787807089802
+        }
+      },
+      "matches_v7_design": true
+    },
+    {
+      "instance_id": "23299:80",
+      "instance": 3501,
+      "elapsed_seconds": 7.529163122177124,
+      "common_full_class_grid_rows": {
+        "evsi": {
+          "task": "retail",
+          "instance": 3501,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 63,
+          "regret": 42.0,
+          "score": 455.4369988151002,
+          "no_assay_belief_risk": 455.4371490244726
+        },
+        "bma_evsi": {
+          "task": "retail",
+          "instance": 3501,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 63,
+          "regret": 42.0,
+          "score": 507.40938614508093,
+          "no_assay_belief_risk": 455.4371490244726
+        },
+        "evsi_design_bma_act": {
+          "task": "retail",
+          "instance": 3501,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi_design_bma_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 63,
+          "regret": 42.0,
+          "no_assay_belief_risk": 455.4371490244726
+        },
+        "bma_design_evsi_act": {
+          "task": "retail",
+          "instance": 3501,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_design_evsi_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 63,
+          "regret": 42.0,
+          "no_assay_belief_risk": 455.4371490244726
+        }
+      },
+      "matches_v7_design": true
+    },
+    {
+      "instance_id": "37342:64",
+      "instance": 3566,
+      "elapsed_seconds": 6.839377403259277,
+      "common_full_class_grid_rows": {
+        "evsi": {
+          "task": "retail",
+          "instance": 3566,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 119,
+          "regret": 43.0,
+          "score": 310.90140102198944,
+          "no_assay_belief_risk": 310.9014010722105
+        },
+        "bma_evsi": {
+          "task": "retail",
+          "instance": 3566,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 119,
+          "regret": 43.0,
+          "score": 319.04121420166183,
+          "no_assay_belief_risk": 310.9014010722105
+        },
+        "evsi_design_bma_act": {
+          "task": "retail",
+          "instance": 3566,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi_design_bma_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 119,
+          "regret": 43.0,
+          "no_assay_belief_risk": 310.9014010722105
+        },
+        "bma_design_evsi_act": {
+          "task": "retail",
+          "instance": 3566,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_design_evsi_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 119,
+          "regret": 43.0,
+          "no_assay_belief_risk": 310.9014010722105
+        }
+      },
+      "matches_v7_design": true
+    },
+    {
+      "instance_id": "40001:32",
+      "instance": 3613,
+      "elapsed_seconds": 6.369254112243652,
+      "common_full_class_grid_rows": {
+        "evsi": {
+          "task": "retail",
+          "instance": 3613,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 61,
+          "regret": 332.0,
+          "score": 239.06934577721736,
+          "no_assay_belief_risk": 239.0693474508074
+        },
+        "bma_evsi": {
+          "task": "retail",
+          "instance": 3613,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 61,
+          "regret": 332.0,
+          "score": 248.71255028417545,
+          "no_assay_belief_risk": 239.0693474508074
+        },
+        "evsi_design_bma_act": {
+          "task": "retail",
+          "instance": 3613,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi_design_bma_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 61,
+          "regret": 332.0,
+          "no_assay_belief_risk": 239.0693474508074
+        },
+        "bma_design_evsi_act": {
+          "task": "retail",
+          "instance": 3613,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_design_evsi_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 61,
+          "regret": 332.0,
+          "no_assay_belief_risk": 239.0693474508074
+        }
+      },
+      "matches_v7_design": true
+    },
+    {
+      "instance_id": "47559B:48",
+      "instance": 3640,
+      "elapsed_seconds": 10.412644624710083,
+      "common_full_class_grid_rows": {
+        "evsi": {
+          "task": "retail",
+          "instance": 3640,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 73,
+          "regret": 46.0,
+          "score": 888.3917067048491,
+          "no_assay_belief_risk": 888.3917067071162
+        },
+        "bma_evsi": {
+          "task": "retail",
+          "instance": 3640,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 73,
+          "regret": 46.0,
+          "score": 938.4278666850817,
+          "no_assay_belief_risk": 888.3917067071162
+        },
+        "evsi_design_bma_act": {
+          "task": "retail",
+          "instance": 3640,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi_design_bma_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 73,
+          "regret": 46.0,
+          "no_assay_belief_risk": 888.3917067071162
+        },
+        "bma_design_evsi_act": {
+          "task": "retail",
+          "instance": 3640,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_design_evsi_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 73,
+          "regret": 46.0,
+          "no_assay_belief_risk": 888.3917067071162
+        }
+      },
+      "matches_v7_design": true
+    },
+    {
+      "instance_id": "47580:32",
+      "instance": 3661,
+      "elapsed_seconds": 7.0771448612213135,
+      "common_full_class_grid_rows": {
+        "evsi": {
+          "task": "retail",
+          "instance": 3661,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 82,
+          "regret": 45.0,
+          "score": 339.6826164624318,
+          "no_assay_belief_risk": 339.6826164715109
+        },
+        "bma_evsi": {
+          "task": "retail",
+          "instance": 3661,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 82,
+          "regret": 45.0,
+          "score": 347.2795540474189,
+          "no_assay_belief_risk": 339.6826164715109
+        },
+        "evsi_design_bma_act": {
+          "task": "retail",
+          "instance": 3661,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi_design_bma_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 82,
+          "regret": 45.0,
+          "no_assay_belief_risk": 339.6826164715109
+        },
+        "bma_design_evsi_act": {
+          "task": "retail",
+          "instance": 3661,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_design_evsi_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 82,
+          "regret": 45.0,
+          "no_assay_belief_risk": 339.6826164715109
+        }
+      },
+      "matches_v7_design": true
+    },
+    {
+      "instance_id": "48129:0",
+      "instance": 3706,
+      "elapsed_seconds": 8.289215564727783,
+      "common_full_class_grid_rows": {
+        "evsi": {
+          "task": "retail",
+          "instance": 3706,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 79,
+          "regret": 66.0,
+          "score": 551.656790223752,
+          "no_assay_belief_risk": 551.656790251959
+        },
+        "bma_evsi": {
+          "task": "retail",
+          "instance": 3706,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 79,
+          "regret": 66.0,
+          "score": 572.3650701785439,
+          "no_assay_belief_risk": 551.656790251959
+        },
+        "evsi_design_bma_act": {
+          "task": "retail",
+          "instance": 3706,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi_design_bma_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 79,
+          "regret": 66.0,
+          "no_assay_belief_risk": 551.656790251959
+        },
+        "bma_design_evsi_act": {
+          "task": "retail",
+          "instance": 3706,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_design_evsi_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 79,
+          "regret": 66.0,
+          "no_assay_belief_risk": 551.656790251959
+        }
+      },
+      "matches_v7_design": true
+    },
+    {
+      "instance_id": "82582:48",
+      "instance": 3863,
+      "elapsed_seconds": 5.929476737976074,
+      "common_full_class_grid_rows": {
+        "evsi": {
+          "task": "retail",
+          "instance": 3863,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 112,
+          "regret": 21.0,
+          "score": 175.41562824407134,
+          "no_assay_belief_risk": 175.41565371281803
+        },
+        "bma_evsi": {
+          "task": "retail",
+          "instance": 3863,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 112,
+          "regret": 21.0,
+          "score": 186.56256792748067,
+          "no_assay_belief_risk": 175.41565371281803
+        },
+        "evsi_design_bma_act": {
+          "task": "retail",
+          "instance": 3863,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi_design_bma_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 112,
+          "regret": 21.0,
+          "no_assay_belief_risk": 175.41565371281803
+        },
+        "bma_design_evsi_act": {
+          "task": "retail",
+          "instance": 3863,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_design_evsi_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 112,
+          "regret": 21.0,
+          "no_assay_belief_risk": 175.41565371281803
+        }
+      },
+      "matches_v7_design": true
+    },
+    {
+      "instance_id": "82600:64",
+      "instance": 3872,
+      "elapsed_seconds": 11.639823198318481,
+      "common_full_class_grid_rows": {
+        "evsi": {
+          "task": "retail",
+          "instance": 3872,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 200,
+          "regret": 173.0,
+          "score": 779.9577552456757,
+          "no_assay_belief_risk": 779.9577579755158
+        },
+        "bma_evsi": {
+          "task": "retail",
+          "instance": 3872,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 200,
+          "regret": 173.0,
+          "score": 875.3353786133071,
+          "no_assay_belief_risk": 779.9577579755158
+        },
+        "evsi_design_bma_act": {
+          "task": "retail",
+          "instance": 3872,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi_design_bma_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 200,
+          "regret": 173.0,
+          "no_assay_belief_risk": 779.9577579755158
+        },
+        "bma_design_evsi_act": {
+          "task": "retail",
+          "instance": 3872,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_design_evsi_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 200,
+          "regret": 173.0,
+          "no_assay_belief_risk": 779.9577579755158
+        }
+      },
+      "matches_v7_design": true
+    },
+    {
+      "instance_id": "84032A:48",
+      "instance": 3913,
+      "elapsed_seconds": 8.532214403152466,
+      "common_full_class_grid_rows": {
+        "evsi": {
+          "task": "retail",
+          "instance": 3913,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 56,
+          "regret": 53.0,
+          "score": 573.9677675917259,
+          "no_assay_belief_risk": 573.9680060792281
+        },
+        "bma_evsi": {
+          "task": "retail",
+          "instance": 3913,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 56,
+          "regret": 53.0,
+          "score": 648.3405842708934,
+          "no_assay_belief_risk": 573.9680060792281
+        },
+        "evsi_design_bma_act": {
+          "task": "retail",
+          "instance": 3913,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi_design_bma_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 56,
+          "regret": 53.0,
+          "no_assay_belief_risk": 573.9680060792281
+        },
+        "bma_design_evsi_act": {
+          "task": "retail",
+          "instance": 3913,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_design_evsi_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 56,
+          "regret": 53.0,
+          "no_assay_belief_risk": 573.9680060792281
+        }
+      },
+      "matches_v7_design": true
+    },
+    {
+      "instance_id": "84050:80",
+      "instance": 3921,
+      "elapsed_seconds": 8.02495551109314,
+      "common_full_class_grid_rows": {
+        "evsi": {
+          "task": "retail",
+          "instance": 3921,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 200,
+          "regret": 193.0,
+          "score": 504.28387739139265,
+          "no_assay_belief_risk": 504.28387739153055
+        },
+        "bma_evsi": {
+          "task": "retail",
+          "instance": 3921,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 200,
+          "regret": 193.0,
+          "score": 512.7081361942508,
+          "no_assay_belief_risk": 504.28387739153055
+        },
+        "evsi_design_bma_act": {
+          "task": "retail",
+          "instance": 3921,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi_design_bma_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 200,
+          "regret": 193.0,
+          "no_assay_belief_risk": 504.28387739153055
+        },
+        "bma_design_evsi_act": {
+          "task": "retail",
+          "instance": 3921,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_design_evsi_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 200,
+          "regret": 193.0,
+          "no_assay_belief_risk": 504.28387739153055
+        }
+      },
+      "matches_v7_design": true
+    },
+    {
+      "instance_id": "84279B:0",
+      "instance": 3933,
+      "elapsed_seconds": 6.660832166671753,
+      "common_full_class_grid_rows": {
+        "evsi": {
+          "task": "retail",
+          "instance": 3933,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 86,
+          "regret": 55.0,
+          "score": 289.04072977631637,
+          "no_assay_belief_risk": 289.0407304382865
+        },
+        "bma_evsi": {
+          "task": "retail",
+          "instance": 3933,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 86,
+          "regret": 55.0,
+          "score": 299.42561876233356,
+          "no_assay_belief_risk": 289.0407304382865
+        },
+        "evsi_design_bma_act": {
+          "task": "retail",
+          "instance": 3933,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi_design_bma_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 86,
+          "regret": 55.0,
+          "no_assay_belief_risk": 289.0407304382865
+        },
+        "bma_design_evsi_act": {
+          "task": "retail",
+          "instance": 3933,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_design_evsi_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 86,
+          "regret": 55.0,
+          "no_assay_belief_risk": 289.0407304382865
+        }
+      },
+      "matches_v7_design": true
+    },
+    {
+      "instance_id": "84520D:0",
+      "instance": 3985,
+      "elapsed_seconds": 9.942036867141724,
+      "common_full_class_grid_rows": {
+        "evsi": {
+          "task": "retail",
+          "instance": 3985,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 47,
+          "regret": 47.0,
+          "score": 816.1987362294869,
+          "no_assay_belief_risk": 816.1987369806197
+        },
+        "bma_evsi": {
+          "task": "retail",
+          "instance": 3985,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 47,
+          "regret": 47.0,
+          "score": 904.6411952478187,
+          "no_assay_belief_risk": 816.1987369806197
+        },
+        "evsi_design_bma_act": {
+          "task": "retail",
+          "instance": 3985,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi_design_bma_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 47,
+          "regret": 47.0,
+          "no_assay_belief_risk": 816.1987369806197
+        },
+        "bma_design_evsi_act": {
+          "task": "retail",
+          "instance": 3985,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_design_evsi_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 47,
+          "regret": 47.0,
+          "no_assay_belief_risk": 816.1987369806197
+        }
+      },
+      "matches_v7_design": true
+    },
+    {
+      "instance_id": "84849D:32",
+      "instance": 4118,
+      "elapsed_seconds": 8.092541456222534,
+      "common_full_class_grid_rows": {
+        "evsi": {
+          "task": "retail",
+          "instance": 4118,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 105,
+          "regret": 83.0,
+          "score": 518.5347095239192,
+          "no_assay_belief_risk": 518.5347095240393
+        },
+        "bma_evsi": {
+          "task": "retail",
+          "instance": 4118,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 105,
+          "regret": 83.0,
+          "score": 527.1954532652934,
+          "no_assay_belief_risk": 518.5347095240393
+        },
+        "evsi_design_bma_act": {
+          "task": "retail",
+          "instance": 4118,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi_design_bma_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 105,
+          "regret": 83.0,
+          "no_assay_belief_risk": 518.5347095240393
+        },
+        "bma_design_evsi_act": {
+          "task": "retail",
+          "instance": 4118,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_design_evsi_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 105,
+          "regret": 83.0,
+          "no_assay_belief_risk": 518.5347095240393
+        }
+      },
+      "matches_v7_design": true
+    },
+    {
+      "instance_id": "84975:32",
+      "instance": 4183,
+      "elapsed_seconds": 8.447379112243652,
+      "common_full_class_grid_rows": {
+        "evsi": {
+          "task": "retail",
+          "instance": 4183,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 190,
+          "regret": 189.0,
+          "score": 568.6650783352258,
+          "no_assay_belief_risk": 568.6650783352509
+        },
+        "bma_evsi": {
+          "task": "retail",
+          "instance": 4183,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 190,
+          "regret": 189.0,
+          "score": 575.3853927733319,
+          "no_assay_belief_risk": 568.6650783352509
+        },
+        "evsi_design_bma_act": {
+          "task": "retail",
+          "instance": 4183,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi_design_bma_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 190,
+          "regret": 189.0,
+          "no_assay_belief_risk": 568.6650783352509
+        },
+        "bma_design_evsi_act": {
+          "task": "retail",
+          "instance": 4183,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_design_evsi_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 190,
+          "regret": 189.0,
+          "no_assay_belief_risk": 568.6650783352509
+        }
+      },
+      "matches_v7_design": true
+    },
+    {
+      "instance_id": "84988:48",
+      "instance": 4192,
+      "elapsed_seconds": 6.186527967453003,
+      "common_full_class_grid_rows": {
+        "evsi": {
+          "task": "retail",
+          "instance": 4192,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 200,
+          "regret": 160.0,
+          "score": 217.56681424527744,
+          "no_assay_belief_risk": 217.56682015846286
+        },
+        "bma_evsi": {
+          "task": "retail",
+          "instance": 4192,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 200,
+          "regret": 160.0,
+          "score": 228.3710939830733,
+          "no_assay_belief_risk": 217.56682015846286
+        },
+        "evsi_design_bma_act": {
+          "task": "retail",
+          "instance": 4192,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi_design_bma_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 200,
+          "regret": 160.0,
+          "no_assay_belief_risk": 217.56682015846286
+        },
+        "bma_design_evsi_act": {
+          "task": "retail",
+          "instance": 4192,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_design_evsi_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 200,
+          "regret": 160.0,
+          "no_assay_belief_risk": 217.56682015846286
+        }
+      },
+      "matches_v7_design": true
+    },
+    {
+      "instance_id": "84997B:32",
+      "instance": 4203,
+      "elapsed_seconds": 9.132588863372803,
+      "common_full_class_grid_rows": {
+        "evsi": {
+          "task": "retail",
+          "instance": 4203,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 199,
+          "regret": 123.0,
+          "score": 684.2153995772588,
+          "no_assay_belief_risk": 684.215399602901
+        },
+        "bma_evsi": {
+          "task": "retail",
+          "instance": 4203,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 200,
+          "regret": 124.0,
+          "score": 713.7778704282075,
+          "no_assay_belief_risk": 684.215399602901
+        },
+        "evsi_design_bma_act": {
+          "task": "retail",
+          "instance": 4203,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi_design_bma_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 200,
+          "regret": 124.0,
+          "no_assay_belief_risk": 684.215399602901
+        },
+        "bma_design_evsi_act": {
+          "task": "retail",
+          "instance": 4203,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_design_evsi_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 199,
+          "regret": 123.0,
+          "no_assay_belief_risk": 684.215399602901
+        }
+      },
+      "matches_v7_design": true
+    },
+    {
+      "instance_id": "85062:0",
+      "instance": 4323,
+      "elapsed_seconds": 8.436403512954712,
+      "common_full_class_grid_rows": {
+        "evsi": {
+          "task": "retail",
+          "instance": 4323,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 200,
+          "regret": 163.0,
+          "score": 583.0937807731844,
+          "no_assay_belief_risk": 583.093780773207
+        },
+        "bma_evsi": {
+          "task": "retail",
+          "instance": 4323,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 200,
+          "regret": 163.0,
+          "score": 587.2564982968094,
+          "no_assay_belief_risk": 583.093780773207
+        },
+        "evsi_design_bma_act": {
+          "task": "retail",
+          "instance": 4323,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi_design_bma_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 200,
+          "regret": 163.0,
+          "no_assay_belief_risk": 583.093780773207
+        },
+        "bma_design_evsi_act": {
+          "task": "retail",
+          "instance": 4323,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_design_evsi_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 200,
+          "regret": 163.0,
+          "no_assay_belief_risk": 583.093780773207
+        }
+      },
+      "matches_v7_design": true
+    },
+    {
+      "instance_id": "85062:32",
+      "instance": 4325,
+      "elapsed_seconds": 7.993107318878174,
+      "common_full_class_grid_rows": {
+        "evsi": {
+          "task": "retail",
+          "instance": 4325,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 69,
+          "regret": 33.0,
+          "score": 510.5421828696452,
+          "no_assay_belief_risk": 510.54218287304354
+        },
+        "bma_evsi": {
+          "task": "retail",
+          "instance": 4325,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 69,
+          "regret": 33.0,
+          "score": 524.3451501041413,
+          "no_assay_belief_risk": 510.54218287304354
+        },
+        "evsi_design_bma_act": {
+          "task": "retail",
+          "instance": 4325,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi_design_bma_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 69,
+          "regret": 33.0,
+          "no_assay_belief_risk": 510.54218287304354
+        },
+        "bma_design_evsi_act": {
+          "task": "retail",
+          "instance": 4325,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_design_evsi_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 69,
+          "regret": 33.0,
+          "no_assay_belief_risk": 510.54218287304354
+        }
+      },
+      "matches_v7_design": true
+    },
+    {
+      "instance_id": "85116:48",
+      "instance": 4358,
+      "elapsed_seconds": 7.260004281997681,
+      "common_full_class_grid_rows": {
+        "evsi": {
+          "task": "retail",
+          "instance": 4358,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 78,
+          "regret": 84.0,
+          "score": 389.9962328383047,
+          "no_assay_belief_risk": 389.9962328388359
+        },
+        "bma_evsi": {
+          "task": "retail",
+          "instance": 4358,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 78,
+          "regret": 84.0,
+          "score": 396.72145974561073,
+          "no_assay_belief_risk": 389.9962328388359
+        },
+        "evsi_design_bma_act": {
+          "task": "retail",
+          "instance": 4358,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi_design_bma_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 78,
+          "regret": 84.0,
+          "no_assay_belief_risk": 389.9962328388359
+        },
+        "bma_design_evsi_act": {
+          "task": "retail",
+          "instance": 4358,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_design_evsi_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 78,
+          "regret": 84.0,
+          "no_assay_belief_risk": 389.9962328388359
+        }
+      },
+      "matches_v7_design": true
+    },
+    {
+      "instance_id": "85130B:80",
+      "instance": 4371,
+      "elapsed_seconds": 6.581634998321533,
+      "common_full_class_grid_rows": {
+        "evsi": {
+          "task": "retail",
+          "instance": 4371,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 138,
+          "regret": 15.0,
+          "score": 260.4800424808958,
+          "no_assay_belief_risk": 260.4800434762599
+        },
+        "bma_evsi": {
+          "task": "retail",
+          "instance": 4371,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_evsi",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 138,
+          "regret": 15.0,
+          "score": 270.2577513209078,
+          "no_assay_belief_risk": 260.4800434762599
+        },
+        "evsi_design_bma_act": {
+          "task": "retail",
+          "instance": 4371,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "evsi_design_bma_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 138,
+          "regret": 15.0,
+          "no_assay_belief_risk": 260.4800434762599
+        },
+        "bma_design_evsi_act": {
+          "task": "retail",
+          "instance": 4371,
+          "condition": "retail_curv",
+          "status": "OK",
+          "method": "bma_design_evsi_act",
+          "design": 0.5,
+          "design_index": 4,
+          "action": 138,
+          "regret": 15.0,
+          "no_assay_belief_risk": 260.4800434762599
+        }
+      },
+      "matches_v7_design": true
+    }
+  ]
+}

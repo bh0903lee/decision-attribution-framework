@@ -1,0 +1,223 @@
+{
+  "experiment": "v5",
+  "topic": "daf",
+  "protocol_version": 5,
+  "robust_kappas": [
+    0.0,
+    0.25,
+    0.5
+  ],
+  "robust_sizes": [
+    null,
+    10
+  ],
+  "robust_kappas_m": [
+    0.0,
+    0.15,
+    0.3
+  ],
+  "robust_sigma_scales": [
+    0.5,
+    1.0,
+    2.0
+  ],
+  "maintenance_grid_refine": 8,
+  "observation_steps": 20,
+  "target": 0.8,
+  "action_cost": 0.01,
+  "intervention": 0.4,
+  "reward_steps": 10,
+  "depth": 500,
+  "glv_noise": 0.1,
+  "glv_shifts": [
+    0.0,
+    0.5
+  ],
+  "glv_particles": [
+    512,
+    2048,
+    8192
+  ],
+  "glv_replicates": 4,
+  "gaussian_sigma": [
+    0.1,
+    0.5,
+    1.0
+  ],
+  "gaussian_rotation_deg": [
+    0,
+    15,
+    30
+  ],
+  "gaussian_noise_belief_scale": [
+    0.5,
+    1.0,
+    2.0
+  ],
+  "conditions": {
+    "inventory": [
+      {
+        "name": "inv_k0.25_pois_c4",
+        "true_kappa": 0.25,
+        "belief_kappa": 0.0,
+        "cost": [
+          4.0,
+          1.0
+        ],
+        "primary": true
+      },
+      {
+        "name": "inv_k0_pois_c4",
+        "true_kappa": 0.0,
+        "belief_kappa": 0.0,
+        "cost": [
+          4.0,
+          1.0
+        ]
+      },
+      {
+        "name": "inv_k0.5_pois_c4",
+        "true_kappa": 0.5,
+        "belief_kappa": 0.0,
+        "cost": [
+          4.0,
+          1.0
+        ]
+      },
+      {
+        "name": "inv_k0_nb20_c4",
+        "true_kappa": 0.0,
+        "true_size": 20,
+        "belief_kappa": 0.0,
+        "cost": [
+          4.0,
+          1.0
+        ]
+      },
+      {
+        "name": "inv_k0_nb5_c4",
+        "true_kappa": 0.0,
+        "true_size": 5,
+        "belief_kappa": 0.0,
+        "cost": [
+          4.0,
+          1.0
+        ]
+      },
+      {
+        "name": "inv_k0.25_pois_c1",
+        "true_kappa": 0.25,
+        "belief_kappa": 0.0,
+        "cost": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "name": "inv_k0.25_pois_c9",
+        "true_kappa": 0.25,
+        "belief_kappa": 0.0,
+        "cost": [
+          9.0,
+          1.0
+        ]
+      }
+    ],
+    "maintenance": [
+      {
+        "name": "m_k0.15_s0.1",
+        "true_kappa": 0.15,
+        "true_sigma": 0.1,
+        "belief_kappa": 0.0,
+        "primary": true
+      },
+      {
+        "name": "m_k0_s0.1",
+        "true_kappa": 0.0,
+        "true_sigma": 0.1,
+        "belief_kappa": 0.0
+      },
+      {
+        "name": "m_k0.3_s0.1",
+        "true_kappa": 0.3,
+        "true_sigma": 0.1,
+        "belief_kappa": 0.0
+      },
+      {
+        "name": "m_k0.15_s0.03",
+        "true_kappa": 0.15,
+        "true_sigma": 0.03,
+        "belief_kappa": 0.0
+      },
+      {
+        "name": "m_k0.15_s0.3",
+        "true_kappa": 0.15,
+        "true_sigma": 0.3,
+        "belief_kappa": 0.0
+      },
+      {
+        "name": "m_k0_sens0.5",
+        "true_kappa": 0.0,
+        "true_sigma": 0.1,
+        "belief_kappa": 0.0,
+        "belief_sigma": 0.05
+      },
+      {
+        "name": "m_k0_sens2",
+        "true_kappa": 0.0,
+        "true_sigma": 0.1,
+        "belief_kappa": 0.0,
+        "belief_sigma": 0.2
+      },
+      {
+        "name": "m_k0_prior_tilt",
+        "true_kappa": 0.0,
+        "true_sigma": 0.1,
+        "belief_kappa": 0.0,
+        "belief_prior": "tilted"
+      }
+    ]
+  },
+  "stage": "main",
+  "split": "development",
+  "tasks": [
+    "gaussian",
+    "inventory",
+    "maintenance",
+    "glv"
+  ],
+  "instances_per_seed": 25,
+  "glv_instances_per_seed": 3,
+  "seeds": [
+    60001,
+    60002,
+    60003,
+    60004,
+    60005,
+    60006,
+    60007,
+    60008,
+    60009,
+    60010,
+    60011,
+    60012,
+    60013,
+    60014,
+    60015,
+    60016,
+    60017,
+    60018,
+    60019,
+    60020
+  ],
+  "validation_seeds": [
+    60013,
+    60014,
+    60015,
+    60016,
+    60017,
+    60018,
+    60019,
+    60020
+  ]
+}

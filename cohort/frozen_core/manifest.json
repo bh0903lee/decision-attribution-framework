@@ -1,0 +1,5 @@
+{
+  "sha256": "d7372c394220f2bcb1cd6c29db45f9f8b539dd5520ba04b4cc283dd9e73ad21d",
+  "provenance": "snapshot of the finite-grid design module used by this analysis (comments edited; code identical)",
+  "note": "Only grid, Poisson terminal loss and count distributions are used."
+}

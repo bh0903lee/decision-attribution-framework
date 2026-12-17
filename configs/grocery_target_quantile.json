@@ -1,0 +1,145 @@
+{
+  "experiment": "v5",
+  "topic": "daf",
+  "protocol_version": 17,
+  "robust_kappas": [
+    0.0,
+    0.25,
+    0.5
+  ],
+  "robust_sizes": [
+    null,
+    10
+  ],
+  "robust_kappas_m": [
+    0.0,
+    0.15,
+    0.3
+  ],
+  "robust_sigma_scales": [
+    0.5,
+    1.0,
+    2.0
+  ],
+  "maintenance_grid_refine": 8,
+  "observation_steps": 20,
+  "target": 0.8,
+  "action_cost": 0.01,
+  "intervention": 0.4,
+  "reward_steps": 10,
+  "depth": 500,
+  "tasks": [
+    "grocery"
+  ],
+  "instances_per_seed": 10,
+  "real_instances_per_seed": 50,
+  "split": "test",
+  "conditions": {
+    "grocery": [
+      {
+        "belief_kappa": 0.0,
+        "cost": [
+          4.0,
+          1.0
+        ],
+        "prior_scale": 1.0,
+        "primary": true,
+        "name": "grocery_nbtgt10",
+        "belief_size": 10,
+        "target_size": 10
+      },
+      {
+        "belief_kappa": 0.0,
+        "cost": [
+          4.0,
+          1.0
+        ],
+        "prior_scale": 1.0,
+        "primary": true,
+        "name": "grocery_ptgt10",
+        "belief_size": null,
+        "target_size": 10
+      },
+      {
+        "belief_kappa": 0.0,
+        "cost": [
+          4.0,
+          1.0
+        ],
+        "prior_scale": 1.0,
+        "primary": true,
+        "name": "grocery_qgrid",
+        "belief_size": null,
+        "order_quantile_grid": [
+          0.7,
+          0.71,
+          0.72,
+          0.73,
+          0.74,
+          0.75,
+          0.76,
+          0.77,
+          0.78,
+          0.79,
+          0.8,
+          0.81,
+          0.82,
+          0.83,
+          0.84,
+          0.85,
+          0.86,
+          0.87,
+          0.88,
+          0.89,
+          0.9,
+          0.91,
+          0.92,
+          0.93,
+          0.94,
+          0.95,
+          0.96,
+          0.97
+        ]
+      }
+    ]
+  },
+  "stage": "main",
+  "seeds": [
+    98001,
+    98002,
+    98003,
+    98004,
+    98005,
+    98006,
+    98007,
+    98008,
+    98009,
+    98010,
+    98011,
+    98012,
+    98013,
+    98014,
+    98015,
+    98016,
+    98017,
+    98018,
+    98019,
+    98020,
+    98021,
+    98022,
+    98023,
+    98024,
+    98025,
+    98026,
+    98027,
+    98028,
+    98029,
+    98030,
+    98031,
+    98032,
+    98033,
+    98034,
+    98035
+  ],
+  "real_block_base": 98001
+}

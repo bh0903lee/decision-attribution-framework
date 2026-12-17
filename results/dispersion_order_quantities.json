@@ -1,0 +1,132 @@
+{
+ "stw_ps1/none": {
+  "n": 1554,
+  "mean_order": 21.74903474903475,
+  "median_order": 15.0,
+  "mean_target": 13.537323037323038,
+  "share_order_above_target": 0.8526383526383526,
+  "mean_overage": 8.571428571428571,
+  "mean_underage": 0.35971685971685974,
+  "mean_loss": 10.01029601029601
+ },
+ "stw_ps1/evsi": {
+  "n": 1554,
+  "mean_order": 18.02059202059202,
+  "median_order": 12.0,
+  "mean_target": 13.537323037323038,
+  "share_order_above_target": 0.7773487773487774,
+  "mean_overage": 5.115186615186615,
+  "mean_underage": 0.631917631917632,
+  "mean_loss": 7.642857142857143
+ },
+ "stw_ps1/bma_evsi": {
+  "n": 1554,
+  "mean_order": 22.71171171171171,
+  "median_order": 16.0,
+  "mean_target": 13.537323037323038,
+  "share_order_above_target": 0.916988416988417,
+  "mean_overage": 9.294723294723294,
+  "mean_underage": 0.12033462033462033,
+  "mean_loss": 9.776061776061775
+ },
+ "stw_ps1/evsi_design_bma_act": {
+  "n": 1554,
+  "mean_order": 23.416988416988417,
+  "median_order": 16.0,
+  "mean_target": 13.537323037323038,
+  "share_order_above_target": 0.9208494208494209,
+  "mean_overage": 9.996138996138995,
+  "mean_underage": 0.11647361647361647,
+  "mean_loss": 10.462033462033462
+ },
+ "stw_ps1/bma_design_evsi_act": {
+  "n": 1554,
+  "mean_order": 18.227155727155726,
+  "median_order": 13.0,
+  "mean_target": 13.537323037323038,
+  "share_order_above_target": 0.7895752895752896,
+  "mean_overage": 5.254182754182755,
+  "mean_underage": 0.5643500643500643,
+  "mean_loss": 7.511583011583012
+ },
+ "stw_curv/bma_evsi": {
+  "n": 1554,
+  "mean_order": 22.004504504504503,
+  "median_order": 15.0,
+  "mean_target": 13.537323037323038,
+  "share_order_above_target": 0.8918918918918919,
+  "mean_overage": 8.651866151866152,
+  "mean_underage": 0.18468468468468469,
+  "mean_loss": 9.390604890604891
+ },
+ "stw_disp/bma_evsi": {
+  "n": 1554,
+  "mean_order": 18.75096525096525,
+  "median_order": 13.0,
+  "mean_target": 13.537323037323038,
+  "share_order_above_target": 0.8133848133848134,
+  "mean_overage": 5.636422136422136,
+  "mean_underage": 0.42277992277992277,
+  "mean_loss": 7.327541827541827
+ },
+ "stw_dispgrid/bma_evsi": {
+  "n": 1554,
+  "mean_order": 19.211068211068213,
+  "median_order": 14.0,
+  "mean_target": 13.537323037323038,
+  "share_order_above_target": 0.8326898326898327,
+  "mean_overage": 6.010296010296011,
+  "mean_underage": 0.33655083655083656,
+  "mean_loss": 7.356499356499357
+ },
+ "stw_nb2/evsi": {
+  "n": 1554,
+  "mean_order": 22.15122265122265,
+  "median_order": 15.0,
+  "mean_target": 13.537323037323038,
+  "share_order_above_target": 0.9009009009009009,
+  "mean_overage": 8.752895752895753,
+  "mean_underage": 0.138996138996139,
+  "mean_loss": 9.308880308880308
+ },
+ "stw_nb5/evsi": {
+  "n": 1554,
+  "mean_order": 20.947232947232948,
+  "median_order": 14.0,
+  "mean_target": 13.537323037323038,
+  "share_order_above_target": 0.8745173745173745,
+  "mean_overage": 7.586872586872587,
+  "mean_underage": 0.17696267696267695,
+  "mean_loss": 8.294723294723294
+ },
+ "stw_nb10/evsi": {
+  "n": 1554,
+  "mean_order": 20.14993564993565,
+  "median_order": 14.0,
+  "mean_target": 13.537323037323038,
+  "share_order_above_target": 0.8552123552123552,
+  "mean_overage": 6.842985842985843,
+  "mean_underage": 0.23037323037323038,
+  "mean_loss": 7.764478764478764
+ },
+ "stw_nb20/evsi": {
+  "n": 1554,
+  "mean_order": 19.186615186615185,
+  "median_order": 13.0,
+  "mean_target": 13.537323037323038,
+  "share_order_above_target": 0.8294723294723295,
+  "mean_overage": 5.985842985842986,
+  "mean_underage": 0.33655083655083656,
+  "mean_loss": 7.332046332046332
+ },
+ "stw_nb50/evsi": {
+  "n": 1554,
+  "mean_order": 18.534105534105535,
+  "median_order": 13.0,
+  "mean_target": 13.537323037323038,
+  "share_order_above_target": 0.7966537966537967,
+  "mean_overage": 5.474259974259974,
+  "mean_underage": 0.4774774774774775,
+  "mean_loss": 7.384169884169884
+ }
+}

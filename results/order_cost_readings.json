@@ -1,0 +1,133 @@
+{
+ "description": "Readings of the rule table for the second decision structure (Supplementary Material, Section C.6 and Table S26).",
+ "delta_pct_S": 2.0,
+ "level": 0.95,
+ "readings": {
+  "gift_retail": {
+   "newsvendor": {
+    "total_status": "gain",
+    "module_reading": "decision model",
+    "flags": {
+     "offsetting_decision_first": false,
+     "offsetting_measurement_first": false
+    }
+   },
+   "mean|0.1S": {
+    "total_status": "gain within margin",
+    "module_reading": "joint replacement",
+    "flags": {
+     "offsetting_decision_first": false,
+     "offsetting_measurement_first": false
+    }
+   },
+   "mean|0.3S": {
+    "total_status": "gain within margin",
+    "module_reading": "joint replacement",
+    "flags": {
+     "offsetting_decision_first": false,
+     "offsetting_measurement_first": false
+    }
+   },
+   "half|0.1S": {
+    "total_status": "gain",
+    "module_reading": "joint replacement",
+    "flags": {
+     "offsetting_decision_first": false,
+     "offsetting_measurement_first": false
+    }
+   },
+   "half|0.3S": {
+    "total_status": "not detectable",
+    "module_reading": "none",
+    "flags": {
+     "offsetting_decision_first": false,
+     "offsetting_measurement_first": false
+    }
+   }
+  },
+  "weekly_sales": {
+   "newsvendor": {
+    "total_status": "harm",
+    "module_reading": "decision model",
+    "flags": {
+     "offsetting_decision_first": true,
+     "offsetting_measurement_first": false
+    }
+   },
+   "mean|0.1S": {
+    "total_status": "harm",
+    "module_reading": "decision model",
+    "flags": {
+     "offsetting_decision_first": true,
+     "offsetting_measurement_first": false
+    }
+   },
+   "mean|0.3S": {
+    "total_status": "harm",
+    "module_reading": "decision model",
+    "flags": {
+     "offsetting_decision_first": true,
+     "offsetting_measurement_first": false
+    }
+   },
+   "half|0.1S": {
+    "total_status": "harm",
+    "module_reading": "decision model",
+    "flags": {
+     "offsetting_decision_first": true,
+     "offsetting_measurement_first": false
+    }
+   },
+   "half|0.3S": {
+    "total_status": "harm",
+    "module_reading": "decision model",
+    "flags": {
+     "offsetting_decision_first": true,
+     "offsetting_measurement_first": false
+    }
+   }
+  },
+  "grocery": {
+   "newsvendor": {
+    "total_status": "gain",
+    "module_reading": "measurement rule",
+    "flags": {
+     "offsetting_decision_first": false,
+     "offsetting_measurement_first": false
+    }
+   },
+   "mean|0.1S": {
+    "total_status": "gain within margin",
+    "module_reading": "measurement rule",
+    "flags": {
+     "offsetting_decision_first": true,
+     "offsetting_measurement_first": false
+    }
+   },
+   "mean|0.3S": {
+    "total_status": "gain within margin",
+    "module_reading": "measurement rule",
+    "flags": {
+     "offsetting_decision_first": true,
+     "offsetting_measurement_first": false
+    }
+   },
+   "half|0.1S": {
+    "total_status": "gain",
+    "module_reading": "measurement rule",
+    "flags": {
+     "offsetting_decision_first": false,
+     "offsetting_measurement_first": false
+    }
+   },
+   "half|0.3S": {
+    "total_status": "gain",
+    "module_reading": "measurement rule",
+    "flags": {
+     "offsetting_decision_first": true,
+     "offsetting_measurement_first": false
+    }
+   }
+  }
+ }
+}

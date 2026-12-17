@@ -1,0 +1,38 @@
+{
+  "S_train": "Mean P none_loss over original training windows; own-calendar mean auxiliary",
+  "bootstrap_seed": 2026101511,
+  "bound_sha256": {
+    "calendar_sensitivity/src/calendar_sensitivity/__init__.py": "c5c6194fdcaa5f35fcf8300f91e92ddbb0b344477b7aa9ba62296dcfc234afb6",
+    "calendar_sensitivity/src/calendar_sensitivity/analysis.py": "b413a25863138fc74dd11504bd8f74c254b81020f8774991eab7606de9326ef4",
+    "calendar_sensitivity/src/calendar_sensitivity/cli.py": "9d36e371d40fac433a1df63f2f5d5471e3d9ced326faa74c5c14c0b4cbaeb6ee",
+    "calendar_sensitivity/src/calendar_sensitivity/runtime.py": "6cc5d1671fb3872072f39a60a139b33de3f48badc6e232ea23bfbc170ad0e5da",
+    "calendar_sensitivity/src/calendar_sensitivity/safety.py": "1c35c21c47d4932bd854eee9fc213f64f2017206193016c18d5b583d7a5710b4",
+    "cohort/frozen_core/design_core.py": "d7372c394220f2bcb1cd6c29db45f9f8b539dd5520ba04b4cc283dd9e73ad21d",
+    "cohort/frozen_core/manifest.json": "10747e5999ace9c3f9c71601fc1213958f3948bc42a2f95633a9476dd92a29ae",
+    "cohort/src/cohort_analysis/data.py": "83064de6f9b68d44596f0f5c76bbf584bbafaf31ddbfdef15bb6a7865577c849",
+    "cohort/src/cohort_analysis/model.py": "4df956c43f4cd7daaa9092485666e070e1519d15924517289a8b2ecb279aa3b6",
+    "cohort/src/cohort_analysis/policy.py": "9c512a99d205f7122acc54240a5875cf855638c017019115fc8e16be7ab0b50f"
+  },
+  "caps": {
+    "calibration": 240,
+    "test": 240,
+    "train": 400
+  },
+  "confidence_level": 0.9875,
+  "constant": "Calibration window mean N-P < 0 chooses N; tie P; bootstrap conditions on selected constant",
+  "fixture_seeds": [
+    990001,
+    990002
+  ],
+  "hash_prefix": "a16-eswa-upgrade-v1",
+  "max_cpu_seconds": 7200,
+  "memory_budget_mib": 8192,
+  "missing_week_rule": "Exclude from each comparison requiring that week",
+  "primary_products": "Intersection of capped test products, complete at 48/64/80; pairwise complete subsets separately",
+  "product_weights": "equal",
+  "protocol_id": "calendar-sensitivity-v0.3",
+  "quantile_method": "linear",
+  "resamples": 10000,
+  "threads_per_worker": 1,
+  "worker_count": 1
+}

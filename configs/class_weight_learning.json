@@ -1,0 +1,393 @@
+{
+  "experiment": "v5",
+  "topic": "daf",
+  "protocol_version": 8,
+  "robust_kappas": [
+    0.0,
+    0.25,
+    0.5
+  ],
+  "robust_sizes": [
+    null,
+    10
+  ],
+  "robust_kappas_m": [
+    0.0,
+    0.15,
+    0.3
+  ],
+  "robust_sigma_scales": [
+    0.5,
+    1.0,
+    2.0
+  ],
+  "maintenance_grid_refine": 8,
+  "observation_steps": 20,
+  "target": 0.8,
+  "action_cost": 0.01,
+  "intervention": 0.4,
+  "reward_steps": 10,
+  "depth": 500,
+  "tasks": [
+    "retail",
+    "inventory"
+  ],
+  "instances_per_seed": 2,
+  "real_instances_per_seed": 50,
+  "split": "test",
+  "conditions": {
+    "inventory": [
+      {
+        "name": "inv_ep_k0.0_ps1",
+        "true_kappa": 0.0,
+        "belief_kappa": 0.0,
+        "prior_scale": 1.0,
+        "cost": [
+          4.0,
+          1.0
+        ],
+        "primary": false
+      },
+      {
+        "name": "inv_ep_k0.25_ps1",
+        "true_kappa": 0.25,
+        "belief_kappa": 0.0,
+        "prior_scale": 1.0,
+        "cost": [
+          4.0,
+          1.0
+        ],
+        "primary": true
+      },
+      {
+        "name": "inv_ep_k0.5_ps1",
+        "true_kappa": 0.5,
+        "belief_kappa": 0.0,
+        "prior_scale": 1.0,
+        "cost": [
+          4.0,
+          1.0
+        ],
+        "primary": false
+      },
+      {
+        "name": "inv_ep_k0.15_ps1",
+        "true_kappa": 0.15,
+        "belief_kappa": 0.0,
+        "prior_scale": 1.0,
+        "cost": [
+          4.0,
+          1.0
+        ],
+        "primary": false
+      }
+    ],
+    "maintenance": [
+      {
+        "name": "m_k0.0_pc0.0",
+        "true_kappa": 0.0,
+        "true_sigma": 0.1,
+        "belief_kappa": 0.0,
+        "prior_concentration": 0.0,
+        "primary": false
+      },
+      {
+        "name": "m_k0.05_pc0.0",
+        "true_kappa": 0.05,
+        "true_sigma": 0.1,
+        "belief_kappa": 0.0,
+        "prior_concentration": 0.0,
+        "primary": false
+      },
+      {
+        "name": "m_k0.1_pc0.0",
+        "true_kappa": 0.1,
+        "true_sigma": 0.1,
+        "belief_kappa": 0.0,
+        "prior_concentration": 0.0,
+        "primary": false
+      },
+      {
+        "name": "m_k0.15_pc0.0",
+        "true_kappa": 0.15,
+        "true_sigma": 0.1,
+        "belief_kappa": 0.0,
+        "prior_concentration": 0.0,
+        "primary": true
+      },
+      {
+        "name": "m_k0.2_pc0.0",
+        "true_kappa": 0.2,
+        "true_sigma": 0.1,
+        "belief_kappa": 0.0,
+        "prior_concentration": 0.0,
+        "primary": false
+      },
+      {
+        "name": "m_k0.3_pc0.0",
+        "true_kappa": 0.3,
+        "true_sigma": 0.1,
+        "belief_kappa": 0.0,
+        "prior_concentration": 0.0,
+        "primary": false
+      },
+      {
+        "name": "m_k0.0_pc1.0",
+        "true_kappa": 0.0,
+        "true_sigma": 0.1,
+        "belief_kappa": 0.0,
+        "prior_concentration": 1.0,
+        "primary": false
+      },
+      {
+        "name": "m_k0.05_pc1.0",
+        "true_kappa": 0.05,
+        "true_sigma": 0.1,
+        "belief_kappa": 0.0,
+        "prior_concentration": 1.0,
+        "primary": false
+      },
+      {
+        "name": "m_k0.1_pc1.0",
+        "true_kappa": 0.1,
+        "true_sigma": 0.1,
+        "belief_kappa": 0.0,
+        "prior_concentration": 1.0,
+        "primary": false
+      },
+      {
+        "name": "m_k0.15_pc1.0",
+        "true_kappa": 0.15,
+        "true_sigma": 0.1,
+        "belief_kappa": 0.0,
+        "prior_concentration": 1.0,
+        "primary": false
+      },
+      {
+        "name": "m_k0.2_pc1.0",
+        "true_kappa": 0.2,
+        "true_sigma": 0.1,
+        "belief_kappa": 0.0,
+        "prior_concentration": 1.0,
+        "primary": false
+      },
+      {
+        "name": "m_k0.3_pc1.0",
+        "true_kappa": 0.3,
+        "true_sigma": 0.1,
+        "belief_kappa": 0.0,
+        "prior_concentration": 1.0,
+        "primary": false
+      },
+      {
+        "name": "m_k0.0_pc4.0",
+        "true_kappa": 0.0,
+        "true_sigma": 0.1,
+        "belief_kappa": 0.0,
+        "prior_concentration": 4.0,
+        "primary": false
+      },
+      {
+        "name": "m_k0.05_pc4.0",
+        "true_kappa": 0.05,
+        "true_sigma": 0.1,
+        "belief_kappa": 0.0,
+        "prior_concentration": 4.0,
+        "primary": false
+      },
+      {
+        "name": "m_k0.1_pc4.0",
+        "true_kappa": 0.1,
+        "true_sigma": 0.1,
+        "belief_kappa": 0.0,
+        "prior_concentration": 4.0,
+        "primary": false
+      },
+      {
+        "name": "m_k0.15_pc4.0",
+        "true_kappa": 0.15,
+        "true_sigma": 0.1,
+        "belief_kappa": 0.0,
+        "prior_concentration": 4.0,
+        "primary": false
+      },
+      {
+        "name": "m_k0.2_pc4.0",
+        "true_kappa": 0.2,
+        "true_sigma": 0.1,
+        "belief_kappa": 0.0,
+        "prior_concentration": 4.0,
+        "primary": false
+      },
+      {
+        "name": "m_k0.3_pc4.0",
+        "true_kappa": 0.3,
+        "true_sigma": 0.1,
+        "belief_kappa": 0.0,
+        "prior_concentration": 4.0,
+        "primary": false
+      }
+    ],
+    "retail": [
+      {
+        "name": "retail_ps1",
+        "belief_kappa": 0.0,
+        "cost": [
+          4.0,
+          1.0
+        ],
+        "prior_scale": 1.0,
+        "primary": true
+      }
+    ],
+    "turbofan": [
+      {
+        "name": "turbofan_pc0",
+        "belief_kappa": 0.0,
+        "prior_concentration": 0.0,
+        "primary": true
+      }
+    ]
+  },
+  "stage": "main",
+  "seeds": [
+    95001,
+    95002,
+    95003,
+    95004,
+    95005,
+    95006,
+    95007,
+    95008,
+    95009,
+    95010,
+    95011,
+    95012,
+    95013,
+    95014,
+    95015,
+    95016,
+    95017,
+    95018,
+    95019,
+    95020,
+    95021,
+    95022,
+    95023,
+    95024,
+    95025,
+    95026,
+    95027,
+    95028,
+    95029,
+    95030,
+    95031,
+    95032,
+    95033,
+    95034,
+    95035,
+    95036,
+    95037,
+    95038,
+    95039,
+    95040,
+    95041,
+    95042,
+    95043,
+    95044,
+    95045,
+    95046,
+    95047,
+    95048,
+    95049,
+    95050,
+    95051,
+    95052,
+    95053,
+    95054,
+    95055,
+    95056,
+    95057,
+    95058,
+    95059,
+    95060,
+    95061,
+    95062,
+    95063,
+    95064,
+    95065,
+    95066,
+    95067,
+    95068,
+    95069,
+    95070,
+    95071,
+    95072,
+    95073,
+    95074,
+    95075,
+    95076,
+    95077,
+    95078,
+    95079,
+    95080,
+    95081,
+    95082,
+    95083,
+    95084,
+    95085,
+    95086,
+    95087,
+    95088,
+    95089,
+    95090
+  ],
+  "real_block_base": 95001,
+  "real_sharding": "sku",
+  "real_shards": 90,
+  "episodic": {
+    "tasks": [
+      "retail",
+      "inventory"
+    ],
+    "episodes": 8,
+    "loss_scale": 60.43,
+    "variants": {
+      "ep_L": {
+        "rule": "lik"
+      },
+      "ep_H0.5": {
+        "rule": "hedge",
+        "eta": 0.5
+      },
+      "ep_H1": {
+        "rule": "hedge",
+        "eta": 1.0
+      },
+      "ep_H2": {
+        "rule": "hedge",
+        "eta": 2.0
+      },
+      "ep_H4": {
+        "rule": "hedge",
+        "eta": 4.0
+      },
+      "ep_A0.5": {
+        "rule": "audit",
+        "eta": 0.5
+      },
+      "ep_A1": {
+        "rule": "audit",
+        "eta": 1.0
+      },
+      "ep_A2": {
+        "rule": "audit",
+        "eta": 2.0
+      },
+      "ep_A4": {
+        "rule": "audit",
+        "eta": 4.0
+      }
+    }
+  }
+}

@@ -1,0 +1,317 @@
+{
+  "experiment": "v5",
+  "topic": "daf",
+  "robust_kappas": [
+    0.0,
+    0.25,
+    0.5
+  ],
+  "robust_sizes": [
+    null,
+    10
+  ],
+  "robust_kappas_m": [
+    0.0,
+    0.15,
+    0.3
+  ],
+  "robust_sigma_scales": [
+    0.5,
+    1.0,
+    2.0
+  ],
+  "maintenance_grid_refine": 8,
+  "observation_steps": 20,
+  "target": 0.8,
+  "action_cost": 0.01,
+  "intervention": 0.4,
+  "reward_steps": 10,
+  "depth": 500,
+  "instances_per_seed": 10,
+  "real_instances_per_seed": 50,
+  "split": "test",
+  "stage": "main",
+  "protocol_version": 16,
+  "experiment_tag": "order_cost_half",
+  "note": "Initial stock x0 = half the mean of the two initial weeks, rounded half up; fixed order cost K = fraction * S of the source; h = 1, p = 4",
+  "tasks": [
+    "retail",
+    "stw",
+    "grocery"
+  ],
+  "seeds": [
+    64001,
+    64002,
+    64003,
+    64004,
+    64005,
+    64006,
+    64007,
+    64008,
+    64009,
+    64010,
+    64011,
+    64012,
+    64013,
+    64014,
+    64015,
+    64016,
+    64017,
+    64018,
+    64019,
+    64020,
+    64021,
+    64022,
+    64023,
+    64024,
+    64025,
+    64026,
+    64027,
+    64028,
+    64029,
+    64030,
+    64031,
+    64032,
+    64033,
+    64034,
+    64035,
+    64036,
+    64037,
+    64038,
+    64039,
+    64040,
+    64041,
+    64042,
+    64043,
+    64044,
+    64045,
+    64046,
+    64047,
+    64048,
+    64049,
+    64050,
+    64051,
+    64052,
+    64053,
+    64054,
+    64055,
+    64056,
+    64057,
+    64058,
+    64059,
+    64060,
+    64061,
+    64062,
+    64063,
+    64064,
+    64065,
+    64066,
+    64067,
+    64068,
+    64069,
+    64070,
+    64071,
+    64072,
+    64073,
+    64074,
+    64075,
+    64076,
+    64077,
+    64078,
+    64079,
+    64080,
+    64081,
+    64082,
+    64083,
+    64084,
+    64085,
+    64086,
+    64087,
+    64088,
+    64089,
+    64090
+  ],
+  "real_block_base": 64001,
+  "conditions": {
+    "retail": [
+      {
+        "belief_kappa": 0.0,
+        "cost": [
+          4.0,
+          1.0
+        ],
+        "prior_scale": 1.0,
+        "primary": false,
+        "name": "retail_oc_half_k10_ps1",
+        "initial_stock_rule": "round_half_mean_d0",
+        "fixed_order_cost": 6.042927155268434,
+        "fixed_order_cost_fraction_of_S": 0.1,
+        "S_source": 60.42927155268434
+      },
+      {
+        "belief_kappa": 0.0,
+        "cost": [
+          4.0,
+          1.0
+        ],
+        "prior_scale": 1.0,
+        "primary": false,
+        "name": "retail_oc_half_k10_nbnom",
+        "initial_stock_rule": "round_half_mean_d0",
+        "fixed_order_cost": 6.042927155268434,
+        "fixed_order_cost_fraction_of_S": 0.1,
+        "S_source": 60.42927155268434,
+        "belief_size": 10
+      },
+      {
+        "belief_kappa": 0.0,
+        "cost": [
+          4.0,
+          1.0
+        ],
+        "prior_scale": 1.0,
+        "primary": false,
+        "name": "retail_oc_half_k30_ps1",
+        "initial_stock_rule": "round_half_mean_d0",
+        "fixed_order_cost": 18.1287814658053,
+        "fixed_order_cost_fraction_of_S": 0.3,
+        "S_source": 60.42927155268434
+      },
+      {
+        "belief_kappa": 0.0,
+        "cost": [
+          4.0,
+          1.0
+        ],
+        "prior_scale": 1.0,
+        "primary": false,
+        "name": "retail_oc_half_k30_nbnom",
+        "initial_stock_rule": "round_half_mean_d0",
+        "fixed_order_cost": 18.1287814658053,
+        "fixed_order_cost_fraction_of_S": 0.3,
+        "S_source": 60.42927155268434,
+        "belief_size": 10
+      }
+    ],
+    "stw": [
+      {
+        "belief_kappa": 0.0,
+        "cost": [
+          4.0,
+          1.0
+        ],
+        "prior_scale": 1.0,
+        "primary": false,
+        "name": "stw_oc_half_k10_ps1",
+        "initial_stock_rule": "round_half_mean_d0",
+        "fixed_order_cost": 1.001029601029601,
+        "fixed_order_cost_fraction_of_S": 0.1,
+        "S_source": 10.01029601029601
+      },
+      {
+        "belief_kappa": 0.0,
+        "cost": [
+          4.0,
+          1.0
+        ],
+        "prior_scale": 1.0,
+        "primary": false,
+        "name": "stw_oc_half_k10_nbnom",
+        "initial_stock_rule": "round_half_mean_d0",
+        "fixed_order_cost": 1.001029601029601,
+        "fixed_order_cost_fraction_of_S": 0.1,
+        "S_source": 10.01029601029601,
+        "belief_size": 10
+      },
+      {
+        "belief_kappa": 0.0,
+        "cost": [
+          4.0,
+          1.0
+        ],
+        "prior_scale": 1.0,
+        "primary": false,
+        "name": "stw_oc_half_k30_ps1",
+        "initial_stock_rule": "round_half_mean_d0",
+        "fixed_order_cost": 3.003088803088803,
+        "fixed_order_cost_fraction_of_S": 0.3,
+        "S_source": 10.01029601029601
+      },
+      {
+        "belief_kappa": 0.0,
+        "cost": [
+          4.0,
+          1.0
+        ],
+        "prior_scale": 1.0,
+        "primary": false,
+        "name": "stw_oc_half_k30_nbnom",
+        "initial_stock_rule": "round_half_mean_d0",
+        "fixed_order_cost": 3.003088803088803,
+        "fixed_order_cost_fraction_of_S": 0.3,
+        "S_source": 10.01029601029601,
+        "belief_size": 10
+      }
+    ],
+    "grocery": [
+      {
+        "belief_kappa": 0.0,
+        "cost": [
+          4.0,
+          1.0
+        ],
+        "prior_scale": 1.0,
+        "primary": false,
+        "name": "grocery_oc_half_k10_ps1",
+        "initial_stock_rule": "round_half_mean_d0",
+        "fixed_order_cost": 3.0542973286875728,
+        "fixed_order_cost_fraction_of_S": 0.1,
+        "S_source": 30.542973286875725
+      },
+      {
+        "belief_kappa": 0.0,
+        "cost": [
+          4.0,
+          1.0
+        ],
+        "prior_scale": 1.0,
+        "primary": false,
+        "name": "grocery_oc_half_k10_nbnom",
+        "initial_stock_rule": "round_half_mean_d0",
+        "fixed_order_cost": 3.0542973286875728,
+        "fixed_order_cost_fraction_of_S": 0.1,
+        "S_source": 30.542973286875725,
+        "belief_size": 10
+      },
+      {
+        "belief_kappa": 0.0,
+        "cost": [
+          4.0,
+          1.0
+        ],
+        "prior_scale": 1.0,
+        "primary": false,
+        "name": "grocery_oc_half_k30_ps1",
+        "initial_stock_rule": "round_half_mean_d0",
+        "fixed_order_cost": 9.162891986062718,
+        "fixed_order_cost_fraction_of_S": 0.3,
+        "S_source": 30.542973286875725
+      },
+      {
+        "belief_kappa": 0.0,
+        "cost": [
+          4.0,
+          1.0
+        ],
+        "prior_scale": 1.0,
+        "primary": false,
+        "name": "grocery_oc_half_k30_nbnom",
+        "initial_stock_rule": "round_half_mean_d0",
+        "fixed_order_cost": 9.162891986062718,
+        "fixed_order_cost_fraction_of_S": 0.3,
+        "S_source": 30.542973286875725,
+        "belief_size": 10
+      }
+    ]
+  }
+}

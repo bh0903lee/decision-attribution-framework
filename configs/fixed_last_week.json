@@ -1,0 +1,182 @@
+{
+  "experiment": "v5",
+  "topic": "daf",
+  "robust_kappas": [
+    0.0,
+    0.25,
+    0.5
+  ],
+  "robust_sizes": [
+    null,
+    10
+  ],
+  "robust_kappas_m": [
+    0.0,
+    0.15,
+    0.3
+  ],
+  "robust_sigma_scales": [
+    0.5,
+    1.0,
+    2.0
+  ],
+  "maintenance_grid_refine": 8,
+  "observation_steps": 20,
+  "target": 0.8,
+  "action_cost": 0.01,
+  "intervention": 0.4,
+  "reward_steps": 10,
+  "depth": 500,
+  "instances_per_seed": 10,
+  "real_instances_per_seed": 50,
+  "split": "test",
+  "stage": "main",
+  "protocol_version": 16,
+  "experiment_tag": "fixed_last_week",
+  "note": "Poisson nominal + enlarged class, extra arm fixed8_bma_act (measurement at week 14, class decides)",
+  "tasks": [
+    "retail",
+    "stw",
+    "grocery"
+  ],
+  "seeds": [
+    63001,
+    63002,
+    63003,
+    63004,
+    63005,
+    63006,
+    63007,
+    63008,
+    63009,
+    63010,
+    63011,
+    63012,
+    63013,
+    63014,
+    63015,
+    63016,
+    63017,
+    63018,
+    63019,
+    63020,
+    63021,
+    63022,
+    63023,
+    63024,
+    63025,
+    63026,
+    63027,
+    63028,
+    63029,
+    63030,
+    63031,
+    63032,
+    63033,
+    63034,
+    63035,
+    63036,
+    63037,
+    63038,
+    63039,
+    63040,
+    63041,
+    63042,
+    63043,
+    63044,
+    63045,
+    63046,
+    63047,
+    63048,
+    63049,
+    63050,
+    63051,
+    63052,
+    63053,
+    63054,
+    63055,
+    63056,
+    63057,
+    63058,
+    63059,
+    63060,
+    63061,
+    63062,
+    63063,
+    63064,
+    63065,
+    63066,
+    63067,
+    63068,
+    63069,
+    63070,
+    63071,
+    63072,
+    63073,
+    63074,
+    63075,
+    63076,
+    63077,
+    63078,
+    63079,
+    63080,
+    63081,
+    63082,
+    63083,
+    63084,
+    63085,
+    63086,
+    63087,
+    63088,
+    63089,
+    63090
+  ],
+  "real_block_base": 63001,
+  "conditions": {
+    "retail": [
+      {
+        "belief_kappa": 0.0,
+        "cost": [
+          4.0,
+          1.0
+        ],
+        "prior_scale": 1.0,
+        "primary": false,
+        "name": "retail_ps1_fixed8",
+        "extra_arms": [
+          "fixed8_bma_act"
+        ]
+      }
+    ],
+    "stw": [
+      {
+        "belief_kappa": 0.0,
+        "cost": [
+          4.0,
+          1.0
+        ],
+        "prior_scale": 1.0,
+        "primary": false,
+        "name": "stw_ps1_fixed8",
+        "extra_arms": [
+          "fixed8_bma_act"
+        ]
+      }
+    ],
+    "grocery": [
+      {
+        "belief_kappa": 0.0,
+        "cost": [
+          4.0,
+          1.0
+        ],
+        "prior_scale": 1.0,
+        "primary": false,
+        "name": "grocery_ps1_fixed8",
+        "extra_arms": [
+          "fixed8_bma_act"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "experiment": "v5",
+  "topic": "daf",
+  "protocol_version": 17,
+  "robust_kappas": [
+    0.0,
+    0.25,
+    0.5
+  ],
+  "robust_sizes": [
+    null,
+    10
+  ],
+  "robust_kappas_m": [
+    0.0,
+    0.15,
+    0.3
+  ],
+  "robust_sigma_scales": [
+    0.5,
+    1.0,
+    2.0
+  ],
+  "maintenance_grid_refine": 8,
+  "observation_steps": 20,
+  "target": 0.8,
+  "action_cost": 0.01,
+  "intervention": 0.4,
+  "reward_steps": 10,
+  "depth": 500,
+  "tasks": [
+    "grocery"
+  ],
+  "instances_per_seed": 10,
+  "real_instances_per_seed": 50,
+  "split": "test",
+  "conditions": {
+    "grocery": [
+      {
+        "belief_kappa": 0.0,
+        "cost": [
+          4.0,
+          1.0
+        ],
+        "prior_scale": 1.0,
+        "primary": false,
+        "name": "grocery_dispgrid",
+        "robust_kappas": [
+          0.0
+        ],
+        "robust_sizes": [
+          null,
+          2,
+          5,
+          10,
+          20,
+          50
+        ]
+      }
+    ]
+  },
+  "stage": "main",
+  "seeds": [
+    98001,
+    98002,
+    98003,
+    98004,
+    98005,
+    98006,
+    98007,
+    98008,
+    98009,
+    98010,
+    98011,
+    98012,
+    98013,
+    98014,
+    98015,
+    98016,
+    98017,
+    98018,
+    98019,
+    98020,
+    98021,
+    98022,
+    98023,
+    98024,
+    98025,
+    98026,
+    98027,
+    98028,
+    98029,
+    98030,
+    98031,
+    98032,
+    98033,
+    98034,
+    98035
+  ],
+  "real_block_base": 98001
+}

@@ -1,0 +1,1057 @@
+{
+  "sources": {
+    "retail": {
+      "products": {
+        "train": 400,
+        "calibration": 240,
+        "test": 240
+      },
+      "n_windows": {
+        "train": 550,
+        "calibration": 340,
+        "test": 352
+      },
+      "S_train": 248.09454545454545,
+      "constant": "N",
+      "calibration_N_mixture": 0.47058823529411764,
+      "test_main_switch_rate": 0.45454545454545453,
+      "test_support_fallback": 2,
+      "gate_models": {
+        "main": {
+          "kind": "main",
+          "cuts": [
+            2.7300291078209855,
+            2.5782620183943594
+          ],
+          "support_min": [
+            0.6061358035703156,
+            0.06453852113757116
+          ],
+          "support_max": [
+            4.9356722556228005,
+            5.177159437040607
+          ],
+          "cells": {
+            "0": {
+              "products": 123,
+              "mean_contrast": -0.4794520547945205,
+              "upper_99_375": 0.6707644907909001,
+              "switch_N": false
+            },
+            "1": {
+              "products": 31,
+              "mean_contrast": 1.0606060606060606,
+              "upper_99_375": 3.9696969696969697,
+              "switch_N": false
+            },
+            "2": {
+              "products": 54,
+              "mean_contrast": -16.85483870967742,
+              "upper_99_375": -4.039142846339982,
+              "switch_N": true
+            },
+            "3": {
+              "products": 83,
+              "mean_contrast": -10.438775510204081,
+              "upper_99_375": -0.7544109684405912,
+              "switch_N": true
+            }
+          }
+        },
+        "mean_only": {
+          "kind": "mean_only",
+          "cuts": [
+            2.7300291078209855,
+            2.5782620183943594
+          ],
+          "support_min": [
+            0.6061358035703156,
+            0.06453852113757116
+          ],
+          "support_max": [
+            4.9356722556228005,
+            5.177159437040607
+          ],
+          "cells": {
+            "0": {
+              "products": 142,
+              "mean_contrast": -0.19553072625698323,
+              "upper_99_375": 0.8909520676691737,
+              "switch_N": false
+            },
+            "1": {
+              "products": 124,
+              "mean_contrast": -12.925,
+              "upper_99_375": -4.73789741847826,
+              "switch_N": true
+            }
+          }
+        },
+        "uncalibrated": {
+          "kind": "uncalibrated",
+          "cuts": [
+            2.7300291078209855,
+            2.5782620183943594
+          ],
+          "support_min": [
+            0.6061358035703156,
+            0.06453852113757116
+          ],
+          "support_max": [
+            4.9356722556228005,
+            5.177159437040607
+          ],
+          "cells": {
+            "0": {
+              "products": 123,
+              "mean_contrast": -0.4794520547945205,
+              "upper_99_375": 0.6707644907909001,
+              "switch_N": true
+            },
+            "1": {
+              "products": 31,
+              "mean_contrast": 1.0606060606060606,
+              "upper_99_375": 3.9696969696969697,
+              "switch_N": false
+            },
+            "2": {
+              "products": 54,
+              "mean_contrast": -16.85483870967742,
+              "upper_99_375": -4.039142846339982,
+              "switch_N": true
+            },
+            "3": {
+              "products": 83,
+              "mean_contrast": -10.438775510204081,
+              "upper_99_375": -0.7544109684405912,
+              "switch_N": true
+            }
+          }
+        }
+      },
+      "contrasts": {
+        "benefit_vs_constant": {
+          "absolute_mean": 0.9034090909090909,
+          "effect_training_S": 0.003641390379034386,
+          "ci_98_75_training_S": [
+            -0.0016214734933059172,
+            0.010984699240692413
+          ],
+          "criterion_met": false,
+          "descriptive": false
+        },
+        "noninferiority_vs_P": {
+          "absolute_mean": -5.724431818181818,
+          "effect_training_S": -0.023073589980359393,
+          "ci_98_75_training_S": [
+            -0.06248796783582874,
+            0.008334379336859177
+          ],
+          "criterion_met": true,
+          "descriptive": false
+        }
+      },
+      "descriptive": false,
+      "loss_distributions": {
+        "P": {
+          "mean": 74.92045454545455,
+          "median": 11.5,
+          "cvar_0_9": 562.8863636363635,
+          "cvar_ci_95": [
+            317.72886580929696,
+            862.1468374884579
+          ]
+        },
+        "N": {
+          "mean": 68.29261363636364,
+          "median": 12.0,
+          "cvar_0_9": 512.9147727272726,
+          "cvar_ci_95": [
+            284.83392668472607,
+            780.6063235294117
+          ]
+        },
+        "constant": {
+          "mean": 68.29261363636364,
+          "median": 12.0,
+          "cvar_0_9": 512.9147727272726,
+          "cvar_ci_95": [
+            284.83392668472607,
+            780.6063235294117
+          ]
+        },
+        "main": {
+          "mean": 69.19602272727273,
+          "median": 12.0,
+          "cvar_0_9": 518.1420454545454,
+          "cvar_ci_95": [
+            290.7770206994542,
+            787.5572463768116
+          ]
+        },
+        "mean_only": {
+          "mean": 69.19602272727273,
+          "median": 12.0,
+          "cvar_0_9": 518.1420454545454,
+          "cvar_ci_95": [
+            290.7770206994542,
+            787.5572463768116
+          ]
+        },
+        "uncalibrated": {
+          "mean": 69.05113636363636,
+          "median": 12.0,
+          "cvar_0_9": 520.7556818181818,
+          "cvar_ci_95": [
+            292.5263677595023,
+            790.3934782608695
+          ]
+        },
+        "uniform": {
+          "mean": 71.8014705882353,
+          "median": 12.0,
+          "cvar_0_9": 539.3853609625669,
+          "cvar_ci_95": [
+            303.9883365552793,
+            824.7405788236838
+          ],
+          "distribution_definition": "Exact P/N atom mixture, not distribution of conditional expected losses"
+        }
+      },
+      "cost_curves": [
+        {
+          "policy": "P",
+          "price_fraction": 0.0,
+          "cost": 0.0,
+          "calibration_purchase_rate": 0.9970588235294118,
+          "test_purchase_rate": 1.0,
+          "mean_total_loss": {
+            "never": 82.97727272727273,
+            "always": 74.92045454545455,
+            "selective": 74.92045454545455,
+            "uniform_purchase": 74.94415106951872
+          }
+        },
+        {
+          "policy": "P",
+          "price_fraction": 0.01,
+          "cost": 2.480945454545455,
+          "calibration_purchase_rate": 0.4117647058823529,
+          "test_purchase_rate": 0.42045454545454547,
+          "mean_total_loss": {
+            "never": 82.97727272727273,
+            "always": 77.40139999999998,
+            "selective": 78.07153388429752,
+            "uniform_purchase": 80.68132513368984
+          }
+        },
+        {
+          "policy": "P",
+          "price_fraction": 0.03,
+          "cost": 7.4428363636363635,
+          "calibration_purchase_rate": 0.13823529411764707,
+          "test_purchase_rate": 0.16193181818181818,
+          "mean_total_loss": {
+            "never": 82.97727272727273,
+            "always": 82.36329090909089,
+            "selective": 80.8671638429752,
+            "uniform_purchase": 82.89239877005349
+          }
+        },
+        {
+          "policy": "P",
+          "price_fraction": 0.05,
+          "cost": 12.404727272727273,
+          "calibration_purchase_rate": 0.06764705882352941,
+          "test_purchase_rate": 0.08238636363636363,
+          "mean_total_loss": {
+            "never": 82.97727272727273,
+            "always": 87.3251818181818,
+            "selective": 80.89982128099173,
+            "uniform_purchase": 83.2713959893048
+          }
+        },
+        {
+          "policy": "P",
+          "price_fraction": 0.1,
+          "cost": 24.809454545454546,
+          "calibration_purchase_rate": 0.014705882352941176,
+          "test_purchase_rate": 0.008522727272727272,
+          "mean_total_loss": {
+            "never": 82.97727272727273,
+            "always": 99.72990909090909,
+            "selective": 82.41598966942149,
+            "uniform_purchase": 83.22363502673798
+          }
+        },
+        {
+          "policy": "P",
+          "price_fraction": 0.2,
+          "cost": 49.61890909090909,
+          "calibration_purchase_rate": 0.0,
+          "test_purchase_rate": 0.0,
+          "mean_total_loss": {
+            "never": 82.97727272727273,
+            "always": 124.53936363636363,
+            "selective": 82.97727272727273,
+            "uniform_purchase": 82.97727272727273
+          }
+        },
+        {
+          "policy": "N",
+          "price_fraction": 0.0,
+          "cost": 0.0,
+          "calibration_purchase_rate": 1.0,
+          "test_purchase_rate": 1.0,
+          "mean_total_loss": {
+            "never": 74.42613636363636,
+            "always": 68.29261363636364,
+            "selective": 68.29261363636364,
+            "uniform_purchase": 68.29261363636364
+          }
+        },
+        {
+          "policy": "N",
+          "price_fraction": 0.01,
+          "cost": 2.480945454545455,
+          "calibration_purchase_rate": 0.5,
+          "test_purchase_rate": 0.48863636363636365,
+          "mean_total_loss": {
+            "never": 74.42613636363636,
+            "always": 70.77355909090907,
+            "selective": 71.02762107438016,
+            "uniform_purchase": 72.59984772727273
+          }
+        },
+        {
+          "policy": "N",
+          "price_fraction": 0.03,
+          "cost": 7.4428363636363635,
+          "calibration_purchase_rate": 0.22647058823529412,
+          "test_purchase_rate": 0.19318181818181818,
+          "mean_total_loss": {
+            "never": 74.42613636363636,
+            "always": 75.73544999999999,
+            "selective": 72.40941157024794,
+            "uniform_purchase": 74.72265739304812
+          }
+        },
+        {
+          "policy": "N",
+          "price_fraction": 0.05,
+          "cost": 12.404727272727273,
+          "calibration_purchase_rate": 0.1411764705882353,
+          "test_purchase_rate": 0.10795454545454546,
+          "mean_total_loss": {
+            "never": 74.42613636363636,
+            "always": 80.69734090909088,
+            "selective": 72.86755578512397,
+            "uniform_purchase": 75.31148288770054
+          }
+        },
+        {
+          "policy": "N",
+          "price_fraction": 0.1,
+          "cost": 24.809454545454546,
+          "calibration_purchase_rate": 0.0,
+          "test_purchase_rate": 0.0,
+          "mean_total_loss": {
+            "never": 74.42613636363636,
+            "always": 93.10206818181818,
+            "selective": 74.42613636363636,
+            "uniform_purchase": 74.42613636363636
+          }
+        },
+        {
+          "policy": "N",
+          "price_fraction": 0.2,
+          "cost": 49.61890909090909,
+          "calibration_purchase_rate": 0.0,
+          "test_purchase_rate": 0.0,
+          "mean_total_loss": {
+            "never": 74.42613636363636,
+            "always": 117.91152272727275,
+            "selective": 74.42613636363636,
+            "uniform_purchase": 74.42613636363636
+          }
+        },
+        {
+          "policy": "main",
+          "price_fraction": 0.0,
+          "cost": 0.0,
+          "calibration_purchase_rate": 1.0,
+          "test_purchase_rate": 1.0,
+          "mean_total_loss": {
+            "never": 74.45454545454545,
+            "always": 69.19602272727273,
+            "selective": 69.19602272727273,
+            "uniform_purchase": 69.19602272727273
+          }
+        },
+        {
+          "policy": "main",
+          "price_fraction": 0.01,
+          "cost": 2.480945454545455,
+          "calibration_purchase_rate": 0.5529411764705883,
+          "test_purchase_rate": 0.5340909090909091,
+          "mean_total_loss": {
+            "never": 74.45454545454545,
+            "always": 71.67696818181817,
+            "selective": 72.04664132231406,
+            "uniform_purchase": 72.91870860962567
+          }
+        },
+        {
+          "policy": "main",
+          "price_fraction": 0.03,
+          "cost": 7.4428363636363635,
+          "calibration_purchase_rate": 0.22941176470588234,
+          "test_purchase_rate": 0.19886363636363635,
+          "mean_total_loss": {
+            "never": 74.45454545454545,
+            "always": 76.63885909090908,
+            "selective": 72.84658677685951,
+            "uniform_purchase": 74.95565270053476
+          }
+        },
+        {
+          "policy": "main",
+          "price_fraction": 0.05,
+          "cost": 12.404727272727273,
+          "calibration_purchase_rate": 0.1411764705882353,
+          "test_purchase_rate": 0.10795454545454546,
+          "mean_total_loss": {
+            "never": 74.45454545454545,
+            "always": 81.60074999999998,
+            "selective": 73.19426033057852,
+            "uniform_purchase": 75.46342139037434
+          }
+        },
+        {
+          "policy": "main",
+          "price_fraction": 0.1,
+          "cost": 24.809454545454546,
+          "calibration_purchase_rate": 0.0,
+          "test_purchase_rate": 0.0,
+          "mean_total_loss": {
+            "never": 74.45454545454545,
+            "always": 94.00547727272728,
+            "selective": 74.45454545454545,
+            "uniform_purchase": 74.45454545454545
+          }
+        },
+        {
+          "policy": "main",
+          "price_fraction": 0.2,
+          "cost": 49.61890909090909,
+          "calibration_purchase_rate": 0.0,
+          "test_purchase_rate": 0.0,
+          "mean_total_loss": {
+            "never": 74.45454545454545,
+            "always": 118.81493181818182,
+            "selective": 74.45454545454545,
+            "uniform_purchase": 74.45454545454545
+          }
+        }
+      ],
+      "numerical_rank_uncertainty": {
+        "P": {
+          "n_recorded": 352,
+          "n_ambiguous": 0,
+          "fraction_ambiguous": 0.0
+        },
+        "N": {
+          "n_recorded": 352,
+          "n_ambiguous": 0,
+          "fraction_ambiguous": 0.0
+        }
+      },
+      "win_tie_loss_fractions": {
+        "P": {
+          "better": 0.20454545454545456,
+          "same": 0.5653409090909091,
+          "worse": 0.23011363636363635
+        },
+        "constant": {
+          "better": 0.18181818181818182,
+          "same": 0.6448863636363636,
+          "worse": 0.17329545454545456
+        }
+      },
+      "calendar_groups": {
+        "64": {
+          "n": 165,
+          "absolute_main_minus_P": 0.7333333333333333,
+          "normalized_training_S": 0.002955862378956214
+        },
+        "80": {
+          "n": 187,
+          "absolute_main_minus_P": -11.422459893048128,
+          "normalized_training_S": -0.04604075382681434
+        }
+      },
+      "target_over_200": {
+        "False": {
+          "n": 343,
+          "main_minus_P_absolute": -3.7755102040816326,
+          "main_minus_P_fixed_training_S": -0.015218029873104813,
+          "main_avoidable_mean": 35.268221574344025,
+          "P_avoidable_mean": 39.04373177842566,
+          "avoidable_mean_difference": -3.7755102040816326
+        },
+        "True": {
+          "n": 9,
+          "main_minus_P_absolute": -80.0,
+          "main_minus_P_fixed_training_S": -0.32245771406795065,
+          "main_avoidable_mean": 544.0,
+          "P_avoidable_mean": 624.0,
+          "avoidable_mean_difference": -80.0
+        }
+      },
+      "legacy_eligible": {
+        "False": {
+          "n": 157,
+          "main_minus_P_absolute": -11.235668789808917,
+          "main_minus_P_fixed_training_S": -0.04528785092483001,
+          "main_avoidable_mean": 66.32484076433121,
+          "P_avoidable_mean": 77.56050955414013,
+          "avoidable_mean_difference": -11.235668789808917
+        },
+        "True": {
+          "n": 195,
+          "main_minus_P_absolute": -1.2871794871794873,
+          "main_minus_P_fixed_training_S": -0.005188261937888181,
+          "main_avoidable_mean": 33.743589743589745,
+          "P_avoidable_mean": 35.03076923076923,
+          "avoidable_mean_difference": -1.2871794871794873
+        }
+      }
+    },
+    "stw": {
+      "products": {
+        "train": 285,
+        "calibration": 121,
+        "test": 131
+      },
+      "n_windows": {
+        "train": 285,
+        "calibration": 121,
+        "test": 131
+      },
+      "S_train": 9.25263157894737,
+      "constant": "P",
+      "calibration_N_mixture": 0.0,
+      "test_main_switch_rate": 0.0,
+      "test_support_fallback": 2,
+      "gate_models": {
+        "main": {
+          "kind": "main",
+          "cuts": [
+            2.412933150162911,
+            0.6780639383486168
+          ],
+          "support_min": [
+            0.5108256237659906,
+            0.07796154146971186
+          ],
+          "support_max": [
+            3.8918202981106265,
+            1.8098868538206117
+          ],
+          "cells": {
+            "0": {
+              "products": 35,
+              "mean_contrast": 0.17142857142857143,
+              "upper_99_375": 0.5428571428571428,
+              "switch_N": false
+            },
+            "1": {
+              "products": 25,
+              "mean_contrast": 0.48,
+              "upper_99_375": 0.88,
+              "switch_N": false
+            },
+            "2": {
+              "products": 24,
+              "mean_contrast": 1.4583333333333333,
+              "upper_99_375": 4.4898437500000155,
+              "switch_N": false
+            },
+            "3": {
+              "products": 35,
+              "mean_contrast": 2.914285714285714,
+              "upper_99_375": 5.650178571428582,
+              "switch_N": false
+            }
+          }
+        },
+        "mean_only": {
+          "kind": "mean_only",
+          "cuts": [
+            2.412933150162911,
+            0.6780639383486168
+          ],
+          "support_min": [
+            0.5108256237659906,
+            0.07796154146971186
+          ],
+          "support_max": [
+            3.8918202981106265,
+            1.8098868538206117
+          ],
+          "cells": {
+            "0": {
+              "products": 60,
+              "mean_contrast": 0.3,
+              "upper_99_375": 0.6,
+              "switch_N": false
+            },
+            "1": {
+              "products": 59,
+              "mean_contrast": 2.3220338983050848,
+              "upper_99_375": 4.673834745762718,
+              "switch_N": false
+            }
+          }
+        },
+        "uncalibrated": {
+          "kind": "uncalibrated",
+          "cuts": [
+            2.412933150162911,
+            0.6780639383486168
+          ],
+          "support_min": [
+            0.5108256237659906,
+            0.07796154146971186
+          ],
+          "support_max": [
+            3.8918202981106265,
+            1.8098868538206117
+          ],
+          "cells": {
+            "0": {
+              "products": 35,
+              "mean_contrast": 0.17142857142857143,
+              "upper_99_375": 0.5428571428571428,
+              "switch_N": false
+            },
+            "1": {
+              "products": 25,
+              "mean_contrast": 0.48,
+              "upper_99_375": 0.88,
+              "switch_N": false
+            },
+            "2": {
+              "products": 24,
+              "mean_contrast": 1.4583333333333333,
+              "upper_99_375": 4.4898437500000155,
+              "switch_N": false
+            },
+            "3": {
+              "products": 35,
+              "mean_contrast": 2.914285714285714,
+              "upper_99_375": 5.650178571428582,
+              "switch_N": false
+            }
+          }
+        }
+      },
+      "contrasts": {
+        "benefit_vs_constant": {
+          "absolute_mean": 0.0,
+          "effect_training_S": 0.0,
+          "ci_98_75_training_S": [
+            0.0,
+            0.0
+          ],
+          "criterion_met": false,
+          "descriptive": false
+        },
+        "noninferiority_vs_P": {
+          "absolute_mean": 0.0,
+          "effect_training_S": 0.0,
+          "ci_98_75_training_S": [
+            0.0,
+            0.0
+          ],
+          "criterion_met": true,
+          "descriptive": false
+        }
+      },
+      "descriptive": false,
+      "loss_distributions": {
+        "P": {
+          "mean": 6.534351145038168,
+          "median": 4.0,
+          "cvar_0_9": 23.541984732824428,
+          "cvar_ci_95": [
+            17.572519083969464,
+            29.160305343511446
+          ]
+        },
+        "N": {
+          "mean": 6.633587786259542,
+          "median": 4.0,
+          "cvar_0_9": 19.274809160305345,
+          "cvar_ci_95": [
+            16.12977099236641,
+            22.641221374045802
+          ]
+        },
+        "constant": {
+          "mean": 6.534351145038168,
+          "median": 4.0,
+          "cvar_0_9": 23.541984732824428,
+          "cvar_ci_95": [
+            17.572519083969464,
+            29.160305343511446
+          ]
+        },
+        "main": {
+          "mean": 6.534351145038168,
+          "median": 4.0,
+          "cvar_0_9": 23.541984732824428,
+          "cvar_ci_95": [
+            17.572519083969464,
+            29.160305343511446
+          ]
+        },
+        "mean_only": {
+          "mean": 6.534351145038168,
+          "median": 4.0,
+          "cvar_0_9": 23.541984732824428,
+          "cvar_ci_95": [
+            17.572519083969464,
+            29.160305343511446
+          ]
+        },
+        "uncalibrated": {
+          "mean": 6.534351145038168,
+          "median": 4.0,
+          "cvar_0_9": 23.541984732824428,
+          "cvar_ci_95": [
+            17.572519083969464,
+            29.160305343511446
+          ]
+        },
+        "uniform": {
+          "mean": 6.534351145038168,
+          "median": 4.0,
+          "cvar_0_9": 23.541984732824428,
+          "cvar_ci_95": [
+            17.572519083969464,
+            29.160305343511446
+          ],
+          "distribution_definition": "Exact P/N atom mixture, not distribution of conditional expected losses"
+        }
+      },
+      "cost_curves": [
+        {
+          "policy": "P",
+          "price_fraction": 0.0,
+          "cost": 0.0,
+          "calibration_purchase_rate": 1.0,
+          "test_purchase_rate": 1.0,
+          "mean_total_loss": {
+            "never": 8.068702290076336,
+            "always": 6.534351145038168,
+            "selective": 6.534351145038168,
+            "uniform_purchase": 6.534351145038168
+          }
+        },
+        {
+          "policy": "P",
+          "price_fraction": 0.01,
+          "cost": 0.09252631578947369,
+          "calibration_purchase_rate": 1.0,
+          "test_purchase_rate": 0.9694656488549618,
+          "mean_total_loss": {
+            "never": 8.068702290076336,
+            "always": 6.626877460827642,
+            "selective": 6.646952993169949,
+            "uniform_purchase": 6.626877460827642
+          }
+        },
+        {
+          "policy": "P",
+          "price_fraction": 0.03,
+          "cost": 0.2775789473684211,
+          "calibration_purchase_rate": 0.9586776859504132,
+          "test_purchase_rate": 0.8549618320610687,
+          "mean_total_loss": {
+            "never": 8.068702290076336,
+            "always": 6.811930092406588,
+            "selective": 6.710601848131779,
+            "uniform_purchase": 6.863862827847488
+          }
+        },
+        {
+          "policy": "P",
+          "price_fraction": 0.05,
+          "cost": 0.4626315789473685,
+          "calibration_purchase_rate": 0.9090909090909091,
+          "test_purchase_rate": 0.7404580152671756,
+          "mean_total_loss": {
+            "never": 8.068702290076336,
+            "always": 6.9969827239855364,
+            "selective": 6.785307352350342,
+            "uniform_purchase": 7.094411775448336
+          }
+        },
+        {
+          "policy": "P",
+          "price_fraction": 0.1,
+          "cost": 0.925263157894737,
+          "calibration_purchase_rate": 0.6859504132231405,
+          "test_purchase_rate": 0.5954198473282443,
+          "mean_total_loss": {
+            "never": 8.068702290076336,
+            "always": 7.459614302932905,
+            "selective": 6.9860345520289275,
+            "uniform_purchase": 7.650898133606048
+          }
+        },
+        {
+          "policy": "P",
+          "price_fraction": 0.2,
+          "cost": 1.850526315789474,
+          "calibration_purchase_rate": 0.5785123966942148,
+          "test_purchase_rate": 0.42748091603053434,
+          "mean_total_loss": {
+            "never": 8.068702290076336,
+            "always": 8.38487746082764,
+            "selective": 7.500988348734432,
+            "uniform_purchase": 8.251613545882876
+          }
+        },
+        {
+          "policy": "N",
+          "price_fraction": 0.0,
+          "cost": 0.0,
+          "calibration_purchase_rate": 1.0,
+          "test_purchase_rate": 1.0,
+          "mean_total_loss": {
+            "never": 7.244274809160306,
+            "always": 6.633587786259542,
+            "selective": 6.633587786259542,
+            "uniform_purchase": 6.633587786259542
+          }
+        },
+        {
+          "policy": "N",
+          "price_fraction": 0.01,
+          "cost": 0.09252631578947369,
+          "calibration_purchase_rate": 1.0,
+          "test_purchase_rate": 0.9694656488549618,
+          "mean_total_loss": {
+            "never": 7.244274809160306,
+            "always": 6.7261141020490145,
+            "selective": 6.738556046605062,
+            "uniform_purchase": 6.7261141020490145
+          }
+        },
+        {
+          "policy": "N",
+          "price_fraction": 0.03,
+          "cost": 0.2775789473684211,
+          "calibration_purchase_rate": 0.9586776859504132,
+          "test_purchase_rate": 0.8244274809160306,
+          "mean_total_loss": {
+            "never": 7.244274809160306,
+            "always": 6.9111667336279625,
+            "selective": 6.801362796303736,
+            "uniform_purchase": 6.924931530137563
+          }
+        },
+        {
+          "policy": "N",
+          "price_fraction": 0.05,
+          "cost": 0.4626315789473685,
+          "calibration_purchase_rate": 0.8760330578512396,
+          "test_purchase_rate": 0.7175572519083969,
+          "mean_total_loss": {
+            "never": 7.244274809160306,
+            "always": 7.0962193652069105,
+            "selective": 6.9121173161912415,
+            "uniform_purchase": 7.11457334586229
+          }
+        },
+        {
+          "policy": "N",
+          "price_fraction": 0.1,
+          "cost": 0.925263157894737,
+          "calibration_purchase_rate": 0.6611570247933884,
+          "test_purchase_rate": 0.5572519083969466,
+          "mean_total_loss": {
+            "never": 7.244274809160306,
+            "always": 7.558850944154279,
+            "selective": 7.118658095620731,
+            "uniform_purchase": 7.452259030643924
+          }
+        },
+        {
+          "policy": "N",
+          "price_fraction": 0.2,
+          "cost": 1.850526315789474,
+          "calibration_purchase_rate": 0.5289256198347108,
+          "test_purchase_rate": 0.366412213740458,
+          "mean_total_loss": {
+            "never": 7.244274809160306,
+            "always": 8.484114102049015,
+            "selective": 7.288742466854158,
+            "uniform_purchase": 7.900057575646895
+          }
+        },
+        {
+          "policy": "main",
+          "price_fraction": 0.0,
+          "cost": 0.0,
+          "calibration_purchase_rate": 1.0,
+          "test_purchase_rate": 1.0,
+          "mean_total_loss": {
+            "never": 8.068702290076336,
+            "always": 6.534351145038168,
+            "selective": 6.534351145038168,
+            "uniform_purchase": 6.534351145038168
+          }
+        },
+        {
+          "policy": "main",
+          "price_fraction": 0.01,
+          "cost": 0.09252631578947369,
+          "calibration_purchase_rate": 1.0,
+          "test_purchase_rate": 0.9694656488549618,
+          "mean_total_loss": {
+            "never": 8.068702290076336,
+            "always": 6.626877460827642,
+            "selective": 6.646952993169949,
+            "uniform_purchase": 6.626877460827642
+          }
+        },
+        {
+          "policy": "main",
+          "price_fraction": 0.03,
+          "cost": 0.2775789473684211,
+          "calibration_purchase_rate": 0.9586776859504132,
+          "test_purchase_rate": 0.8549618320610687,
+          "mean_total_loss": {
+            "never": 8.068702290076336,
+            "always": 6.811930092406588,
+            "selective": 6.710601848131779,
+            "uniform_purchase": 6.863862827847488
+          }
+        },
+        {
+          "policy": "main",
+          "price_fraction": 0.05,
+          "cost": 0.4626315789473685,
+          "calibration_purchase_rate": 0.9090909090909091,
+          "test_purchase_rate": 0.7404580152671756,
+          "mean_total_loss": {
+            "never": 8.068702290076336,
+            "always": 6.9969827239855364,
+            "selective": 6.785307352350342,
+            "uniform_purchase": 7.094411775448336
+          }
+        },
+        {
+          "policy": "main",
+          "price_fraction": 0.1,
+          "cost": 0.925263157894737,
+          "calibration_purchase_rate": 0.6859504132231405,
+          "test_purchase_rate": 0.5954198473282443,
+          "mean_total_loss": {
+            "never": 8.068702290076336,
+            "always": 7.459614302932905,
+            "selective": 6.9860345520289275,
+            "uniform_purchase": 7.650898133606048
+          }
+        },
+        {
+          "policy": "main",
+          "price_fraction": 0.2,
+          "cost": 1.850526315789474,
+          "calibration_purchase_rate": 0.5785123966942148,
+          "test_purchase_rate": 0.42748091603053434,
+          "mean_total_loss": {
+            "never": 8.068702290076336,
+            "always": 8.38487746082764,
+            "selective": 7.500988348734432,
+            "uniform_purchase": 8.251613545882876
+          }
+        }
+      ],
+      "numerical_rank_uncertainty": {
+        "P": {
+          "n_recorded": 131,
+          "n_ambiguous": 0,
+          "fraction_ambiguous": 0.0
+        },
+        "N": {
+          "n_recorded": 131,
+          "n_ambiguous": 0,
+          "fraction_ambiguous": 0.0
+        }
+      },
+      "win_tie_loss_fractions": {
+        "P": {
+          "better": 0.0,
+          "same": 1.0,
+          "worse": 0.0
+        },
+        "constant": {
+          "better": 0.0,
+          "same": 1.0,
+          "worse": 0.0
+        }
+      },
+      "calendar_groups": {
+        "32": {
+          "n": 131,
+          "absolute_main_minus_P": 0.0,
+          "normalized_training_S": 0.0
+        }
+      },
+      "target_over_200": {
+        "False": {
+          "n": 131,
+          "main_minus_P_absolute": 0.0,
+          "main_minus_P_fixed_training_S": 0.0,
+          "main_avoidable_mean": 6.534351145038168,
+          "P_avoidable_mean": 6.534351145038168,
+          "avoidable_mean_difference": 0.0
+        },
+        "True": {
+          "n": 0,
+          "main_minus_P_absolute": null,
+          "main_minus_P_fixed_training_S": null,
+          "main_avoidable_mean": null,
+          "P_avoidable_mean": null,
+          "avoidable_mean_difference": null
+        }
+      },
+      "legacy_eligible": {
+        "False": {
+          "n": 10,
+          "main_minus_P_absolute": 0.0,
+          "main_minus_P_fixed_training_S": 0.0,
+          "main_avoidable_mean": 1.9,
+          "P_avoidable_mean": 1.9,
+          "avoidable_mean_difference": 0.0
+        },
+        "True": {
+          "n": 121,
+          "main_minus_P_absolute": 0.0,
+          "main_minus_P_fixed_training_S": 0.0,
+          "main_avoidable_mean": 6.917355371900826,
+          "P_avoidable_mean": 6.917355371900826,
+          "avoidable_mean_difference": 0.0
+        }
+      }
+    }
+  },
+  "primary_family": "4 contrasts across retail/stw, two-sided 98.75%; synthetic sources descriptive",
+  "evaluation": "EVALUATED",
+  "joint_I1_success": false,
+  "analysis_role": "primary_eligibility"
+}

@@ -1,0 +1,88 @@
+{
+ "experiment": "v5",
+ "topic": "daf",
+ "protocol_version": 10,
+ "robust_kappas": [
+  0.0,
+  0.25,
+  0.5
+ ],
+ "robust_sizes": [
+  null,
+  10
+ ],
+ "robust_kappas_m": [
+  0.0,
+  0.15,
+  0.3
+ ],
+ "robust_sigma_scales": [
+  0.5,
+  1.0,
+  2.0
+ ],
+ "maintenance_grid_refine": 8,
+ "observation_steps": 20,
+ "target": 0.8,
+ "action_cost": 0.01,
+ "intervention": 0.4,
+ "reward_steps": 10,
+ "depth": 500,
+ "tasks": [
+  "stw"
+ ],
+ "instances_per_seed": 10,
+ "real_instances_per_seed": 50,
+ "split": "test",
+ "conditions": {
+  "stw": [
+   {
+    "belief_kappa": 0.0,
+    "cost": [
+     4.0,
+     1.0
+    ],
+    "prior_scale": 1.0,
+    "primary": false,
+    "name": "stw_ps1",
+    "no_trend": true
+   }
+  ]
+ },
+ "stage": "main",
+ "seeds": [
+  97001,
+  97002,
+  97003,
+  97004,
+  97005,
+  97006,
+  97007,
+  97008,
+  97009,
+  97010,
+  97011,
+  97012,
+  97013,
+  97014,
+  97015,
+  97016,
+  97017,
+  97018,
+  97019,
+  97020,
+  97021,
+  97022,
+  97023,
+  97024,
+  97025,
+  97026,
+  97027,
+  97028,
+  97029,
+  97030,
+  97031,
+  97032
+ ],
+ "real_block_base": 97001
+}

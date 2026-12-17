@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=78.1.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "design-decision-split"
+version = "1.0.0"
+description = "Finite-grid measurement design and decision rules under belief misspecification"
+license = "MIT"
+requires-python = ">=3.12,<3.13"
+dependencies = ["numpy==2.2.6", "scipy==1.15.3"]
+
+[project.optional-dependencies]
+raw = ["openpyxl==3.1.5"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,317 @@
+{
+ "experiment": "fixed last week",
+ "cells": [
+  {
+   "source": "gift_retail",
+   "n": 4489,
+   "clusters": 1842,
+   "S": 60.42927155268434,
+   "cells_over_S": {
+    "NE": 0.7650174919912853,
+    "NF": 0.7626176423966056,
+    "CE": 0.7215842693729794,
+    "CF": 0.7215842693729794,
+    "BE": 0.726310240464192,
+    "BF": 0.726310240464192,
+    "class_decides_at_nominal_week": 0.719254461471539,
+    "nominal_decides_at_class_week": 0.7626176423966056
+   },
+   "total": {
+    "mean": -0.043433222618305956,
+    "interval95": [
+     -0.05437338147935629,
+     -0.03273980056030099
+    ]
+   },
+   "decision_at_fixed": {
+    "mean": -0.041033373023626175,
+    "interval95": [
+     -0.05146437353174709,
+     -0.03104741611205077
+    ]
+   },
+   "share_decision_at_fixed": {
+    "value": 0.9447462230521134,
+    "interval95": [
+     0.871598708918409,
+     1.0079599979537799
+    ]
+   },
+   "evsi_value_nominal": {
+    "mean": 0.002399849594679781,
+    "interval95": [
+     -0.0003246276964564798,
+     0.005865759926318457
+    ]
+   },
+   "evsi_value_class": {
+    "mean": 0.0,
+    "interval95": [
+     0.0,
+     0.0
+    ]
+   },
+   "evsi_value_nb10": {
+    "mean": 0.0,
+    "interval95": [
+     0.0,
+     0.0
+    ]
+   },
+   "interaction_2x2": {
+    "mean": -0.002399849594679781,
+    "interval95": [
+     -0.0058657599263184585,
+     0.0003246276964564797
+    ]
+   },
+   "nb10_decision_at_fixed": {
+    "mean": -0.036307401932413455,
+    "interval95": [
+     -0.04582334989726118,
+     -0.026926103445189933
+    ]
+   },
+   "class_minus_nb10_at_fixed": {
+    "mean": -0.004725971091212717,
+    "interval95": [
+     -0.010708877908007808,
+     0.0012012992129978464
+    ]
+   },
+   "fixed_class_minus_evsi_nominal": {
+    "mean": -0.043433222618305956,
+    "interval95": [
+     -0.05437338147935629,
+     -0.03273980056030099
+    ]
+   },
+   "D_N": {
+    "mean": -0.04576303051974622,
+    "interval95": [
+     -0.05734637185380222,
+     -0.03462168219175495
+    ]
+   },
+   "reading_decision_at_fixed": "carries the class gain",
+   "reading_evsi": {
+    "nominal": "no detectable difference",
+    "class": "no detectable difference",
+    "nb10": "no detectable difference"
+   },
+   "share_evsi_at_week14": {
+    "nominal": 0.9879705947872578,
+    "class_system": 1.0,
+    "nb10": 1.0
+   }
+  },
+  {
+   "source": "weekly_sales",
+   "n": 1554,
+   "clusters": 536,
+   "S": 10.01029601029601,
+   "cells_over_S": {
+    "NE": 0.7149010028284907,
+    "NF": 0.7149010028284907,
+    "CE": 0.7798920030856261,
+    "CF": 0.7798920030856261,
+    "BE": 0.7331576240678838,
+    "BF": 0.7331576240678838,
+    "class_decides_at_nominal_week": 0.7798920030856261,
+    "nominal_decides_at_class_week": 0.7149010028284907
+   },
+   "total": {
+    "mean": 0.06499100025713553,
+    "interval95": [
+     0.03956196085424484,
+     0.09040222324158534
+    ]
+   },
+   "decision_at_fixed": {
+    "mean": 0.06499100025713553,
+    "interval95": [
+     0.03956196085424484,
+     0.09040222324158534
+    ]
+   },
+   "share_decision_at_fixed": {
+    "value": 1.0,
+    "interval95": [
+     1.0,
+     1.0
+    ]
+   },
+   "evsi_value_nominal": {
+    "mean": 0.0,
+    "interval95": [
+     0.0,
+     0.0
+    ]
+   },
+   "evsi_value_class": {
+    "mean": 0.0,
+    "interval95": [
+     0.0,
+     0.0
+    ]
+   },
+   "evsi_value_nb10": {
+    "mean": 0.0,
+    "interval95": [
+     0.0,
+     0.0
+    ]
+   },
+   "interaction_2x2": {
+    "mean": 0.0,
+    "interval95": [
+     0.0,
+     0.0
+    ]
+   },
+   "nb10_decision_at_fixed": {
+    "mean": 0.018256621239393166,
+    "interval95": [
+     -0.006619201490282203,
+     0.04238229982358994
+    ]
+   },
+   "class_minus_nb10_at_fixed": {
+    "mean": 0.04673437901774235,
+    "interval95": [
+     0.036566412706607286,
+     0.056679277131562476
+    ]
+   },
+   "fixed_class_minus_evsi_nominal": {
+    "mean": 0.06499100025713553,
+    "interval95": [
+     0.03956196085424484,
+     0.09040222324158534
+    ]
+   },
+   "D_N": {
+    "mean": 0.06499100025713553,
+    "interval95": [
+     0.03956196085424484,
+     0.09040222324158534
+    ]
+   },
+   "reading_decision_at_fixed": "total is not a gain (share reported only)",
+   "reading_evsi": {
+    "nominal": "no detectable difference",
+    "class": "no detectable difference",
+    "nb10": "no detectable difference"
+   },
+   "share_evsi_at_week14": {
+    "nominal": 1.0,
+    "class_system": 1.0,
+    "nb10": 1.0
+   }
+  },
+  {
+   "source": "grocery",
+   "n": 1722,
+   "clusters": 117,
+   "S": 30.542973286875725,
+   "cells_over_S": {
+    "NE": 0.6927464587888583,
+    "NF": 0.6929746173590645,
+    "CE": 0.6963209430554236,
+    "CF": 0.6963209430554236,
+    "BE": 0.6819089267040593,
+    "BF": 0.6819089267040593,
+    "class_decides_at_nominal_week": 0.6978800266184999,
+    "nominal_decides_at_class_week": 0.6929746173590645
+   },
+   "total": {
+    "mean": 0.0035744842665652657,
+    "interval95": [
+     -0.016784782568131023,
+     0.022421389115474633
+    ]
+   },
+   "decision_at_fixed": {
+    "mean": 0.0033463256963589733,
+    "interval95": [
+     -0.016940569849322705,
+     0.022115078061466637
+    ]
+   },
+   "share_decision_at_fixed": {
+    "value": 0.9361702127659575,
+    "interval95": [
+     0.6786304347826088,
+     1.3019119769119774
+    ]
+   },
+   "evsi_value_nominal": {
+    "mean": -0.00022815857020629338,
+    "interval95": [
+     -0.0006299970316104387,
+     9.468255784992789e-05
+    ]
+   },
+   "evsi_value_class": {
+    "mean": 0.0,
+    "interval95": [
+     0.0,
+     0.0
+    ]
+   },
+   "evsi_value_nb10": {
+    "mean": 0.0,
+    "interval95": [
+     0.0,
+     0.0
+    ]
+   },
+   "interaction_2x2": {
+    "mean": 0.00022815857020629338,
+    "interval95": [
+     -9.468255784992791e-05,
+     0.0006299970316104387
+    ]
+   },
+   "nb10_decision_at_fixed": {
+    "mean": -0.011065690655005227,
+    "interval95": [
+     -0.0279986292772824,
+     0.004422616864934311
+    ]
+   },
+   "class_minus_nb10_at_fixed": {
+    "mean": 0.014412016351364203,
+    "interval95": [
+     0.0018271896880680918,
+     0.026742023949261076
+    ]
+   },
+   "fixed_class_minus_evsi_nominal": {
+    "mean": 0.0035744842665652657,
+    "interval95": [
+     -0.016784782568131023,
+     0.022421389115474633
+    ]
+   },
+   "D_N": {
+    "mean": 0.0051335678296416075,
+    "interval95": [
+     -0.015227543593628184,
+     0.0240231734389764
+    ]
+   },
+   "reading_decision_at_fixed": "total is not a gain (share reported only)",
+   "reading_evsi": {
+    "nominal": "no detectable difference",
+    "class": "no detectable difference",
+    "nb10": "no detectable difference"
+   },
+   "share_evsi_at_week14": {
+    "nominal": 0.9965156794425087,
+    "class_system": 1.0,
+    "nb10": 1.0
+   }
+  }
+ ]
+}

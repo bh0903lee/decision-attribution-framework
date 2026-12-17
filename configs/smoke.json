@@ -1,0 +1,85 @@
+{
+  "experiment": "v5",
+  "topic": "daf",
+  "protocol_version": 6,
+  "robust_kappas": [
+    0.0,
+    0.25,
+    0.5
+  ],
+  "robust_sizes": [
+    null,
+    10
+  ],
+  "robust_kappas_m": [
+    0.0,
+    0.15,
+    0.3
+  ],
+  "robust_sigma_scales": [
+    0.5,
+    1.0,
+    2.0
+  ],
+  "maintenance_grid_refine": 8,
+  "conditions": {
+    "inventory": [
+      {
+        "name": "inv_k0.0_ps0.5",
+        "true_kappa": 0.0,
+        "belief_kappa": 0.0,
+        "prior_scale": 0.5,
+        "cost": [
+          4.0,
+          1.0
+        ],
+        "primary": false
+      }
+    ],
+    "maintenance": [
+      {
+        "name": "m_k0.0_pc0.0",
+        "true_kappa": 0.0,
+        "true_sigma": 0.1,
+        "belief_kappa": 0.0,
+        "prior_concentration": 0.0,
+        "primary": false
+      }
+    ],
+    "retail": [
+      {
+        "name": "retail_ps1",
+        "belief_kappa": 0.0,
+        "cost": [
+          4.0,
+          1.0
+        ],
+        "prior_scale": 1.0,
+        "primary": true
+      }
+    ],
+    "turbofan": [
+      {
+        "name": "turbofan_pc0",
+        "belief_kappa": 0.0,
+        "prior_concentration": 0.0,
+        "primary": true
+      }
+    ]
+  },
+  "stage": "smoke",
+  "split": "development",
+  "tasks": [
+    "inventory",
+    "maintenance",
+    "retail"
+  ],
+  "instances_per_seed": 1,
+  "seeds": [
+    21001
+  ],
+  "validation_seeds": [
+    21001
+  ],
+  "real_instances_per_seed": 2
+}

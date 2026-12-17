@@ -1,0 +1,847 @@
+{
+  "n_total": 4489,
+  "n_local_sensitivity": 58,
+  "S": 60.42927155268434,
+  "all_58_nominal_designs_match_v7_after_full_grid": true,
+  "methods": {
+    "evsi": {
+      "changed_designs": 23,
+      "changed_losses": 20,
+      "total_loss_delta": -1778.0,
+      "mean_change": -0.39607930496769883,
+      "normalized_change": -0.0065544279252544545,
+      "changes": [
+        {
+          "instance_id": "20979:32",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 31.0,
+          "new_loss": 13.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "21535:80",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 167.0,
+          "new_loss": 80.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "21653:32",
+          "old_design_index": 0,
+          "new_design_index": 5,
+          "old_loss": 194.0,
+          "new_loss": 194.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "21913:0",
+          "old_design_index": 0,
+          "new_design_index": 4,
+          "old_loss": 188.0,
+          "new_loss": 69.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "22132:0",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 174.0,
+          "new_loss": 82.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "22176:0",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 188.0,
+          "new_loss": 71.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "22212:64",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 160.0,
+          "new_loss": 35.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "22435:16",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 187.0,
+          "new_loss": 74.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "22465:16",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 192.0,
+          "new_loss": 94.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "22505:32",
+          "old_design_index": 0,
+          "new_design_index": 4,
+          "old_loss": 167.0,
+          "new_loss": 81.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "22674:80",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 200.0,
+          "new_loss": 83.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "22711:80",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 175.0,
+          "new_loss": 70.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "37342:64",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 124.0,
+          "new_loss": 43.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "47559B:48",
+          "old_design_index": 0,
+          "new_design_index": 4,
+          "old_loss": 173.0,
+          "new_loss": 46.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "47580:32",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 163.0,
+          "new_loss": 45.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "48129:0",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 187.0,
+          "new_loss": 66.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "84050:80",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 193.0,
+          "new_loss": 193.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "84849D:32",
+          "old_design_index": 0,
+          "new_design_index": 4,
+          "old_loss": 178.0,
+          "new_loss": 83.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "84975:32",
+          "old_design_index": 0,
+          "new_design_index": 4,
+          "old_loss": 199.0,
+          "new_loss": 189.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "84997B:32",
+          "old_design_index": 0,
+          "new_design_index": 4,
+          "old_loss": 124.0,
+          "new_loss": 123.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "85062:0",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 163.0,
+          "new_loss": 163.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "85062:32",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 164.0,
+          "new_loss": 33.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "85116:48",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 101.0,
+          "new_loss": 84.0,
+          "nominal_design_previously_stable": false
+        }
+      ]
+    },
+    "evsi_design_bma_act": {
+      "changed_designs": 23,
+      "changed_losses": 19,
+      "total_loss_delta": -1777.0,
+      "mean_change": -0.3958565382044999,
+      "normalized_change": -0.006550741520347112,
+      "changes": [
+        {
+          "instance_id": "20979:32",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 31.0,
+          "new_loss": 13.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "21535:80",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 167.0,
+          "new_loss": 80.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "21653:32",
+          "old_design_index": 0,
+          "new_design_index": 5,
+          "old_loss": 194.0,
+          "new_loss": 194.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "21913:0",
+          "old_design_index": 0,
+          "new_design_index": 4,
+          "old_loss": 188.0,
+          "new_loss": 69.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "22132:0",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 174.0,
+          "new_loss": 82.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "22176:0",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 188.0,
+          "new_loss": 71.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "22212:64",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 160.0,
+          "new_loss": 35.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "22435:16",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 187.0,
+          "new_loss": 74.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "22465:16",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 192.0,
+          "new_loss": 94.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "22505:32",
+          "old_design_index": 0,
+          "new_design_index": 4,
+          "old_loss": 167.0,
+          "new_loss": 81.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "22674:80",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 200.0,
+          "new_loss": 83.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "22711:80",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 175.0,
+          "new_loss": 70.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "37342:64",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 124.0,
+          "new_loss": 43.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "47559B:48",
+          "old_design_index": 0,
+          "new_design_index": 4,
+          "old_loss": 173.0,
+          "new_loss": 46.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "47580:32",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 163.0,
+          "new_loss": 45.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "48129:0",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 187.0,
+          "new_loss": 66.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "84050:80",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 193.0,
+          "new_loss": 193.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "84849D:32",
+          "old_design_index": 0,
+          "new_design_index": 4,
+          "old_loss": 178.0,
+          "new_loss": 83.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "84975:32",
+          "old_design_index": 0,
+          "new_design_index": 4,
+          "old_loss": 199.0,
+          "new_loss": 189.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "84997B:32",
+          "old_design_index": 0,
+          "new_design_index": 4,
+          "old_loss": 124.0,
+          "new_loss": 124.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "85062:0",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 163.0,
+          "new_loss": 163.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "85062:32",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 164.0,
+          "new_loss": 33.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "85116:48",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 101.0,
+          "new_loss": 84.0,
+          "nominal_design_previously_stable": false
+        }
+      ]
+    },
+    "bma_evsi": {
+      "changed_designs": 24,
+      "changed_losses": 20,
+      "total_loss_delta": -1913.0,
+      "mean_change": -0.42615281799955446,
+      "normalized_change": -0.007052092587745653,
+      "changes": [
+        {
+          "instance_id": "20979:32",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 31.0,
+          "new_loss": 13.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "21535:80",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 167.0,
+          "new_loss": 80.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "21653:32",
+          "old_design_index": 0,
+          "new_design_index": 5,
+          "old_loss": 194.0,
+          "new_loss": 194.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "21913:0",
+          "old_design_index": 0,
+          "new_design_index": 4,
+          "old_loss": 188.0,
+          "new_loss": 69.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "22132:0",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 174.0,
+          "new_loss": 82.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "22176:0",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 188.0,
+          "new_loss": 71.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "22212:64",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 160.0,
+          "new_loss": 35.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "22304:0",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 163.0,
+          "new_loss": 27.0,
+          "nominal_design_previously_stable": true
+        },
+        {
+          "instance_id": "22435:16",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 187.0,
+          "new_loss": 74.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "22465:16",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 192.0,
+          "new_loss": 94.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "22505:32",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 167.0,
+          "new_loss": 81.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "22674:80",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 200.0,
+          "new_loss": 83.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "22711:80",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 175.0,
+          "new_loss": 70.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "37342:64",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 124.0,
+          "new_loss": 43.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "47559B:48",
+          "old_design_index": 0,
+          "new_design_index": 4,
+          "old_loss": 173.0,
+          "new_loss": 46.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "47580:32",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 163.0,
+          "new_loss": 45.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "48129:0",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 187.0,
+          "new_loss": 66.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "84050:80",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 193.0,
+          "new_loss": 193.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "84849D:32",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 178.0,
+          "new_loss": 83.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "84975:32",
+          "old_design_index": 0,
+          "new_design_index": 4,
+          "old_loss": 199.0,
+          "new_loss": 189.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "84997B:32",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 124.0,
+          "new_loss": 124.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "85062:0",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 163.0,
+          "new_loss": 163.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "85062:32",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 164.0,
+          "new_loss": 33.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "85116:48",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 101.0,
+          "new_loss": 84.0,
+          "nominal_design_previously_stable": false
+        }
+      ]
+    },
+    "bma_design_evsi_act": {
+      "changed_designs": 24,
+      "changed_losses": 21,
+      "total_loss_delta": -1914.0,
+      "mean_change": -0.4263755847627534,
+      "normalized_change": -0.007055778992652995,
+      "changes": [
+        {
+          "instance_id": "20979:32",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 31.0,
+          "new_loss": 13.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "21535:80",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 167.0,
+          "new_loss": 80.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "21653:32",
+          "old_design_index": 0,
+          "new_design_index": 5,
+          "old_loss": 194.0,
+          "new_loss": 194.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "21913:0",
+          "old_design_index": 0,
+          "new_design_index": 4,
+          "old_loss": 188.0,
+          "new_loss": 69.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "22132:0",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 174.0,
+          "new_loss": 82.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "22176:0",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 188.0,
+          "new_loss": 71.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "22212:64",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 160.0,
+          "new_loss": 35.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "22304:0",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 163.0,
+          "new_loss": 27.0,
+          "nominal_design_previously_stable": true
+        },
+        {
+          "instance_id": "22435:16",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 187.0,
+          "new_loss": 74.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "22465:16",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 192.0,
+          "new_loss": 94.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "22505:32",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 167.0,
+          "new_loss": 81.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "22674:80",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 200.0,
+          "new_loss": 83.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "22711:80",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 175.0,
+          "new_loss": 70.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "37342:64",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 124.0,
+          "new_loss": 43.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "47559B:48",
+          "old_design_index": 0,
+          "new_design_index": 4,
+          "old_loss": 173.0,
+          "new_loss": 46.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "47580:32",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 163.0,
+          "new_loss": 45.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "48129:0",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 187.0,
+          "new_loss": 66.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "84050:80",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 193.0,
+          "new_loss": 193.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "84849D:32",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 178.0,
+          "new_loss": 83.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "84975:32",
+          "old_design_index": 0,
+          "new_design_index": 4,
+          "old_loss": 199.0,
+          "new_loss": 189.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "84997B:32",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 124.0,
+          "new_loss": 123.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "85062:0",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 163.0,
+          "new_loss": 163.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "85062:32",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 164.0,
+          "new_loss": 33.0,
+          "nominal_design_previously_stable": false
+        },
+        {
+          "instance_id": "85116:48",
+          "old_design_index": 1,
+          "new_design_index": 4,
+          "old_loss": 101.0,
+          "new_loss": 84.0,
+          "nominal_design_previously_stable": false
+        }
+      ]
+    }
+  },
+  "H10_archived_recomputed": {
+    "effect": -0.015143751359361808,
+    "interval_98_75": [
+      -0.030047144732243118,
+      -0.0002589161206482165
+    ],
+    "criterion": false
+  },
+  "H10_local_full_grid_sensitivity": {
+    "effect": -0.02219584394710746,
+    "interval_98_75": [
+      -0.03703708997343217,
+      -0.007682497920006604
+    ],
+    "criterion": false
+  },
+  "D1_archived": {
+    "effect": -0.013540165224667947,
+    "interval_98_75": [
+      -0.02554385191445921,
+      -0.0015520909840107272
+    ],
+    "criterion": false
+  },
+  "D1_local_full_grid_sensitivity": {
+    "effect": -0.013536478819760606,
+    "interval_98_75": [
+      -0.02554385191445921,
+      -0.0015466196383363856
+    ],
+    "criterion": false
+  },
+  "D1_delta_S": 3.686404907342213e-06,
+  "mean_losses_archived": {
+    "evsi": 49.785921140565826,
+    "evsi_design_bma_act": 48.96769881933616,
+    "bma_evsi": 48.47471597237692,
+    "bma_design_evsi_act": 49.71196257518378
+  },
+  "mean_losses_local_full_grid": {
+    "evsi": 49.389841835598126,
+    "evsi_design_bma_act": 48.57184228113166,
+    "bma_evsi": 48.04856315437737,
+    "bma_design_evsi_act": 49.28558699042103
+  },
+  "limitations": [
+    "This is a local numerical sensitivity; it does not replace the archived estimates.",
+    "Only 58 near-zero nominal-EVSI cases were recomputed; the remaining 4431 cases were not checked for class-policy grid sensitivity.",
+    "Reusing the full class grid reproduces a baseline numerical convention; it is not a theorem that this grid/tie choice is uniquely correct.",
+    "Intervals independently recomputed with 10000 product-cluster resamples, seed 20261014, fixed observed S; they need not exactly match archived intervals."
+  ]
+}

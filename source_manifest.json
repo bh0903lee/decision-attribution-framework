@@ -1,0 +1,680 @@
+{
+  "files": [
+    {
+      "path": "DATA_NOTICE.md",
+      "sha256": "f0fe8122a7da207153440517f2290a277d797c36c3a11e37aff5403335abfb39"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "90edc6b12b7d43ca21eba0c14de7f72436f9cf90845d98ef13c8d49bdf2a86ac"
+    },
+    {
+      "path": "README.md",
+      "sha256": "e8f549430454baf4e43f30697c8817fc2171410d5328e6b10bac1384c4fbd223"
+    },
+    {
+      "path": "analysis/analyze_class_weight_learning.py",
+      "sha256": "7808144292aa3b00471b007d9e43c99b06aad9b58c3b3dff1b1a11a9760ffc0f"
+    },
+    {
+      "path": "analysis/analyze_components.py",
+      "sha256": "f5b2e1f88301f314c60ce440b12554eb6d51f7e7ae95d786e0720319faaf066c"
+    },
+    {
+      "path": "analysis/analyze_crossed_arms.py",
+      "sha256": "c304cfad89e65c8bd9322507e36b1060b91a56c518dd753179d42a066c178102"
+    },
+    {
+      "path": "analysis/analyze_dispersion.py",
+      "sha256": "75ffa96cc583c63b89166d05c395a558281f836074790a80f6f55ea67bf69d6d"
+    },
+    {
+      "path": "analysis/analyze_estimated_dispersion.py",
+      "sha256": "bfe4440543fc3c257642c84e364586e62975f1f436e56efc356573ad4290b87b"
+    },
+    {
+      "path": "analysis/analyze_gap_checks.py",
+      "sha256": "a2d753986fd6ffe8a336d98b257654680a192b063b45e35cd91444bd03ae7bc2"
+    },
+    {
+      "path": "analysis/analyze_grocery.py",
+      "sha256": "236c1d4726f1737ab921a3398606badd4d38de20b9134e1323c0bdfb454f0b6b"
+    },
+    {
+      "path": "analysis/analyze_grocery_cost_ratio.py",
+      "sha256": "7ef9a7d4fe99e5358a385a21173979475d7b8319d16075359463b3cb9dc20164"
+    },
+    {
+      "path": "analysis/analyze_grocery_dispersion.py",
+      "sha256": "b959592c8e95b72001109034247e51b199c3249d0addc463ed61a609652e1593"
+    },
+    {
+      "path": "analysis/analyze_m5.py",
+      "sha256": "109d3dd10f71a49d5ea7eb53b5bbcc347a10552887e50c2765dc99ba3409846f"
+    },
+    {
+      "path": "analysis/analyze_prelim_crossed.py",
+      "sha256": "8253bbeff1341802db32aec417cef09ed53dfb08e33418e6e092bce781d0f815"
+    },
+    {
+      "path": "analysis/analyze_target_quantile.py",
+      "sha256": "f5c47a83825c04f8196d3c9a967f3bf20b283b6347c338e730af3c642b271e1f"
+    },
+    {
+      "path": "analysis/analyze_transition_map_and_public_data.py",
+      "sha256": "0467b6d0d363b670d30328118602e590914df76995451265308a9660f2326315"
+    },
+    {
+      "path": "analysis/assemble_estimated_dispersion_jobs.py",
+      "sha256": "a21df9dedd3e9e56e564b86042625ccee3e95b6fcf091501464da60a75aa0be1"
+    },
+    {
+      "path": "analysis/calendar_window_weighted.py",
+      "sha256": "144326cdaf898a3e4c33f62fe743d740313db5670594068dca07cf86741903b1"
+    },
+    {
+      "path": "analysis/check_numerical_diagnostics.py",
+      "sha256": "0878bf305cc0821c5aeb0218467ca8036e362ce05ede7fe01cc1dd75485c46db"
+    },
+    {
+      "path": "analysis/class_no_measurement_run.py",
+      "sha256": "3dc1cfa96159bcd05e247ed799809d415b371c42f3380ae1a45b21077a2e1c10"
+    },
+    {
+      "path": "analysis/class_none_sources.py",
+      "sha256": "bf31c63828de44a5a23104b4aac03b7d42870f49e2cc1f79c7b572a9285cb5cd"
+    },
+    {
+      "path": "analysis/cost_ratio_sensitivity.py",
+      "sha256": "8b6554f3d913c250430fb0c1b5c4e8ca19f5bb46930045a18d14bc6988db387d"
+    },
+    {
+      "path": "analysis/crossed_arms_factorial.py",
+      "sha256": "b1e75c5d23b5c609f21969456a0009c40e677bb386f1090cfb99ba4a644d8020"
+    },
+    {
+      "path": "analysis/crossed_rows_common.py",
+      "sha256": "50ebfd512ab71b32b737eacbb8211f6adfd7ed4f7410bd96a29416f4cdce1488"
+    },
+    {
+      "path": "analysis/curvature_common_grid_analyze.py",
+      "sha256": "bad8a11552367c6889f4f0b264cb7aff6be1f256c0e0bf110c763ea9797dde1e"
+    },
+    {
+      "path": "analysis/curvature_common_grid_run.py",
+      "sha256": "e1c66826907a492f9e0255aa7cc9701c00e30dae8f3b3bb316e73bc630251e1c"
+    },
+    {
+      "path": "analysis/curvature_grid_sensitivity.py",
+      "sha256": "cd95c26f9f7faf06fd155324914b90e438aba14852e3ec96c59cf370f812021f"
+    },
+    {
+      "path": "analysis/decision_structure.py",
+      "sha256": "2916aa12084f54bc5faa970dc24adbc6bc3027d151884477e207b9f0b6e1e5d9"
+    },
+    {
+      "path": "analysis/dispersion_order_quantities.py",
+      "sha256": "a8d7af42c20b753ac4a2e3e5d2e2372d195f7dbbccf2ec3945e232633f75da2d"
+    },
+    {
+      "path": "analysis/empirical_quantile_baseline.py",
+      "sha256": "6d1ed055a071bf55f67d1adba03e1f03a5d2a99ef4d4a3e944e0b742c4763122"
+    },
+    {
+      "path": "analysis/fills_from_rows.py",
+      "sha256": "2a3b961451cac8c2634cf380ad32c66b26a511427d5df67ad04500deab35fab7"
+    },
+    {
+      "path": "analysis/fixed_last_week.py",
+      "sha256": "428376ce978dabfb332c47dc497317e338d40856e884b3910f0d61d06a0f483c"
+    },
+    {
+      "path": "analysis/followup_contrasts.py",
+      "sha256": "ca7f31f9ffd2fab2d3dedfdd2274e17aac2d9223d6b3c7cf4ef473efc8bc2a64"
+    },
+    {
+      "path": "analysis/full_record_orders.py",
+      "sha256": "b01df361a3e863a8aff858c61815788db98b3970b54fd2f95ebc121b767c0ccd"
+    },
+    {
+      "path": "analysis/grocery_count_tails.py",
+      "sha256": "6bcd5faea2bd8dfbc2512ebf039342c583650b0296b6f473975752e762e90cfa"
+    },
+    {
+      "path": "analysis/grocery_extensions.py",
+      "sha256": "b892fd2d75d7c424c1fa3f643bf2eb25e12c76642d202b01086b82c84a3f8561"
+    },
+    {
+      "path": "analysis/grocery_pair_rule.py",
+      "sha256": "eb735669f482a29263b3549e5fb7a3f3781739d3a339c95e8ee4b4a38111b611"
+    },
+    {
+      "path": "analysis/quantile_information_curve.py",
+      "sha256": "f89e4f34719a6e4a09ee3cb4be16a9b4f108d22550d4368ea119a5db86f0b49f"
+    },
+    {
+      "path": "analysis/run_rows.py",
+      "sha256": "07a244ec17aaac8021a3c507c168f5ddaac8cd86a9c30660e4685deff521f741"
+    },
+    {
+      "path": "analysis/runtime_benchmark.py",
+      "sha256": "b2390a390665e129220da4d50d725c073c3a6c7b262edd548e75313ebde07fb0"
+    },
+    {
+      "path": "analysis/six_initial_weeks.py",
+      "sha256": "60a3e6f8e79ae4f1cacd2a450d2dbcceff78a7ad81c878ad29c1e0706b8239f7"
+    },
+    {
+      "path": "analysis/synthetic_components.py",
+      "sha256": "86d222ffa23c4a36434b124e606f2bd11218a17c7a997117b1a4596ab723a1fb"
+    },
+    {
+      "path": "analysis/three_sources.py",
+      "sha256": "97928ad8364c4857edb755515cd4d62e1f74644d3278fe14987f4ac2c2bb9e10"
+    },
+    {
+      "path": "analysis/weekly_start_weeks.py",
+      "sha256": "fab2ef21ba65a47977be69593bcca6f7939e0c99bf7a7b3fd83e95a0491e8c96"
+    },
+    {
+      "path": "configs/class_weight_learning.json",
+      "sha256": "296b5217ea73117354221405b397ac3591c431a6b6a9bcf26f3d1e580bc415a3"
+    },
+    {
+      "path": "configs/component_analysis.json",
+      "sha256": "e262d2ffe4d14bc3bdfe89238a1087bcf47ebad7c6a528a4081aab52b39c8e96"
+    },
+    {
+      "path": "configs/cost_ratio_sensitivity.json",
+      "sha256": "d26b2c8ae7942c27d2e7f183d601d0b0f68b2cc994ea004eb1a24c8c33e77d8d"
+    },
+    {
+      "path": "configs/crossed_arms.json",
+      "sha256": "654ce4ba84a6e4fc2e0833202a2c8bca265c656a6db80e98782be7f60f378728"
+    },
+    {
+      "path": "configs/dispersion_analysis.json",
+      "sha256": "ddbbeb60d183aed57247ff58e67a47a1cee6a5693df331e703e7bc5e4d1f7c3f"
+    },
+    {
+      "path": "configs/estimated_dispersion.json",
+      "sha256": "63b1227bcbd648b16025da333e1b63fce59bac4057388a7a4e78f19b3e234983"
+    },
+    {
+      "path": "configs/fixed_last_week.json",
+      "sha256": "96145200139888a8cf1f57e63ce4abd4bca91e0da4bb42a178cb78738491d531"
+    },
+    {
+      "path": "configs/grocery.json",
+      "sha256": "49898397d45ed54d7fcda3e72ddb82ad19b5d77ffbba5a0f5b6f654558c2e32e"
+    },
+    {
+      "path": "configs/grocery_cost_ratio.json",
+      "sha256": "027993590500deaec7f6466eb4bfbfe0e0ab48bc7b60cd481b50f953aec33d6a"
+    },
+    {
+      "path": "configs/grocery_dispersion.json",
+      "sha256": "7be3cc9e336dfecb79deac38227f36fd4367feba5eb4ced0ad23021fe2b84bce"
+    },
+    {
+      "path": "configs/grocery_dispersion_grid.json",
+      "sha256": "e2aa80ed4fdb53a5179e48008a869becb711e8ddb626cca881a06a5bcca4c9ae"
+    },
+    {
+      "path": "configs/grocery_no_seasonal.json",
+      "sha256": "f9d633c2b3628283117b318db32b5de1637033976c1b478b8e13a32e51c11c5f"
+    },
+    {
+      "path": "configs/grocery_six_initial_weeks.json",
+      "sha256": "23c3a7cb60dd26615ffa47bbb8b3c04af8031bdc05cc6eef37a113a808ad7549"
+    },
+    {
+      "path": "configs/grocery_target_quantile.json",
+      "sha256": "ee58f953e711a5d79dd464ff483f5ad44f9b3594cb4de224d9728f3d520d4f97"
+    },
+    {
+      "path": "configs/m5.json",
+      "sha256": "ff4785fe93ca15480590ec3922a9067a1bc00ae530ed2503a73ec76c6d359765"
+    },
+    {
+      "path": "configs/m5_TX_1.json",
+      "sha256": "ebce4b52fca23b4aed55744dd99da24874613ec6d7de899e633de3cfcdde673a"
+    },
+    {
+      "path": "configs/m5_TX_1_cost_ratio.json",
+      "sha256": "cd363af24b349a7551d0cbf5c381c0e6e14a50d1d143f26f1eae91ef6595d5c5"
+    },
+    {
+      "path": "configs/m5_TX_1_dispersion.json",
+      "sha256": "8cfbf4b6874b3cb880a66cf330c83a0d1fae104562a75b27d444ee31fb093f22"
+    },
+    {
+      "path": "configs/m5_TX_1_fixed_last_week.json",
+      "sha256": "7f6c652d85d80778af0ab966e6ea4c233117e0402f5b1130da7952b5266406cf"
+    },
+    {
+      "path": "configs/m5_WI_1.json",
+      "sha256": "6b9f7c6eef7611b13d59c648d610372a5e94e2f86a85a41e9a8e36c5f77ecb07"
+    },
+    {
+      "path": "configs/m5_WI_1_cost_ratio.json",
+      "sha256": "c508d07e07cc54cc7d54825f967bfdc07c1114b923362d12ba5873caaf0ec4b2"
+    },
+    {
+      "path": "configs/m5_WI_1_dispersion.json",
+      "sha256": "066c278fd763ff58306108c8351c2a28c37512d78ff72641bc5a27a021f8a081"
+    },
+    {
+      "path": "configs/m5_WI_1_fixed_last_week.json",
+      "sha256": "98fd8678c271d5d0795ace9c818412349e153061386753257b0f9a0b09051bc2"
+    },
+    {
+      "path": "configs/m5_cost_ratio.json",
+      "sha256": "3028bbc02240c6027dc999f596cbffdf7a36851135717253bdbe2cefac749c71"
+    },
+    {
+      "path": "configs/m5_dispersion.json",
+      "sha256": "8686a6b51eabad87fc66fcf05e6a985e002eec30da8f365a89cfe240b489cc73"
+    },
+    {
+      "path": "configs/m5_fixed_last_week.json",
+      "sha256": "15553e43a74596c21b16e7bfcdc953ba2448e566b932652005a6fe945fc87dd4"
+    },
+    {
+      "path": "configs/m5_six_initial_weeks.json",
+      "sha256": "d4f728058e9b3d8e3c89a10353d71d8bd230d089f214b15362647cb0c68f5f83"
+    },
+    {
+      "path": "configs/order_cost_half.json",
+      "sha256": "e4525a2034d57bd8560864588805f16c7695a52dc95d143d848ca3f61b851e37"
+    },
+    {
+      "path": "configs/order_cost_mean.json",
+      "sha256": "de4170df07bd480f444124f78e8875ffb026fa82fa94525f83d65c8cc2a3b5db"
+    },
+    {
+      "path": "configs/prelim_crossed.json",
+      "sha256": "5b38a7a8e1dad89ad6fb682cce1236a3c04b3d2b177c0daf31bf97270a4e7096"
+    },
+    {
+      "path": "configs/prior_scales.json",
+      "sha256": "80ad66ae213ef8b9796cd5f7da4ed581c9f55fb8947f950055d2a73e8c292ac7"
+    },
+    {
+      "path": "configs/public_data.json",
+      "sha256": "e86d9bc0427ac8d02c485bd9c68fbba7785cb17eac540ac7d1d382d9df623d11"
+    },
+    {
+      "path": "configs/six_initial_weeks.json",
+      "sha256": "93061f5e45d58bec9ea0e8fd6d3bd15360903603ef92b2f670783376271ab9f5"
+    },
+    {
+      "path": "configs/smoke.json",
+      "sha256": "064e07ee026786cf852b7921b681d5587fcc1375af83ae59f07775602cc31026"
+    },
+    {
+      "path": "configs/structure_variants/family_A_no_trend/cost_ratio_sensitivity.json",
+      "sha256": "8ce51be67ca6aa162ea9d854cd78add3ffdfb8e6f78e84274a9e6cf72331a439"
+    },
+    {
+      "path": "configs/structure_variants/family_A_no_trend/crossed_arms.json",
+      "sha256": "00e18de78e7f239d48e8318192a9d38d8a7fd1f12eab6cd77592db2e6e49d149"
+    },
+    {
+      "path": "configs/structure_variants/family_A_no_trend/dispersion_analysis.json",
+      "sha256": "94910ad5cc6de1377165c813eb0c1d50afc9ca1a98967d67368386314607a902"
+    },
+    {
+      "path": "configs/structure_variants/family_A_no_trend/grocery.json",
+      "sha256": "3a186d1c81cbabcf6e234dbe20e92a5c02025e5fa96062f9c95ae4ee5c41fc98"
+    },
+    {
+      "path": "configs/structure_variants/family_A_no_trend/grocery_cost_ratio.json",
+      "sha256": "bf2eda567afe770726a5a6309a5efcc047f2ea382e287a6e1e242a1c521c1c21"
+    },
+    {
+      "path": "configs/structure_variants/family_A_no_trend/m5.json",
+      "sha256": "df19a750a407bc19c5481481c18bde9ff836fc52b4e2e9c13a76fc69b87a8df7"
+    },
+    {
+      "path": "configs/structure_variants/family_A_no_trend/m5_TX_1.json",
+      "sha256": "cfe024e5486fa5f2bb5459ed70fb596f1cbe0a8ff7aa5f600370cfb1eeaa844f"
+    },
+    {
+      "path": "configs/structure_variants/family_A_no_trend/m5_TX_1_cost_ratio.json",
+      "sha256": "1298c2e3f5b417c945a23560573a467ef35393311cd94e37f70069ed6bd7c2c7"
+    },
+    {
+      "path": "configs/structure_variants/family_A_no_trend/m5_WI_1.json",
+      "sha256": "ebd53e8eac3d8bdcd65afb42f4fa7b92bf6e6f8a67237554ed74113c84e2c227"
+    },
+    {
+      "path": "configs/structure_variants/family_A_no_trend/m5_WI_1_cost_ratio.json",
+      "sha256": "14b2de821a08141415727d10e185380010e883e5c03c355399179bd8fd470489"
+    },
+    {
+      "path": "configs/structure_variants/family_A_no_trend/m5_cost_ratio.json",
+      "sha256": "918c1d20b97eaafd32de92b805520a575ea2777eb7069974183b5ff4e526bef3"
+    },
+    {
+      "path": "configs/structure_variants/no_trend/cost_ratio_sensitivity.json",
+      "sha256": "93cf8f1aa8fcca884fd9a373efc9c11512f2444677d5edec3583459b3121ec2d"
+    },
+    {
+      "path": "configs/structure_variants/no_trend/crossed_arms.json",
+      "sha256": "9360cc1fed414fc5166ed88bb31524196ddc0da6b32a55207fa47da95b2f7c78"
+    },
+    {
+      "path": "configs/structure_variants/no_trend/dispersion_analysis.json",
+      "sha256": "b369e6767c615d29e225e94730b0bec48ba18947d6ac50937cc0e9125e61fe14"
+    },
+    {
+      "path": "configs/structure_variants/no_trend/grocery.json",
+      "sha256": "5668027c66d0ebb3cbe56f4161aabe405740f78fdee674eadc1f94a9f45d4dc5"
+    },
+    {
+      "path": "configs/structure_variants/no_trend/grocery_cost_ratio.json",
+      "sha256": "2e3f007e285ad2ff73909e1ae05e8616fcbebc71c6bc5010258f4a8e8c9c5237"
+    },
+    {
+      "path": "configs/structure_variants/no_trend/m5.json",
+      "sha256": "c306ba9bf5077bdd1eb2c5605a047b22bb5a2fd61dc8285bd4693b5a9421f15b"
+    },
+    {
+      "path": "configs/structure_variants/no_trend/m5_TX_1.json",
+      "sha256": "7e596037df4a59394112164f140e2110998b0ea28ee0c998906eda6b9b9d9e48"
+    },
+    {
+      "path": "configs/structure_variants/no_trend/m5_TX_1_cost_ratio.json",
+      "sha256": "4a0fdcdf67c82f4196aff4217daad265f57c0ecd5e8e1aa3279a800db2a47443"
+    },
+    {
+      "path": "configs/structure_variants/no_trend/m5_WI_1.json",
+      "sha256": "e6f1d1d24f9bac6d2131c988e2215ff3f44cf04748796ab421058625c17d7e68"
+    },
+    {
+      "path": "configs/structure_variants/no_trend/m5_WI_1_cost_ratio.json",
+      "sha256": "1098cc1c33ea1ceba7665fbf3ea5d8567fb1aa8889c30f8418ccd59f56f8470b"
+    },
+    {
+      "path": "configs/structure_variants/no_trend/m5_cost_ratio.json",
+      "sha256": "b202db9cf41d085a9f3a77d45d086f4f62138cf843c276a245f3f90ac8000471"
+    },
+    {
+      "path": "configs/synthetic_comparison_development.json",
+      "sha256": "d284419184557f66dc4bc51c39222a7cb450579d7ca81ce5d432d2fa45fb7f2c"
+    },
+    {
+      "path": "configs/synthetic_comparison_test.json",
+      "sha256": "fa9c6febf1c525a29f508c97c864a0a8e4d9eb618fb1fa2923903f8d6a42ab15"
+    },
+    {
+      "path": "configs/synthetic_components_curvature.json",
+      "sha256": "b08e2378c02f92f50c538ab723e6245881c6d0b4c159a8c460974b8252659a3d"
+    },
+    {
+      "path": "configs/synthetic_components_dispersion.json",
+      "sha256": "95c01a9ca2b2a62dad607fdb7a060e44ce3e8669dd840df28d1ccc78c4d5db0c"
+    },
+    {
+      "path": "configs/synthetic_components_full.json",
+      "sha256": "4b4aec0d6b73bbb6238169d47e671d21121c893b1f4915c13da335e0e30988ec"
+    },
+    {
+      "path": "configs/target_quantile.json",
+      "sha256": "7cb9718c589ce3df583f7669f38fdb87b4e0e61354ed36fa6f1be316930a7ef5"
+    },
+    {
+      "path": "configs/transition_map.json",
+      "sha256": "581c90edeef9e870d0d0ed1ad73254be1fedeaec141e492e99429525e283c12c"
+    },
+    {
+      "path": "configs/weekly_no_seasonal.json",
+      "sha256": "12a4f8644b10bc1455d7fc89ffa40f2284ba330a36d94c65a3b208ee4639514d"
+    },
+    {
+      "path": "daf/RULE_TABLE.md",
+      "sha256": "160426738df4fde9f8f51113fe51152c36faa7728fbb1ef0ecf21808b87f5753"
+    },
+    {
+      "path": "daf/audit_deploy.py",
+      "sha256": "523b5ec54f1161dd6a70cd1aead1fb979766fef77e9f5b6b26b98dba34111467"
+    },
+    {
+      "path": "daf/audit_deploy_ext.py",
+      "sha256": "4f8b1cbdc64ac57549b5a6e824c5dbf893e868b942650614c0f008066901a14c"
+    },
+    {
+      "path": "daf/daf_report.py",
+      "sha256": "e36f3f0e86ee38e033da969e6b0a22bb0a3a87e94932d295d1654c3ebce25ce2"
+    },
+    {
+      "path": "daf/decision_structure_readings.py",
+      "sha256": "104b87cde1105994c64ba9b1ab5d8837414fb4fd664df18cbc6693e89e16d0c1"
+    },
+    {
+      "path": "daf/rows_loader.py",
+      "sha256": "0332d920d30650c8a5762872a5c410f3d0b3ad3eb9b3910da36095a447869fc1"
+    },
+    {
+      "path": "daf/run_reports.py",
+      "sha256": "cd71df3bcb776d81ea83ad00dfaa2d546bdc1b980fe1e65219408bd84e944fe7"
+    },
+    {
+      "path": "daf/stability.py",
+      "sha256": "84ac8ab3861b37de5efe72186ea9baccb67b8a1a183870082c6e69f163e615e2"
+    },
+    {
+      "path": "data/processed/retail_gt200_instances.json",
+      "sha256": "f9ec8f3cde69cc1132b9cd6d17080f867d18ffd1419c746916d1c9b6b095391c"
+    },
+    {
+      "path": "data/processed/retail_instances.json",
+      "sha256": "f0fb25f5d0e7b67e7c43745c69b7805904b00d7c01d6a07259741d8a69aa7240"
+    },
+    {
+      "path": "data/processed/retail_prelim_instances.json",
+      "sha256": "6e7e4a6c37d22a057b2093510fdfffeabda16914bb5702d78a1c6b12b6da0ac7"
+    },
+    {
+      "path": "data/processed/stw_instances.json",
+      "sha256": "d0bf6338fd2479acbff88d8b56ed76b721af0ae4978279bc410f141835fd50e4"
+    },
+    {
+      "path": "data/processed/stw_prelim_instances.json",
+      "sha256": "13e761db920613f46a424aec3365ec5decc6db01e23164c633add835b775fefe"
+    },
+    {
+      "path": "gas/analyze.py",
+      "sha256": "5b80489d0d4f716bb2b1f9484d7af156ec6b3921c0ee5c8cd032885829b7fdf6"
+    },
+    {
+      "path": "gas/analyze_draws.py",
+      "sha256": "bdb50405132831b4d844ba9bc7c274ba054a4d327c5966ce27c345e3ed2fc702"
+    },
+    {
+      "path": "gas/build.py",
+      "sha256": "75d916fecc5c7bf62e86912284556d8c8b7c829c3d3b18c76216f2d8d2766fb5"
+    },
+    {
+      "path": "gas/requirements.txt",
+      "sha256": "fff52ab763225edcab515b11519a0c09fc9228ab0fb5fd286e462f2f57dad05f"
+    },
+    {
+      "path": "gas/rolling.py",
+      "sha256": "ebc155c6203f1319578746e75d48c92ac5a4fdf3b046e8a1d2bbe888a42d596a"
+    },
+    {
+      "path": "gas/run.py",
+      "sha256": "648306f47c91c85f2c866830e4bee602b8fe8a20a318002b116594e4cc813238"
+    },
+    {
+      "path": "legacy/acquisition_study_synthetic/__init__.py",
+      "sha256": "5b4d6949343c97ae51c47f4c2352a270b8e1982249d12525544e9d06c9076307"
+    },
+    {
+      "path": "legacy/acquisition_study_synthetic/common.py",
+      "sha256": "0f32e1b3ee158effbc770f2254e546b0c29210d63aab7a9e2d8e74a5387b9c05"
+    },
+    {
+      "path": "legacy/acquisition_study_synthetic/design.py",
+      "sha256": "c02cba72488f40c073e6859968bbb6dc165aad93a8fab71b8e670fe538b484b3"
+    },
+    {
+      "path": "legacy/acquisition_study_synthetic/engine.py",
+      "sha256": "388b0a42b62bfb0e697b49b7b3755385337f2bddde7f9025e3f92f4c04536856"
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "a2767c0c4907aa779e08f045b3882d03d5c7b54f6d59f7f1ef6cf2de2683d2e7"
+    },
+    {
+      "path": "requirements.lock",
+      "sha256": "d66b900175b3f1839a58786f667eba24ebf06a7d1b7f67847f608cc1258bc047"
+    },
+    {
+      "path": "run.py",
+      "sha256": "ecffce8552cf632a33a15c5da3a023de491b3a4df2bf5ac46ae8233f534437cf"
+    },
+    {
+      "path": "scripts/extract_headline_rows.py",
+      "sha256": "acf0b695e95a4b2e64a412cb07863f8b98f686d53f5700ea4d77f68de4b4af62"
+    },
+    {
+      "path": "scripts/extract_synthetic_comparison.py",
+      "sha256": "84517f0703e2771e50aeb9ac4bc6af4785851473482170c141aed5c9ac2dac5e"
+    },
+    {
+      "path": "scripts/fetch_gas_data.sh",
+      "sha256": "16e2a76d21f98f4893e07a631c3d66c37b6ae1676c8fe00e7f9ff94ba585493f"
+    },
+    {
+      "path": "scripts/fetch_grocery_data.sh",
+      "sha256": "648cc662f94a24be627b46a2d55490e317c1b282bfc57bf8cd50f44acde4cedd"
+    },
+    {
+      "path": "scripts/prepare_grocery_windows.py",
+      "sha256": "0b2464071ec4bc8bb8b50dfcc0889d14b45bc55101b39f4e84d50930e4a0b225"
+    },
+    {
+      "path": "scripts/prepare_m5_windows.py",
+      "sha256": "4103a7ea5d451aa4b3192213aff3a38b94400ebe30f7700d23270ac22c2c5e5f"
+    },
+    {
+      "path": "scripts/prepare_prelim_windows.py",
+      "sha256": "f1f10617294fa57066cd9f67a50844d4774d67fb21a73e39ed911db54dce166a"
+    },
+    {
+      "path": "scripts/prepare_real_data.py",
+      "sha256": "1129e583ba82b2ee60e7f8bbe937fdc737b644319913dcea585ffbd538c9c63d"
+    },
+    {
+      "path": "scripts/run_jobs.py",
+      "sha256": "3d7192ac68b74aa961b426527a141133e27a991a042ef0f0a6f5871d51310226"
+    },
+    {
+      "path": "scripts/validate.py",
+      "sha256": "28affa1c2859f3403bb233e3f044dd09538fa2bcefcfc71ed335880eab89c459"
+    },
+    {
+      "path": "scripts/verify_headline_rows.py",
+      "sha256": "093c3e0c71d90c1ff7f31cdfaf7627e5bf1ce9f6bd605424d933f4429554b982"
+    },
+    {
+      "path": "scripts/verify_reported_values.py",
+      "sha256": "9d7ade0bedcfbe1ffded1884352339a42b2fa0e705e514d4b863186311bc70ee"
+    },
+    {
+      "path": "scripts/verify_three_source_values.py",
+      "sha256": "3e492a1822ba4ab6df6abebf62487c05aaa51f9bfc0412f4b4a94b4526e8e9e7"
+    },
+    {
+      "path": "src/acquisition_study/__init__.py",
+      "sha256": "03a6cf11376eac07c8f52589de2694eccd187e995859c319d275e46872e337e7"
+    },
+    {
+      "path": "src/acquisition_study/__main__.py",
+      "sha256": "1d84a8bb07a3ae62b21781bc02408113532cc39c2f29e10200126dc644ff665e"
+    },
+    {
+      "path": "src/acquisition_study/analysis.py",
+      "sha256": "2780828a92906c8f1ca3ffd0e4ef45cc2cae0b0acb50710427458567bee8c1e8"
+    },
+    {
+      "path": "src/acquisition_study/common.py",
+      "sha256": "23aa0dfbacf95e9a3f8561168b83e5591e965e3780c2d03d0054b1d5d8cb5743"
+    },
+    {
+      "path": "src/acquisition_study/design.py",
+      "sha256": "7f6903633656f59972c1506a28ce0ea4685954ca6633acafd7244a8b8c60fa86"
+    },
+    {
+      "path": "src/acquisition_study/engine.py",
+      "sha256": "57856aaf14a5eaa969a770e428914b388f16b75189ea15edf34bead955f51f42"
+    },
+    {
+      "path": "src/acquisition_study/episodic.py",
+      "sha256": "89833751a22e2c28a271ebd83456d26608fab9793e0034fddc67519f4db4a29e"
+    },
+    {
+      "path": "src/acquisition_study/real.py",
+      "sha256": "ef411334657af508dde04bec4f67c0147071b5fcff2a35469b99ec9275b0a4ae"
+    },
+    {
+      "path": "src/acquisition_study/runtime.py",
+      "sha256": "6d6135ae7938d2b5325b24127f6a052944f8014e88a3cd2fda24ee96909b4ce6"
+    },
+    {
+      "path": "tests/test_class_weight_learning.py",
+      "sha256": "bc048f6a510ff76cae49001fccde11f8d43642522be58ca22c76fecc370c8e47"
+    },
+    {
+      "path": "tests/test_components.py",
+      "sha256": "237ac9028f8c18aad5dd27af988bab35abb1f0d0b5e98198a7a1a3a27bd360c1"
+    },
+    {
+      "path": "tests/test_core.py",
+      "sha256": "e635dd30c5285e1c815f0deebe0cc9c58eb30141f90555c7d99a678bb712721c"
+    },
+    {
+      "path": "tests/test_daf_rules.py",
+      "sha256": "287aeee625a2fd5b4097e68a105f06b9a946c7cec8ddf2b3fc382a6a429a7df4"
+    },
+    {
+      "path": "tests/test_dispersion.py",
+      "sha256": "e90bcce9ed6f6dccd39640ba2c950a06c877c01a21e95558a2720503c4a0623f"
+    },
+    {
+      "path": "tests/test_estimated_dispersion.py",
+      "sha256": "b5cb964208dcac58bb121f714a7086d7ef25efb39c00da8cd5c7f0e8fcb65e5d"
+    },
+    {
+      "path": "tests/test_grocery.py",
+      "sha256": "526da80efff7224a29de05408adfe7e075d8ec940e084135ce2bcf45f603aafa"
+    },
+    {
+      "path": "tests/test_prelim_crossed.py",
+      "sha256": "b2825da1233b02e3acd62bb15f2681b354ac63335acf76081a6d111757e195a6"
+    },
+    {
+      "path": "tests/test_run_rows.py",
+      "sha256": "e354d7200c9b6294355578d2ef856b129451d94bcfbdc22f11f5d1bf261a62eb"
+    },
+    {
+      "path": "tests/test_runtime.py",
+      "sha256": "07206f98fa9973cc901c0db6645e0af54b9084fc665238ac1691e1593f4c62ad"
+    },
+    {
+      "path": "tests/test_six_initial_weeks.py",
+      "sha256": "f137db04e90fd76df703ff2375ed9edcee38c60b5782080b55a6aaabcf26b8a7"
+    },
+    {
+      "path": "tests/test_synthetic_legacy.py",
+      "sha256": "b3fdb77bfdb6467fd5abe00b388b5c9e8748c559965598ce3f7e861a65230428"
+    },
+    {
+      "path": "tests/test_target_quantile.py",
+      "sha256": "b2c3c0f52ac5dd59e51e84959d119b5cc083b62b0ce423f97c93d5f34c2fa470"
+    }
+  ]
+}
