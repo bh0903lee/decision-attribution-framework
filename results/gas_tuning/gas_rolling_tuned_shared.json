@@ -1,0 +1,105 @@
+{
+ "description": "Each of batches 7, 8 and 9 is audited and the system chosen by each policy is deployed on the next batch. The systems, the DAF report (daf/daf_report.py with the gas menu) and the policies are those of gas/analyze.py: keep N/N; total-loss choice (the lower audit loss of N/N and C/C); DAF recommendation; lowest audit loss over the menu; best system in hindsight on the deployment batch. Per draw the deployment losses of the three steps are pooled with weights equal to the batch sizes; the output gives the mean over draws (loss x 100), the mean difference DAF - total-loss choice and DAF - keep, the number of draws in which DAF is lower, equal or higher than the total-loss choice, and the mean loss of each policy per step.",
+ "seeds": [
+  261130,
+  261131,
+  261132,
+  261133,
+  261134,
+  261135,
+  261136,
+  261137,
+  261138,
+  261139,
+  261140,
+  261141,
+  261142,
+  261143,
+  261144,
+  261145,
+  261146,
+  261147,
+  261148,
+  261149
+ ],
+ "by_price": {
+  "0.005": {
+   "pooled_x100": {
+    "keep": 10.374,
+    "total_loss": 11.521,
+    "DAF": 11.423,
+    "same_menu_argmin": 11.165,
+    "oracle": 8.157
+   },
+   "daf_minus_total_x100": -0.099,
+   "daf_minus_keep_x100": 1.049,
+   "draws_daf_vs_total_lower_equal_higher": [
+    5,
+    5,
+    10
+   ],
+   "steps": {
+    "7->8": {
+     "keep": 8.41,
+     "total_loss": 7.405,
+     "DAF": 8.54,
+     "same_menu_argmin": 8.418,
+     "oracle": 6.003
+    },
+    "8->9": {
+     "keep": 4.398,
+     "total_loss": 3.216,
+     "DAF": 3.424,
+     "same_menu_argmin": 3.292,
+     "oracle": 2.771
+    },
+    "9->10": {
+     "keep": 11.196,
+     "total_loss": 12.755,
+     "DAF": 12.54,
+     "same_menu_argmin": 12.258,
+     "oracle": 8.923
+    }
+   }
+  },
+  "0.01": {
+   "pooled_x100": {
+    "keep": 12.168,
+    "total_loss": 12.674,
+    "DAF": 12.185,
+    "same_menu_argmin": 11.922,
+    "oracle": 8.945
+   },
+   "daf_minus_total_x100": -0.49,
+   "daf_minus_keep_x100": 0.017,
+   "draws_daf_vs_total_lower_equal_higher": [
+    4,
+    3,
+    13
+   ],
+   "steps": {
+    "7->8": {
+     "keep": 10.174,
+     "total_loss": 6.931,
+     "DAF": 8.947,
+     "same_menu_argmin": 8.636,
+     "oracle": 6.481
+    },
+    "8->9": {
+     "keep": 5.483,
+     "total_loss": 2.917,
+     "DAF": 3.426,
+     "same_menu_argmin": 2.953,
+     "oracle": 2.744
+    },
+    "9->10": {
+     "keep": 13.074,
+     "total_loss": 14.184,
+     "DAF": 13.413,
+     "same_menu_argmin": 13.178,
+     "oracle": 9.826
+    }
+   }
+  }
+ }
+}

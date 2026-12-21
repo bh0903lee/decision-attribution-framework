@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "design-decision-split"
-version = "1.0.0"
+version = "1.1.0"
 description = "Finite-grid measurement design and decision rules under belief misspecification"
 license = "MIT"
 requires-python = ">=3.12,<3.13"

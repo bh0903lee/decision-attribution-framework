@@ -10,7 +10,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "e8f549430454baf4e43f30697c8817fc2171410d5328e6b10bac1384c4fbd223"
+      "sha256": "3d2dff430c6392e93d058bdfc346c98948c5aa9c0aff609fd97a3d6efbf368d0"
     },
     {
       "path": "analysis/analyze_class_weight_learning.py",
@@ -437,6 +437,10 @@
       "sha256": "160426738df4fde9f8f51113fe51152c36faa7728fbb1ef0ecf21808b87f5753"
     },
     {
+      "path": "daf/attribution_baselines.py",
+      "sha256": "64315ff5223d5d80ebcb405d746c71ec9216ec7e4fa044b6a87d0f94f18e3062"
+    },
+    {
       "path": "daf/audit_deploy.py",
       "sha256": "523b5ec54f1161dd6a70cd1aead1fb979766fef77e9f5b6b26b98dba34111467"
     },
@@ -497,6 +501,10 @@
       "sha256": "75d916fecc5c7bf62e86912284556d8c8b7c829c3d3b18c76216f2d8d2766fb5"
     },
     {
+      "path": "gas/build_losses.py",
+      "sha256": "d58b972be9c838acf6e31ea2a4a56b17fbc2d40d422f9243f11674d15003ee8f"
+    },
+    {
       "path": "gas/requirements.txt",
       "sha256": "fff52ab763225edcab515b11519a0c09fc9228ab0fb5fd286e462f2f57dad05f"
     },
@@ -507,6 +515,10 @@
     {
       "path": "gas/run.py",
       "sha256": "648306f47c91c85f2c866830e4bee602b8fe8a20a318002b116594e4cc813238"
+    },
+    {
+      "path": "gas/tune_run.py",
+      "sha256": "fae223a11ea938cbfe1d9d1f41793ef144d257866cac0ff534e2ec6da799e089"
     },
     {
       "path": "legacy/acquisition_study_synthetic/__init__.py",
@@ -526,7 +538,7 @@
     },
     {
       "path": "pyproject.toml",
-      "sha256": "a2767c0c4907aa779e08f045b3882d03d5c7b54f6d59f7f1ef6cf2de2683d2e7"
+      "sha256": "ffda006d0e24410c5bd914a8efa7f7d63549c9df433f202a1151be8e2e75b8cf"
     },
     {
       "path": "requirements.lock",

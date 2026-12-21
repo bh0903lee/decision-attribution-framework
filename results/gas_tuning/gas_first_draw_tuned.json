@@ -1,0 +1,2280 @@
+{
+ "n": {
+  "7": 3553,
+  "8": 234,
+  "9": 410,
+  "10": 3540
+ },
+ "delta": 0.01,
+ "S": 1.0,
+ "reading_level": 0.95,
+ "bootstrap": {
+  "B": 10000,
+  "seed": 20261129,
+  "scheme": "exposures resampled within batch; pooled = size-weighted"
+ },
+ "run_meta": {
+  "protocol": "tuned",
+  "K_cal": 10,
+  "candidates": [
+   "none",
+   "B",
+   "C",
+   "D",
+   "BCD"
+  ],
+  "sensors": [
+   0,
+   4,
+   4,
+   4,
+   12
+  ],
+  "prices": [
+   0.005,
+   0.01
+  ],
+  "main_price": 0.005,
+  "targets": [
+   7,
+   8,
+   9,
+   10
+  ],
+  "seed": 261130,
+  "seeds": [
+   261130,
+   261131,
+   261132,
+   261133,
+   261134,
+   261135,
+   261136,
+   261137,
+   261138,
+   261139,
+   261140,
+   261141,
+   261142,
+   261143,
+   261144,
+   261145,
+   261146,
+   261147,
+   261148,
+   261149
+  ],
+  "leakage_check_ok": null,
+  "scaler_train_only_ok": null,
+  "convergence_warnings": 0,
+  "versions": {
+   "sklearn": "1.5.2",
+   "numpy": "2.2.6"
+  }
+ },
+ "main": {
+  "price_per_sensor": 0.005,
+  "calibration_seed": 261130,
+  "delta": 0.01,
+  "menu": [
+   "N/N",
+   "N/C",
+   "F/C",
+   "CN0",
+   "C/C",
+   "C/N"
+  ],
+  "choices": {
+   "keep": "N/N",
+   "total_loss": "C/C",
+   "DAF": "N/C",
+   "same_menu_argmin": "N/C",
+   "oracle": "CN0"
+  },
+  "daf_recommended": "N/C",
+  "total_status": "gain within margin",
+  "primary_reading": "order-dependent",
+  "flags": {
+   "interaction": true,
+   "offsetting_decision_first": true,
+   "offsetting_measurement_first": false
+  },
+  "fixed_choice": "B",
+  "cells": {
+   "b7": {
+    "N/N": {
+     "est": 0.05209,
+     "lo": 0.04646,
+     "hi": 0.058,
+     "error_rate": 0.03209,
+     "mean_sensors_acquired": 4.0
+    },
+    "N/C": {
+     "est": 0.02732,
+     "lo": 0.02478,
+     "hi": 0.03013,
+     "error_rate": 0.00732,
+     "mean_sensors_acquired": 4.0
+    },
+    "C/N": {
+     "est": 0.03963,
+     "lo": 0.03379,
+     "hi": 0.04583,
+     "error_rate": 0.03406,
+     "mean_sensors_acquired": 1.115
+    },
+    "C/C": {
+     "est": 0.0461,
+     "lo": 0.0397,
+     "hi": 0.05281,
+     "error_rate": 0.04053,
+     "mean_sensors_acquired": 1.115
+    },
+    "CN0": {
+     "est": 0.04382,
+     "lo": 0.0403,
+     "hi": 0.04758,
+     "error_rate": 0.01098,
+     "mean_sensors_acquired": 6.569
+    },
+    "F/C": {
+     "est": 0.05828,
+     "lo": 0.05209,
+     "hi": 0.06475,
+     "error_rate": 0.03828,
+     "mean_sensors_acquired": 4.0
+    },
+    "X0 only, LR": {
+     "est": 0.05066,
+     "lo": 0.04363,
+     "hi": 0.05798
+    },
+    "X0 only, SVM": {
+     "est": 0.06558,
+     "lo": 0.0577,
+     "hi": 0.07374
+    },
+    "all 16 sensors, LR": {
+     "est": 0.0707,
+     "lo": 0.06732,
+     "hi": 0.07407
+    },
+    "all 16 sensors, SVM": {
+     "est": 0.0645,
+     "lo": 0.06253,
+     "hi": 0.06675
+    }
+   },
+   "b8": {
+    "N/N": {
+     "est": 0.07556,
+     "lo": 0.04991,
+     "hi": 0.10547,
+     "error_rate": 0.05556,
+     "mean_sensors_acquired": 4.0
+    },
+    "N/C": {
+     "est": 0.06701,
+     "lo": 0.04137,
+     "hi": 0.09692,
+     "error_rate": 0.04701,
+     "mean_sensors_acquired": 4.0
+    },
+    "C/N": {
+     "est": 0.06154,
+     "lo": 0.03564,
+     "hi": 0.09128,
+     "error_rate": 0.05128,
+     "mean_sensors_acquired": 2.051
+    },
+    "C/C": {
+     "est": 0.05726,
+     "lo": 0.03205,
+     "hi": 0.08667,
+     "error_rate": 0.04701,
+     "mean_sensors_acquired": 2.051
+    },
+    "CN0": {
+     "est": 0.07137,
+     "lo": 0.04103,
+     "hi": 0.10564,
+     "error_rate": 0.06838,
+     "mean_sensors_acquired": 0.598
+    },
+    "F/C": {
+     "est": 0.06701,
+     "lo": 0.04137,
+     "hi": 0.09692,
+     "error_rate": 0.04701,
+     "mean_sensors_acquired": 4.0
+    },
+    "X0 only, LR": {
+     "est": 0.08974,
+     "lo": 0.05556,
+     "hi": 0.12821
+    },
+    "X0 only, SVM": {
+     "est": 0.07265,
+     "lo": 0.04274,
+     "hi": 0.10684
+    },
+    "all 16 sensors, LR": {
+     "est": 0.10701,
+     "lo": 0.08137,
+     "hi": 0.13692
+    },
+    "all 16 sensors, SVM": {
+     "est": 0.09846,
+     "lo": 0.07709,
+     "hi": 0.1241
+    }
+   },
+   "b9": {
+    "N/N": {
+     "est": 0.04927,
+     "lo": 0.03463,
+     "hi": 0.06634,
+     "error_rate": 0.02927,
+     "mean_sensors_acquired": 4.0
+    },
+    "N/C": {
+     "est": 0.04927,
+     "lo": 0.03463,
+     "hi": 0.06634,
+     "error_rate": 0.02927,
+     "mean_sensors_acquired": 4.0
+    },
+    "C/N": {
+     "est": 0.03863,
+     "lo": 0.02229,
+     "hi": 0.05585,
+     "error_rate": 0.03171,
+     "mean_sensors_acquired": 1.385
+    },
+    "C/C": {
+     "est": 0.03863,
+     "lo": 0.02312,
+     "hi": 0.056,
+     "error_rate": 0.03171,
+     "mean_sensors_acquired": 1.385
+    },
+    "CN0": {
+     "est": 0.04137,
+     "lo": 0.024,
+     "hi": 0.06093,
+     "error_rate": 0.03902,
+     "mean_sensors_acquired": 0.468
+    },
+    "F/C": {
+     "est": 0.04439,
+     "lo": 0.02976,
+     "hi": 0.05902,
+     "error_rate": 0.02439,
+     "mean_sensors_acquired": 4.0
+    },
+    "X0 only, LR": {
+     "est": 0.0439,
+     "lo": 0.02439,
+     "hi": 0.06585
+    },
+    "X0 only, SVM": {
+     "est": 0.03902,
+     "lo": 0.02195,
+     "hi": 0.05854
+    },
+    "all 16 sensors, LR": {
+     "est": 0.08195,
+     "lo": 0.06976,
+     "hi": 0.09659
+    },
+    "all 16 sensors, SVM": {
+     "est": 0.08683,
+     "lo": 0.0722,
+     "hi": 0.1039
+    }
+   },
+   "b10": {
+    "N/N": {
+     "est": 0.09486,
+     "lo": 0.0861,
+     "hi": 0.10362,
+     "error_rate": 0.07486,
+     "mean_sensors_acquired": 4.0
+    },
+    "N/C": {
+     "est": 0.17085,
+     "lo": 0.15927,
+     "hi": 0.18299,
+     "error_rate": 0.15085,
+     "mean_sensors_acquired": 4.0
+    },
+    "C/N": {
+     "est": 0.11037,
+     "lo": 0.10034,
+     "hi": 0.12076,
+     "error_rate": 0.10621,
+     "mean_sensors_acquired": 0.831
+    },
+    "C/C": {
+     "est": 0.16206,
+     "lo": 0.14988,
+     "hi": 0.17415,
+     "error_rate": 0.15791,
+     "mean_sensors_acquired": 0.831
+    },
+    "CN0": {
+     "est": 0.0876,
+     "lo": 0.07901,
+     "hi": 0.09626,
+     "error_rate": 0.0726,
+     "mean_sensors_acquired": 3.0
+    },
+    "F/C": {
+     "est": 0.16017,
+     "lo": 0.14831,
+     "hi": 0.17232,
+     "error_rate": 0.16017,
+     "mean_sensors_acquired": 0.0
+    },
+    "X0 only, LR": {
+     "est": 0.14802,
+     "lo": 0.13644,
+     "hi": 0.15989
+    },
+    "X0 only, SVM": {
+     "est": 0.16017,
+     "lo": 0.14831,
+     "hi": 0.17232
+    },
+    "all 16 sensors, LR": {
+     "est": 0.10972,
+     "lo": 0.10266,
+     "hi": 0.11706
+    },
+    "all 16 sensors, SVM": {
+     "est": 0.16,
+     "lo": 0.1504,
+     "hi": 0.16989
+    }
+   },
+   "deploy_pooled": {
+    "N/N": {
+     "est": 0.08931,
+     "lo": 0.08166,
+     "hi": 0.09696,
+     "error_rate": 0.06931,
+     "mean_sensors_acquired": 4.0
+    },
+    "N/C": {
+     "est": 0.15313,
+     "lo": 0.14332,
+     "hi": 0.16364,
+     "error_rate": 0.13313,
+     "mean_sensors_acquired": 4.0
+    },
+    "F/C": {
+     "est": 0.14361,
+     "lo": 0.13358,
+     "hi": 0.15413,
+     "error_rate": 0.14054,
+     "mean_sensors_acquired": 0.616
+    },
+    "CN0": {
+     "est": 0.08216,
+     "lo": 0.07446,
+     "hi": 0.08993,
+     "error_rate": 0.06907,
+     "mean_sensors_acquired": 2.618
+    },
+    "C/C": {
+     "est": 0.14411,
+     "lo": 0.13369,
+     "hi": 0.15467,
+     "error_rate": 0.13934,
+     "mean_sensors_acquired": 0.953
+    },
+    "C/N": {
+     "est": 0.10061,
+     "lo": 0.09184,
+     "hi": 0.1097,
+     "error_rate": 0.09584,
+     "mean_sensors_acquired": 0.953
+    }
+   }
+  },
+  "daf_report_audit_b7": {
+   "label": "gas batch 7, price 0.005/sensor",
+   "n": 3553,
+   "clusters": 3553,
+   "S": 1.0,
+   "S_reference": null,
+   "units": "loss (misclassification = 1) x 100",
+   "cluster_label": "exposures",
+   "delta_pct_S": 1.0,
+   "reading_level": 0.95,
+   "bootstrap": {
+    "resamples": 10000,
+    "seed": 20261129,
+    "cluster": "exposures"
+   },
+   "applicability": {
+    "identifiable": true,
+    "reasons": []
+   },
+   "mean_loss": {
+    "N/N": 0.052085561497326203,
+    "N/C": 0.027317759639741066,
+    "F/C": 0.05827751196172249,
+    "CN0": 0.04382212215029554,
+    "C/C": 0.0461018857303687,
+    "C/N": 0.03962848297213622
+   },
+   "mean_loss_over_S": {
+    "N/N": 0.052085561497326203,
+    "N/C": 0.027317759639741066,
+    "F/C": 0.05827751196172249,
+    "CN0": 0.04382212215029554,
+    "C/C": 0.0461018857303687,
+    "C/N": 0.03962848297213622
+   },
+   "contrasts_pct_S": {
+    "total": {
+     "mean": -0.59836757669575,
+     "ci95": [
+      -1.125809175344779,
+      -0.06077962285392646
+     ],
+     "ci98_75": [
+      -1.2645686743596962,
+      0.07909161272164389
+     ]
+    },
+    "D_N": {
+     "mean": -2.476780185758514,
+     "ci95": [
+      -3.011539544047284,
+      -1.9701660568533634
+     ],
+     "ci98_75": [
+      -3.1946594427244643,
+      -1.8012946805516465
+     ]
+    },
+    "G_C": {
+     "mean": 1.878412609062764,
+     "ci95": [
+      1.279453982549958,
+      2.513960033774275
+     ],
+     "ci98_75": [
+      1.105509428651842,
+      2.6926646495918947
+     ]
+    },
+    "G_N": {
+     "mean": -1.245707852518998,
+     "ci95": [
+      -1.7225021108922038,
+      -0.7734309034618632
+     ],
+     "ci98_75": [
+      -1.8373276104700256,
+      -0.6608499859273853
+     ]
+    },
+    "D_C": {
+     "mean": 0.6473402758232479,
+     "ci95": [
+      0.11258091753447791,
+      1.2102448634956375
+     ],
+     "ci98_75": [
+      -0.056290458767238954,
+      1.350971010413735
+     ]
+    },
+    "I": {
+     "mean": 3.1241204615817617,
+     "ci95": [
+      2.420489726991275,
+      3.884041654939488
+     ],
+     "ci98_75": [
+      2.2234731213059384,
+      4.0810582606248245
+     ]
+    }
+   },
+   "identity_max_abs_error": 2.220446049250313e-16,
+   "total_status": "gain within margin",
+   "direction": "gain",
+   "primary_reading": "order-dependent",
+   "flags": {
+    "interaction": true,
+    "offsetting_decision_first": true,
+    "offsetting_measurement_first": false
+   },
+   "shares": {
+    "D_N_over_total": null,
+    "G_N_over_total": null,
+    "reason": "total not beyond the margin"
+   },
+   "variants": {
+    "F/C": {
+     "models": 1,
+     "minus_nominal": {
+      "mean": 0.6191950464396285,
+      "ci95": [
+       0.11258091753447791,
+       1.125809175344779
+      ],
+      "ci98_75": [
+       0.0,
+       1.2946805516464959
+      ]
+     },
+     "minus_nominal_status": "harm within margin",
+     "minus_class": {
+      "mean": 1.2175626231353787,
+      "ci95": [
+       1.03180410920349,
+       1.3841823810864058
+      ],
+      "ci98_75": [
+       0.9774802983394313,
+       1.4224598930481283
+      ]
+     },
+     "minus_class_status": "worse",
+     "labels": []
+    },
+    "CN0": {
+     "models": 2,
+     "minus_nominal": {
+      "mean": -0.8263439347030679,
+      "ci95": [
+       -1.3841823810864058,
+       -0.2960737405009854
+      ],
+      "ci98_75": [
+       -1.5344779059949338,
+       -0.1573212777934134
+      ]
+     },
+     "minus_nominal_status": "gain within margin",
+     "minus_class": {
+      "mean": -0.22797635800731775,
+      "ci95": [
+       -0.8387278356318604,
+       0.3394314663664509
+      ],
+      "ci98_75": [
+       -0.9972030678300035,
+       0.49958133971291885
+      ]
+     },
+     "minus_class_status": "equivalent",
+     "labels": []
+    }
+   },
+   "reference_rule": {
+    "N (LR)": {
+     "scored": "CN0",
+     "fixed": "N/N",
+     "scored_minus_fixed": {
+      "mean": -0.8263439347030679,
+      "ci95": [
+       -1.3841823810864058,
+       -0.2960737405009854
+      ],
+      "ci98_75": [
+       -1.5344779059949338,
+       -0.1573212777934134
+      ]
+     },
+     "status": "inconclusive"
+    },
+    "C (SVM)": {
+     "scored": "C/C",
+     "fixed": "F/C",
+     "scored_minus_fixed": {
+      "mean": -1.2175626231353787,
+      "ci95": [
+       -1.3841823810864058,
+       -1.03180410920349
+      ],
+      "ci98_75": [
+       -1.4224598930481283,
+       -0.9774802983394313
+      ]
+     },
+     "status": "measurement rule adds value"
+    }
+   },
+   "recommended": {
+    "system": "N/C",
+    "models": 1,
+    "safe_set": [
+     "N/N",
+     "N/C",
+     "CN0",
+     "C/C",
+     "C/N"
+    ],
+    "lowest_mean_loss_safe_system": "N/C",
+    "minus_lowest": {
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "ci98_75": [
+      0.0,
+      0.0
+     ]
+    },
+    "minus_nominal": {
+     "mean": -2.476780185758514,
+     "ci95": [
+      -3.011539544047284,
+      -1.9701660568533634
+     ],
+     "ci98_75": [
+      -3.1946594427244643,
+      -1.8012946805516465
+     ]
+    },
+    "minus_class": {
+     "mean": -1.878412609062764,
+     "ci95": [
+      -2.5139600337742753,
+      -1.2794539825499582
+     ],
+     "ci98_75": [
+      -2.6926646495918947,
+      -1.1055094286518414
+     ]
+    }
+   },
+   "recommendation_text": "One module's effect depends on the other; evaluate both modules together. Recommended system: N/C (1 model).",
+   "report_text": "gas batch 7, price 0.005/sensor  (n = 3553, 3553 exposures; % of S, 95% intervals; margin \u00b11)\nTotal effect -0.6 [-1.1, -0.1]: gain within margin\nDecision-first path: D_N -2.5 [-3.0, -2.0], G_C +1.9 [+1.3, +2.5]\nMeasurement-first path: G_N -1.2 [-1.7, -0.8], D_C +0.6 [+0.1, +1.2]\nReading: order-dependent; interaction; offsetting decision first\nF/C (1 model): vs N/N +0.6 [+0.1, +1.1], vs C/C +1.2 [+1.0, +1.4]\nCN0 (2 models): vs N/N -0.8 [-1.4, -0.3], vs C/C -0.2 [-0.8, +0.3]\nRecommendation: One module's effect depends on the other; evaluate both modules together. Recommended system: N/C (1 model)."
+  },
+  "module_readings_deployment": {
+   "b8": {
+    "total_status": "gain within margin",
+    "primary_reading": "joint replacement",
+    "flags": {
+     "interaction": false,
+     "offsetting_decision_first": false,
+     "offsetting_measurement_first": false
+    },
+    "contrasts_x100": {
+     "total": {
+      "mean": -1.829,
+      "ci95": [
+       -3.581,
+       -0.154
+      ]
+     },
+     "D_N": {
+      "mean": -0.855,
+      "ci95": [
+       -2.564,
+       0.855
+      ]
+     },
+     "G_C": {
+      "mean": -0.974,
+      "ci95": [
+       -2.256,
+       0.282
+      ]
+     },
+     "G_N": {
+      "mean": -1.402,
+      "ci95": [
+       -3.034,
+       -0.034
+      ]
+     },
+     "D_C": {
+      "mean": -0.427,
+      "ci95": [
+       -1.282,
+       0.0
+      ]
+     },
+     "I": {
+      "mean": 0.427,
+      "ci95": [
+       -0.855,
+       2.137
+      ]
+     }
+    }
+   },
+   "b9": {
+    "total_status": "gain within margin",
+    "primary_reading": "joint replacement",
+    "flags": {
+     "interaction": false,
+     "offsetting_decision_first": false,
+     "offsetting_measurement_first": false
+    },
+    "contrasts_x100": {
+     "total": {
+      "mean": -1.063,
+      "ci95": [
+       -1.834,
+       -0.171
+      ]
+     },
+     "D_N": {
+      "mean": 0.0,
+      "ci95": [
+       -1.22,
+       1.22
+      ]
+     },
+     "G_C": {
+      "mean": -1.063,
+      "ci95": [
+       -1.829,
+       -0.239
+      ]
+     },
+     "G_N": {
+      "mean": -1.063,
+      "ci95": [
+       -1.834,
+       -0.171
+      ]
+     },
+     "D_C": {
+      "mean": 0.0,
+      "ci95": [
+       -0.732,
+       0.732
+      ]
+     },
+     "I": {
+      "mean": 0.0,
+      "ci95": [
+       -1.22,
+       1.22
+      ]
+     }
+    }
+   },
+   "b10": {
+    "total_status": "harm",
+    "primary_reading": "decision model",
+    "flags": {
+     "interaction": true,
+     "offsetting_decision_first": false,
+     "offsetting_measurement_first": false
+    },
+    "contrasts_x100": {
+     "total": {
+      "mean": 6.72,
+      "ci95": [
+       5.484,
+       7.98
+      ]
+     },
+     "D_N": {
+      "mean": 7.599,
+      "ci95": [
+       6.441,
+       8.814
+      ]
+     },
+     "G_C": {
+      "mean": -0.879,
+      "ci95": [
+       -1.671,
+       -0.08
+      ]
+     },
+     "G_N": {
+      "mean": 1.551,
+      "ci95": [
+       0.733,
+       2.403
+      ]
+     },
+     "D_C": {
+      "mean": 5.169,
+      "ci95": [
+       4.124,
+       6.215
+      ]
+     },
+     "I": {
+      "mean": -2.429,
+      "ci95": [
+       -3.333,
+       -1.554
+      ]
+     }
+    }
+   },
+   "deploy_pooled": {
+    "total_status": "harm",
+    "primary_reading": "decision model",
+    "flags": {
+     "interaction": true,
+     "offsetting_decision_first": false,
+     "offsetting_measurement_first": false
+    },
+    "contrasts_x100": {
+     "total": {
+      "mean": 5.479,
+      "ci95": [
+       4.421,
+       6.549
+      ]
+     },
+     "D_N": {
+      "mean": 6.381,
+      "ci95": [
+       5.378,
+       7.433
+      ]
+     },
+     "G_C": {
+      "mean": -0.902,
+      "ci95": [
+       -1.578,
+       -0.218
+      ]
+     },
+     "G_N": {
+      "mean": 1.13,
+      "ci95": [
+       0.426,
+       1.854
+      ]
+     },
+     "D_C": {
+      "mean": 4.35,
+      "ci95": [
+       3.466,
+       5.234
+      ]
+     },
+     "I": {
+      "mean": -2.032,
+      "ci95": [
+       -2.796,
+       -1.267
+      ]
+     }
+    }
+   }
+  },
+  "policies": {
+   "keep": {
+    "system": "N/N",
+    "models": 1,
+    "audit_b7": {
+     "est": 0.05209,
+     "lo": 0.04646,
+     "hi": 0.058
+    },
+    "deploy_b8": {
+     "est": 0.07556,
+     "lo": 0.04991,
+     "hi": 0.10547
+    },
+    "deploy_b9": {
+     "est": 0.04927,
+     "lo": 0.03463,
+     "hi": 0.06634
+    },
+    "deploy_b10": {
+     "est": 0.09486,
+     "lo": 0.0861,
+     "hi": 0.10362
+    },
+    "deploy_pooled": {
+     "est": 0.08931,
+     "lo": 0.08166,
+     "hi": 0.09696
+    },
+    "deploy_pooled_error_rate": 0.06931,
+    "deploy_pooled_mean_sensors": 4.0
+   },
+   "total_loss": {
+    "system": "C/C",
+    "models": 2,
+    "audit_b7": {
+     "est": 0.0461,
+     "lo": 0.0397,
+     "hi": 0.05281
+    },
+    "deploy_b8": {
+     "est": 0.05726,
+     "lo": 0.03205,
+     "hi": 0.08667
+    },
+    "deploy_b9": {
+     "est": 0.03863,
+     "lo": 0.02312,
+     "hi": 0.056
+    },
+    "deploy_b10": {
+     "est": 0.16206,
+     "lo": 0.14988,
+     "hi": 0.17415
+    },
+    "deploy_pooled": {
+     "est": 0.14411,
+     "lo": 0.13369,
+     "hi": 0.15467
+    },
+    "deploy_pooled_error_rate": 0.13934,
+    "deploy_pooled_mean_sensors": 0.953
+   },
+   "DAF": {
+    "system": "N/C",
+    "models": 1,
+    "audit_b7": {
+     "est": 0.02732,
+     "lo": 0.02478,
+     "hi": 0.03013
+    },
+    "deploy_b8": {
+     "est": 0.06701,
+     "lo": 0.04137,
+     "hi": 0.09692
+    },
+    "deploy_b9": {
+     "est": 0.04927,
+     "lo": 0.03463,
+     "hi": 0.06634
+    },
+    "deploy_b10": {
+     "est": 0.17085,
+     "lo": 0.15927,
+     "hi": 0.18299
+    },
+    "deploy_pooled": {
+     "est": 0.15313,
+     "lo": 0.14332,
+     "hi": 0.16364
+    },
+    "deploy_pooled_error_rate": 0.13313,
+    "deploy_pooled_mean_sensors": 4.0
+   },
+   "same_menu_argmin": {
+    "system": "N/C",
+    "models": 1,
+    "audit_b7": {
+     "est": 0.02732,
+     "lo": 0.02478,
+     "hi": 0.03013
+    },
+    "deploy_b8": {
+     "est": 0.06701,
+     "lo": 0.04137,
+     "hi": 0.09692
+    },
+    "deploy_b9": {
+     "est": 0.04927,
+     "lo": 0.03463,
+     "hi": 0.06634
+    },
+    "deploy_b10": {
+     "est": 0.17085,
+     "lo": 0.15927,
+     "hi": 0.18299
+    },
+    "deploy_pooled": {
+     "est": 0.15313,
+     "lo": 0.14332,
+     "hi": 0.16364
+    },
+    "deploy_pooled_error_rate": 0.13313,
+    "deploy_pooled_mean_sensors": 4.0
+   },
+   "oracle": {
+    "system": "CN0",
+    "models": 2,
+    "audit_b7": {
+     "est": 0.04382,
+     "lo": 0.0403,
+     "hi": 0.04758
+    },
+    "deploy_b8": {
+     "est": 0.07137,
+     "lo": 0.04103,
+     "hi": 0.10564
+    },
+    "deploy_b9": {
+     "est": 0.04137,
+     "lo": 0.024,
+     "hi": 0.06093
+    },
+    "deploy_b10": {
+     "est": 0.0876,
+     "lo": 0.07901,
+     "hi": 0.09626
+    },
+    "deploy_pooled": {
+     "est": 0.08216,
+     "lo": 0.07446,
+     "hi": 0.08993
+    },
+    "deploy_pooled_error_rate": 0.06907,
+    "deploy_pooled_mean_sensors": 2.618
+   }
+  },
+  "policy_differences": {
+   "DAF_minus_total_loss": {
+    "est": 0.00902,
+    "lo": 0.00218,
+    "hi": 0.01578
+   },
+   "DAF_minus_keep": {
+    "est": 0.06381,
+    "lo": 0.05378,
+    "hi": 0.07433
+   },
+   "total_loss_minus_keep": {
+    "est": 0.05479,
+    "lo": 0.04421,
+    "hi": 0.06549
+   },
+   "DAF_minus_same_menu_argmin": {
+    "est": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "DAF_minus_oracle": {
+    "est": 0.07097,
+    "lo": 0.06084,
+    "hi": 0.08168
+   }
+  },
+  "choice_info": {
+   "b7": {
+    "g0": "B",
+    "f1": "D",
+    "g1": {
+     "tau": 0.9206907537581458,
+     "acquire": "D"
+    },
+    "g_CN0": {
+     "tau": 0.8833965368696811,
+     "acquire": "BCD"
+    },
+    "choice_freq_g1": {
+     "none": 2563,
+     "B": 0,
+     "C": 0,
+     "D": 990,
+     "BCD": 0
+    },
+    "choice_freq_CN0": {
+     "none": 1608,
+     "B": 0,
+     "C": 0,
+     "D": 0,
+     "BCD": 1945
+    }
+   },
+   "b8": {
+    "g0": "C",
+    "f1": "C",
+    "g1": {
+     "tau": 0.962530387436439,
+     "acquire": "C"
+    },
+    "g_CN0": {
+     "tau": 0.7581313037565204,
+     "acquire": "C"
+    },
+    "choice_freq_g1": {
+     "none": 114,
+     "B": 0,
+     "C": 120,
+     "D": 0,
+     "BCD": 0
+    },
+    "choice_freq_CN0": {
+     "none": 199,
+     "B": 0,
+     "C": 35,
+     "D": 0,
+     "BCD": 0
+    }
+   },
+   "b9": {
+    "g0": "D",
+    "f1": "B",
+    "g1": {
+     "tau": 0.9283091693031938,
+     "acquire": "B"
+    },
+    "g_CN0": {
+     "tau": 0.8686798512419273,
+     "acquire": "D"
+    },
+    "choice_freq_g1": {
+     "none": 268,
+     "B": 142,
+     "C": 0,
+     "D": 0,
+     "BCD": 0
+    },
+    "choice_freq_CN0": {
+     "none": 362,
+     "B": 0,
+     "C": 0,
+     "D": 48,
+     "BCD": 0
+    }
+   },
+   "b10": {
+    "g0": "B",
+    "f1": "none",
+    "g1": {
+     "tau": 0.6489763249870123,
+     "acquire": "B"
+    },
+    "g_CN0": {
+     "tau": 0.9339966971227209,
+     "acquire": "B"
+    },
+    "choice_freq_g1": {
+     "none": 2805,
+     "B": 735,
+     "C": 0,
+     "D": 0,
+     "BCD": 0
+    },
+    "choice_freq_CN0": {
+     "none": 885,
+     "B": 2655,
+     "C": 0,
+     "D": 0,
+     "BCD": 0
+    }
+   }
+  }
+ },
+ "full_by_price": {
+  "0.01": {
+   "price_per_sensor": 0.01,
+   "calibration_seed": 261130,
+   "delta": 0.01,
+   "menu": [
+    "N/N",
+    "N/C",
+    "F/C",
+    "CN0",
+    "C/C",
+    "C/N"
+   ],
+   "choices": {
+    "keep": "N/N",
+    "total_loss": "C/C",
+    "DAF": "N/C",
+    "same_menu_argmin": "C/N",
+    "oracle": "CN0"
+   },
+   "daf_recommended": "N/C",
+   "total_status": "gain",
+   "primary_reading": "either module alone",
+   "flags": {
+    "interaction": true,
+    "offsetting_decision_first": false,
+    "offsetting_measurement_first": false
+   },
+   "fixed_choice": "B",
+   "cells": {
+    "b7": {
+     "N/N": {
+      "est": 0.07209,
+      "lo": 0.06646,
+      "hi": 0.078,
+      "error_rate": 0.03209,
+      "mean_sensors_acquired": 4.0
+     },
+     "N/C": {
+      "est": 0.04732,
+      "lo": 0.04478,
+      "hi": 0.05013,
+      "error_rate": 0.00732,
+      "mean_sensors_acquired": 4.0
+     },
+     "C/N": {
+      "est": 0.0452,
+      "lo": 0.0393,
+      "hi": 0.05152,
+      "error_rate": 0.03406,
+      "mean_sensors_acquired": 1.115
+     },
+     "C/C": {
+      "est": 0.05167,
+      "lo": 0.0452,
+      "hi": 0.05849,
+      "error_rate": 0.04053,
+      "mean_sensors_acquired": 1.115
+     },
+     "CN0": {
+      "est": 0.0536,
+      "lo": 0.04778,
+      "hi": 0.05956,
+      "error_rate": 0.0318,
+      "mean_sensors_acquired": 2.18
+     },
+     "F/C": {
+      "est": 0.07828,
+      "lo": 0.07209,
+      "hi": 0.08475,
+      "error_rate": 0.03828,
+      "mean_sensors_acquired": 4.0
+     },
+     "X0 only, LR": {
+      "est": 0.05066,
+      "lo": 0.04363,
+      "hi": 0.05798
+     },
+     "X0 only, SVM": {
+      "est": 0.06558,
+      "lo": 0.0577,
+      "hi": 0.07374
+     },
+     "all 16 sensors, LR": {
+      "est": 0.1307,
+      "lo": 0.12732,
+      "hi": 0.13407
+     },
+     "all 16 sensors, SVM": {
+      "est": 0.1245,
+      "lo": 0.12253,
+      "hi": 0.12676
+     }
+    },
+    "b8": {
+     "N/N": {
+      "est": 0.08974,
+      "lo": 0.05556,
+      "hi": 0.12821,
+      "error_rate": 0.08974,
+      "mean_sensors_acquired": 0.0
+     },
+     "N/C": {
+      "est": 0.07265,
+      "lo": 0.04274,
+      "hi": 0.10684,
+      "error_rate": 0.07265,
+      "mean_sensors_acquired": 0.0
+     },
+     "C/N": {
+      "est": 0.0588,
+      "lo": 0.03265,
+      "hi": 0.08855,
+      "error_rate": 0.05128,
+      "mean_sensors_acquired": 0.752
+     },
+     "C/C": {
+      "est": 0.0588,
+      "lo": 0.03299,
+      "hi": 0.08872,
+      "error_rate": 0.05128,
+      "mean_sensors_acquired": 0.752
+     },
+     "CN0": {
+      "est": 0.0788,
+      "lo": 0.04496,
+      "hi": 0.11402,
+      "error_rate": 0.07692,
+      "mean_sensors_acquired": 0.188
+     },
+     "F/C": {
+      "est": 0.08701,
+      "lo": 0.06137,
+      "hi": 0.11692,
+      "error_rate": 0.04701,
+      "mean_sensors_acquired": 4.0
+     },
+     "X0 only, LR": {
+      "est": 0.08974,
+      "lo": 0.05556,
+      "hi": 0.12821
+     },
+     "X0 only, SVM": {
+      "est": 0.07265,
+      "lo": 0.04274,
+      "hi": 0.10684
+     },
+     "all 16 sensors, LR": {
+      "est": 0.16701,
+      "lo": 0.14137,
+      "hi": 0.19692
+     },
+     "all 16 sensors, SVM": {
+      "est": 0.15846,
+      "lo": 0.13709,
+      "hi": 0.1841
+     }
+    },
+    "b9": {
+     "N/N": {
+      "est": 0.06927,
+      "lo": 0.05463,
+      "hi": 0.08634,
+      "error_rate": 0.02927,
+      "mean_sensors_acquired": 4.0
+     },
+     "N/C": {
+      "est": 0.06927,
+      "lo": 0.05463,
+      "hi": 0.08634,
+      "error_rate": 0.02927,
+      "mean_sensors_acquired": 4.0
+     },
+     "C/N": {
+      "est": 0.03571,
+      "lo": 0.01873,
+      "hi": 0.05317,
+      "error_rate": 0.03415,
+      "mean_sensors_acquired": 0.156
+     },
+     "C/C": {
+      "est": 0.03083,
+      "lo": 0.0158,
+      "hi": 0.0479,
+      "error_rate": 0.02927,
+      "mean_sensors_acquired": 0.156
+     },
+     "CN0": {
+      "est": 0.04205,
+      "lo": 0.02449,
+      "hi": 0.06166,
+      "error_rate": 0.03902,
+      "mean_sensors_acquired": 0.302
+     },
+     "F/C": {
+      "est": 0.03902,
+      "lo": 0.02195,
+      "hi": 0.05854,
+      "error_rate": 0.03902,
+      "mean_sensors_acquired": 0.0
+     },
+     "X0 only, LR": {
+      "est": 0.0439,
+      "lo": 0.02439,
+      "hi": 0.06585
+     },
+     "X0 only, SVM": {
+      "est": 0.03902,
+      "lo": 0.02195,
+      "hi": 0.05854
+     },
+     "all 16 sensors, LR": {
+      "est": 0.14195,
+      "lo": 0.12976,
+      "hi": 0.15659
+     },
+     "all 16 sensors, SVM": {
+      "est": 0.14683,
+      "lo": 0.1322,
+      "hi": 0.1639
+     }
+    },
+    "b10": {
+     "N/N": {
+      "est": 0.14802,
+      "lo": 0.13644,
+      "hi": 0.15989,
+      "error_rate": 0.14802,
+      "mean_sensors_acquired": 0.0
+     },
+     "N/C": {
+      "est": 0.16017,
+      "lo": 0.14831,
+      "hi": 0.17232,
+      "error_rate": 0.16017,
+      "mean_sensors_acquired": 0.0
+     },
+     "C/N": {
+      "est": 0.11452,
+      "lo": 0.10447,
+      "hi": 0.12497,
+      "error_rate": 0.10621,
+      "mean_sensors_acquired": 0.831
+     },
+     "C/C": {
+      "est": 0.16621,
+      "lo": 0.15395,
+      "hi": 0.17852,
+      "error_rate": 0.15791,
+      "mean_sensors_acquired": 0.831
+     },
+     "CN0": {
+      "est": 0.0885,
+      "lo": 0.07981,
+      "hi": 0.09744,
+      "error_rate": 0.07429,
+      "mean_sensors_acquired": 1.42
+     },
+     "F/C": {
+      "est": 0.16017,
+      "lo": 0.14831,
+      "hi": 0.17232,
+      "error_rate": 0.16017,
+      "mean_sensors_acquired": 0.0
+     },
+     "X0 only, LR": {
+      "est": 0.14802,
+      "lo": 0.13644,
+      "hi": 0.15989
+     },
+     "X0 only, SVM": {
+      "est": 0.16017,
+      "lo": 0.14831,
+      "hi": 0.17232
+     },
+     "all 16 sensors, LR": {
+      "est": 0.16972,
+      "lo": 0.16266,
+      "hi": 0.17706
+     },
+     "all 16 sensors, SVM": {
+      "est": 0.22,
+      "lo": 0.2104,
+      "hi": 0.22989
+     }
+    },
+    "deploy_pooled": {
+     "N/N": {
+      "est": 0.13705,
+      "lo": 0.12701,
+      "hi": 0.14756,
+      "error_rate": 0.13313,
+      "mean_sensors_acquired": 0.392
+     },
+     "N/C": {
+      "est": 0.14637,
+      "lo": 0.13633,
+      "hi": 0.15688,
+      "error_rate": 0.14245,
+      "mean_sensors_acquired": 0.392
+     },
+     "F/C": {
+      "est": 0.14421,
+      "lo": 0.13393,
+      "hi": 0.15472,
+      "error_rate": 0.14197,
+      "mean_sensors_acquired": 0.224
+     },
+     "CN0": {
+      "est": 0.0834,
+      "lo": 0.0756,
+      "hi": 0.09135,
+      "error_rate": 0.07098,
+      "mean_sensors_acquired": 1.242
+     },
+     "C/C": {
+      "est": 0.14694,
+      "lo": 0.13645,
+      "hi": 0.15759,
+      "error_rate": 0.13934,
+      "mean_sensors_acquired": 0.76
+     },
+     "C/N": {
+      "est": 0.10368,
+      "lo": 0.09489,
+      "hi": 0.11283,
+      "error_rate": 0.09608,
+      "mean_sensors_acquired": 0.76
+     }
+    }
+   },
+   "daf_report_audit_b7": {
+    "label": "gas batch 7, price 0.01/sensor",
+    "n": 3553,
+    "clusters": 3553,
+    "S": 1.0,
+    "S_reference": null,
+    "units": "loss (misclassification = 1) x 100",
+    "cluster_label": "exposures",
+    "delta_pct_S": 1.0,
+    "reading_level": 0.95,
+    "bootstrap": {
+     "resamples": 10000,
+     "seed": 20261129,
+     "cluster": "exposures"
+    },
+    "applicability": {
+     "identifiable": true,
+     "reasons": []
+    },
+    "mean_loss": {
+     "N/N": 0.0720855614973262,
+     "N/C": 0.04731775963974107,
+     "F/C": 0.07827751196172249,
+     "CN0": 0.053599774838164936,
+     "C/C": 0.051674641148325366,
+     "C/N": 0.04520123839009288
+    },
+    "mean_loss_over_S": {
+     "N/N": 0.0720855614973262,
+     "N/C": 0.04731775963974107,
+     "F/C": 0.07827751196172249,
+     "CN0": 0.053599774838164936,
+     "C/C": 0.051674641148325366,
+     "C/N": 0.04520123839009288
+    },
+    "contrasts_pct_S": {
+     "total": {
+      "mean": -2.0410920349000845,
+      "ci95": [
+       -2.5679988741908244,
+       -1.498452012383901
+      ],
+      "ci98_75": [
+       -2.709280889389249,
+       -1.3554461018857287
+      ]
+     },
+     "D_N": {
+      "mean": -2.476780185758514,
+      "ci95": [
+       -3.011539544047284,
+       -1.9701660568533634
+      ],
+      "ci98_75": [
+       -3.1946594427244643,
+       -1.8012946805516465
+      ]
+     },
+     "G_C": {
+      "mean": 0.4356881508584295,
+      "ci95": [
+       -0.1711229946524064,
+       1.081958907965099
+      ],
+      "ci98_75": [
+       -0.3444976076555024,
+       1.259808612440193
+      ]
+     },
+     "G_N": {
+      "mean": -2.6884323107233326,
+      "ci95": [
+       -3.170278637770898,
+       -2.2155924570785253
+      ],
+      "ci98_75": [
+       -3.2806220095693788,
+       -2.09568674359696
+      ]
+     },
+     "D_C": {
+      "mean": 0.6473402758232479,
+      "ci95": [
+       0.11258091753447791,
+       1.2102448634956375
+      ],
+      "ci98_75": [
+       -0.056290458767238954,
+       1.350971010413735
+      ]
+     },
+     "I": {
+      "mean": 3.1241204615817617,
+      "ci95": [
+       2.420489726991275,
+       3.884041654939488
+      ],
+      "ci98_75": [
+       2.2234731213059384,
+       4.0810582606248245
+      ]
+     }
+    },
+    "identity_max_abs_error": 1.1102230246251565e-16,
+    "total_status": "gain",
+    "direction": "gain",
+    "primary_reading": "either module alone",
+    "flags": {
+     "interaction": true,
+     "offsetting_decision_first": false,
+     "offsetting_measurement_first": false
+    },
+    "shares": {
+     "D_N_over_total": {
+      "value": 1.213458356315499,
+      "ci95": [
+       0.924924444942353,
+       1.6620166525062807
+      ]
+     },
+     "G_N_over_total": {
+      "value": 1.31715388858246,
+      "ci95": [
+       1.0440509261949888,
+       1.7394091768838462
+      ]
+     }
+    },
+    "variants": {
+     "F/C": {
+      "models": 1,
+      "minus_nominal": {
+       "mean": 0.6191950464396285,
+       "ci95": [
+        0.11258091753447791,
+        1.125809175344779
+       ],
+       "ci98_75": [
+        0.0,
+        1.2946805516464959
+       ]
+      },
+      "minus_nominal_status": "harm within margin",
+      "minus_class": {
+       "mean": 2.660287081339713,
+       "ci95": [
+        2.4722488038277515,
+        2.8314100759921192
+       ],
+       "ci98_75": [
+        2.410357444413172,
+        2.8719392063045315
+       ]
+      },
+      "minus_class_status": "worse",
+      "labels": []
+     },
+     "CN0": {
+      "models": 2,
+      "minus_nominal": {
+       "mean": -1.8485786659161272,
+       "ci95": [
+        -1.9949338587109484,
+        -1.706726709822685
+       ],
+       "ci98_75": [
+        -2.0399662257247395,
+        -1.6673233886856178
+       ]
+      },
+      "minus_nominal_status": "gain",
+      "minus_class": {
+       "mean": 0.1925133689839572,
+       "ci95": [
+        -0.3332395159020546,
+        0.7261469180973825
+       ],
+       "ci98_75": [
+        -0.47453560371517056,
+        0.8477343090346187
+       ]
+      },
+      "minus_class_status": "equivalent",
+      "labels": []
+     }
+    },
+    "reference_rule": {
+     "N (LR)": {
+      "scored": "CN0",
+      "fixed": "N/N",
+      "scored_minus_fixed": {
+       "mean": -1.8485786659161272,
+       "ci95": [
+        -1.9949338587109484,
+        -1.706726709822685
+       ],
+       "ci98_75": [
+        -2.0399662257247395,
+        -1.6673233886856178
+       ]
+      },
+      "status": "measurement rule adds value"
+     },
+     "C (SVM)": {
+      "scored": "C/C",
+      "fixed": "F/C",
+      "scored_minus_fixed": {
+       "mean": -2.660287081339713,
+       "ci95": [
+        -2.8314100759921192,
+        -2.472248803827752
+       ],
+       "ci98_75": [
+        -2.8719392063045315,
+        -2.410357444413172
+       ]
+      },
+      "status": "measurement rule adds value"
+     }
+    },
+    "recommended": {
+     "system": "N/C",
+     "models": 1,
+     "safe_set": [
+      "N/N",
+      "N/C",
+      "CN0",
+      "C/C",
+      "C/N"
+     ],
+     "lowest_mean_loss_safe_system": "C/N",
+     "minus_lowest": {
+      "mean": 0.21165212496481847,
+      "ci95": [
+       -0.4188291584576412,
+       0.8128342245989305
+      ],
+      "ci98_75": [
+       -0.614719954967634,
+       0.9834013509710109
+      ]
+     },
+     "minus_nominal": {
+      "mean": -2.476780185758514,
+      "ci95": [
+       -3.011539544047284,
+       -1.9701660568533634
+      ],
+      "ci98_75": [
+       -3.1946594427244643,
+       -1.8012946805516465
+      ]
+     },
+     "minus_class": {
+      "mean": -0.4356881508584295,
+      "ci95": [
+       -1.0819589079650993,
+       0.1711229946524064
+      ],
+      "ci98_75": [
+       -1.2598086124401924,
+       0.3444976076555024
+      ]
+     }
+    },
+    "recommendation_text": "Either single exchange establishes the gain beyond the margin; validate the simpler single exchange. Recommended system: N/C (1 model).",
+    "report_text": "gas batch 7, price 0.01/sensor  (n = 3553, 3553 exposures; % of S, 95% intervals; margin \u00b11)\nTotal effect -2.0 [-2.6, -1.5]: gain\nDecision-first path: D_N -2.5 [-3.0, -2.0], G_C +0.4 [-0.2, +1.1]\nMeasurement-first path: G_N -2.7 [-3.2, -2.2], D_C +0.6 [+0.1, +1.2]\nReading: either module alone; interaction\nF/C (1 model): vs N/N +0.6 [+0.1, +1.1], vs C/C +2.7 [+2.5, +2.8]\nCN0 (2 models): vs N/N -1.8 [-2.0, -1.7], vs C/C +0.2 [-0.3, +0.7]\nRecommendation: Either single exchange establishes the gain beyond the margin; validate the simpler single exchange. Recommended system: N/C (1 model)."
+   },
+   "module_readings_deployment": {
+    "b8": {
+     "total_status": "gain within margin",
+     "primary_reading": "joint replacement",
+     "flags": {
+      "interaction": false,
+      "offsetting_decision_first": false,
+      "offsetting_measurement_first": false
+     },
+     "contrasts_x100": {
+      "total": {
+       "mean": -3.094,
+       "ci95": [
+        -5.949,
+        -0.581
+       ]
+      },
+      "D_N": {
+       "mean": -1.709,
+       "ci95": [
+        -4.274,
+        0.427
+       ]
+      },
+      "G_C": {
+       "mean": -1.385,
+       "ci95": [
+        -3.402,
+        0.274
+       ]
+      },
+      "G_N": {
+       "mean": -3.094,
+       "ci95": [
+        -5.641,
+        -0.94
+       ]
+      },
+      "D_C": {
+       "mean": 0.0,
+       "ci95": [
+        -1.282,
+        1.282
+       ]
+      },
+      "I": {
+       "mean": 1.709,
+       "ci95": [
+        -0.427,
+        4.274
+       ]
+      }
+     }
+    },
+    "b9": {
+     "total_status": "gain",
+     "primary_reading": "measurement rule",
+     "flags": {
+      "interaction": false,
+      "offsetting_decision_first": false,
+      "offsetting_measurement_first": false
+     },
+     "contrasts_x100": {
+      "total": {
+       "mean": -3.844,
+       "ci95": [
+        -4.556,
+        -3.132
+       ]
+      },
+      "D_N": {
+       "mean": 0.0,
+       "ci95": [
+        -1.22,
+        1.22
+       ]
+      },
+      "G_C": {
+       "mean": -3.844,
+       "ci95": [
+        -4.82,
+        -2.878
+       ]
+      },
+      "G_N": {
+       "mean": -3.356,
+       "ci95": [
+        -4.293,
+        -2.361
+       ]
+      },
+      "D_C": {
+       "mean": -0.488,
+       "ci95": [
+        -1.22,
+        0.0
+       ]
+      },
+      "I": {
+       "mean": -0.488,
+       "ci95": [
+        -1.951,
+        0.732
+       ]
+      }
+     }
+    },
+    "b10": {
+     "total_status": "harm within margin",
+     "primary_reading": "joint replacement",
+     "flags": {
+      "interaction": true,
+      "offsetting_decision_first": false,
+      "offsetting_measurement_first": true
+     },
+     "contrasts_x100": {
+      "total": {
+       "mean": 1.819,
+       "ci95": [
+        0.601,
+        3.077
+       ]
+      },
+      "D_N": {
+       "mean": 1.215,
+       "ci95": [
+        0.085,
+        2.401
+       ]
+      },
+      "G_C": {
+       "mean": 0.605,
+       "ci95": [
+        -0.342,
+        1.577
+       ]
+      },
+      "G_N": {
+       "mean": -3.35,
+       "ci95": [
+        -4.297,
+        -2.42
+       ]
+      },
+      "D_C": {
+       "mean": 5.169,
+       "ci95": [
+        4.124,
+        6.215
+       ]
+      },
+      "I": {
+       "mean": 3.955,
+       "ci95": [
+        2.825,
+        5.085
+       ]
+      }
+     }
+    },
+    "deploy_pooled": {
+     "total_status": "not detectable",
+     "primary_reading": "offsetting",
+     "flags": {
+      "interaction": true,
+      "offsetting_decision_first": false,
+      "offsetting_measurement_first": true
+     },
+     "contrasts_x100": {
+      "total": {
+       "mean": 0.989,
+       "ci95": [
+        -0.046,
+        2.042
+       ]
+      },
+      "D_N": {
+       "mean": 0.932,
+       "ci95": [
+        -0.048,
+        1.936
+       ]
+      },
+      "G_C": {
+       "mean": 0.057,
+       "ci95": [
+        -0.76,
+        0.879
+       ]
+      },
+      "G_N": {
+       "mean": -3.337,
+       "ci95": [
+        -4.156,
+        -2.534
+       ]
+      },
+      "D_C": {
+       "mean": 4.326,
+       "ci95": [
+        3.442,
+        5.234
+       ]
+      },
+      "I": {
+       "mean": 3.394,
+       "ci95": [
+        2.414,
+        4.374
+       ]
+      }
+     }
+    }
+   },
+   "policies": {
+    "keep": {
+     "system": "N/N",
+     "models": 1,
+     "audit_b7": {
+      "est": 0.07209,
+      "lo": 0.06646,
+      "hi": 0.078
+     },
+     "deploy_b8": {
+      "est": 0.08974,
+      "lo": 0.05556,
+      "hi": 0.12821
+     },
+     "deploy_b9": {
+      "est": 0.06927,
+      "lo": 0.05463,
+      "hi": 0.08634
+     },
+     "deploy_b10": {
+      "est": 0.14802,
+      "lo": 0.13644,
+      "hi": 0.15989
+     },
+     "deploy_pooled": {
+      "est": 0.13705,
+      "lo": 0.12701,
+      "hi": 0.14756
+     },
+     "deploy_pooled_error_rate": 0.13313,
+     "deploy_pooled_mean_sensors": 0.392
+    },
+    "total_loss": {
+     "system": "C/C",
+     "models": 2,
+     "audit_b7": {
+      "est": 0.05167,
+      "lo": 0.0452,
+      "hi": 0.05849
+     },
+     "deploy_b8": {
+      "est": 0.0588,
+      "lo": 0.03299,
+      "hi": 0.08872
+     },
+     "deploy_b9": {
+      "est": 0.03083,
+      "lo": 0.0158,
+      "hi": 0.0479
+     },
+     "deploy_b10": {
+      "est": 0.16621,
+      "lo": 0.15395,
+      "hi": 0.17852
+     },
+     "deploy_pooled": {
+      "est": 0.14694,
+      "lo": 0.13645,
+      "hi": 0.15759
+     },
+     "deploy_pooled_error_rate": 0.13934,
+     "deploy_pooled_mean_sensors": 0.76
+    },
+    "DAF": {
+     "system": "N/C",
+     "models": 1,
+     "audit_b7": {
+      "est": 0.04732,
+      "lo": 0.04478,
+      "hi": 0.05013
+     },
+     "deploy_b8": {
+      "est": 0.07265,
+      "lo": 0.04274,
+      "hi": 0.10684
+     },
+     "deploy_b9": {
+      "est": 0.06927,
+      "lo": 0.05463,
+      "hi": 0.08634
+     },
+     "deploy_b10": {
+      "est": 0.16017,
+      "lo": 0.14831,
+      "hi": 0.17232
+     },
+     "deploy_pooled": {
+      "est": 0.14637,
+      "lo": 0.13633,
+      "hi": 0.15688
+     },
+     "deploy_pooled_error_rate": 0.14245,
+     "deploy_pooled_mean_sensors": 0.392
+    },
+    "same_menu_argmin": {
+     "system": "C/N",
+     "models": 3,
+     "audit_b7": {
+      "est": 0.0452,
+      "lo": 0.0393,
+      "hi": 0.05152
+     },
+     "deploy_b8": {
+      "est": 0.0588,
+      "lo": 0.03265,
+      "hi": 0.08855
+     },
+     "deploy_b9": {
+      "est": 0.03571,
+      "lo": 0.01873,
+      "hi": 0.05317
+     },
+     "deploy_b10": {
+      "est": 0.11452,
+      "lo": 0.10447,
+      "hi": 0.12497
+     },
+     "deploy_pooled": {
+      "est": 0.10368,
+      "lo": 0.09489,
+      "hi": 0.11283
+     },
+     "deploy_pooled_error_rate": 0.09608,
+     "deploy_pooled_mean_sensors": 0.76
+    },
+    "oracle": {
+     "system": "CN0",
+     "models": 2,
+     "audit_b7": {
+      "est": 0.0536,
+      "lo": 0.04778,
+      "hi": 0.05956
+     },
+     "deploy_b8": {
+      "est": 0.0788,
+      "lo": 0.04496,
+      "hi": 0.11402
+     },
+     "deploy_b9": {
+      "est": 0.04205,
+      "lo": 0.02449,
+      "hi": 0.06166
+     },
+     "deploy_b10": {
+      "est": 0.0885,
+      "lo": 0.07981,
+      "hi": 0.09744
+     },
+     "deploy_pooled": {
+      "est": 0.0834,
+      "lo": 0.0756,
+      "hi": 0.09135
+     },
+     "deploy_pooled_error_rate": 0.07098,
+     "deploy_pooled_mean_sensors": 1.242
+    }
+   },
+   "policy_differences": {
+    "DAF_minus_total_loss": {
+     "est": -0.00057,
+     "lo": -0.00879,
+     "hi": 0.0076
+    },
+    "DAF_minus_keep": {
+     "est": 0.00932,
+     "lo": -0.00048,
+     "hi": 0.01936
+    },
+    "total_loss_minus_keep": {
+     "est": 0.00989,
+     "lo": -0.00046,
+     "hi": 0.02042
+    },
+    "DAF_minus_same_menu_argmin": {
+     "est": 0.04269,
+     "lo": 0.03229,
+     "hi": 0.05307
+    },
+    "DAF_minus_oracle": {
+     "est": 0.06296,
+     "lo": 0.05208,
+     "hi": 0.07391
+    }
+   },
+   "choice_info": {
+    "b7": {
+     "g0": "B",
+     "f1": "D",
+     "g1": {
+      "tau": 0.9206907537581458,
+      "acquire": "D"
+     },
+     "g_CN0": {
+      "tau": 0.8818136182657699,
+      "acquire": "B"
+     },
+     "choice_freq_g1": {
+      "none": 2563,
+      "B": 0,
+      "C": 0,
+      "D": 990,
+      "BCD": 0
+     },
+     "choice_freq_CN0": {
+      "none": 1617,
+      "B": 1936,
+      "C": 0,
+      "D": 0,
+      "BCD": 0
+     }
+    },
+    "b8": {
+     "g0": "none",
+     "f1": "C",
+     "g1": {
+      "tau": 0.910740699198464,
+      "acquire": "C"
+     },
+     "g_CN0": {
+      "tau": 0.6402246680720507,
+      "acquire": "C"
+     },
+     "choice_freq_g1": {
+      "none": 190,
+      "B": 0,
+      "C": 44,
+      "D": 0,
+      "BCD": 0
+     },
+     "choice_freq_CN0": {
+      "none": 223,
+      "B": 0,
+      "C": 11,
+      "D": 0,
+      "BCD": 0
+     }
+    },
+    "b9": {
+     "g0": "D",
+     "f1": "none",
+     "g1": {
+      "tau": 0.7602781494990998,
+      "acquire": "B"
+     },
+     "g_CN0": {
+      "tau": 0.805158140101496,
+      "acquire": "D"
+     },
+     "choice_freq_g1": {
+      "none": 394,
+      "B": 16,
+      "C": 0,
+      "D": 0,
+      "BCD": 0
+     },
+     "choice_freq_CN0": {
+      "none": 379,
+      "B": 0,
+      "C": 0,
+      "D": 31,
+      "BCD": 0
+     }
+    },
+    "b10": {
+     "g0": "none",
+     "f1": "none",
+     "g1": {
+      "tau": 0.6489763249870123,
+      "acquire": "B"
+     },
+     "g_CN0": {
+      "tau": 0.7185497428297527,
+      "acquire": "B"
+     },
+     "choice_freq_g1": {
+      "none": 2805,
+      "B": 735,
+      "C": 0,
+      "D": 0,
+      "BCD": 0
+     },
+     "choice_freq_CN0": {
+      "none": 2283,
+      "B": 1257,
+      "C": 0,
+      "D": 0,
+      "BCD": 0
+     }
+    }
+   }
+  }
+ },
+ "checks": {
+  "identity_max_abs_error_audit": 2.220446049250313e-16,
+  "identity_ok": true,
+  "leakage_check_ok": null,
+  "scaler_train_only_ok": null,
+  "inputs": "128 sensor features only (no batch id, no concentration)",
+  "convergence_warnings": 0
+ }
+}

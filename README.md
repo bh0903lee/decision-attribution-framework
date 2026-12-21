@@ -16,8 +16,15 @@ maps one to the other.
 
 Authors: Byounghwa Lee (Electronics and Telecommunications Research Institute) and Kyungwon Kim (Incheon National University,
 corresponding author). Paper: "A decision attribution framework for identifying the sources of gains from model upgrades in
-measure-then-decide decision support systems" (manuscript submitted to Knowledge-Based Systems). This is release v1.0;
+measure-then-decide decision support systems" (manuscript submitted to Knowledge-Based Systems). This is release v1.1;
 table, figure and section numbers refer to the submitted manuscript and its Supplementary Material.
+
+Release v1.1 adds to v1.0, whose files are unchanged: the gas-sensor array with the classifier settings tuned in time
+order (`gas/tune_run.py`, `gas/build_losses.py`, outputs in `results/gas_tuning/`; Table 8 of the main text and Table S36),
+and the comparison with Shapley values and an ablation path (`daf/attribution_baselines.py`,
+`results/attribution_baselines.json`; Table 11 and Section 9.3 of the main text). The gas outputs of v1.0
+(`results/gas.json`, `results/gas_draws.json`, `results/gas_rolling.json`) are those of the fixed classifier settings,
+which the paper now reports in Table S45 of the Supplementary Material.
 
 ## Requirements
 
@@ -43,9 +50,9 @@ table, figure and section numbers refer to the submitted manuscript and its Supp
 | `data/processed/` | Processed real-data instances (Online Retail II, Sales Transactions Weekly; `*_prelim_instances.json`: windows admitted by the pre-decision eligibility rule). The C-MAPSS instances and the grocery and M5 windows are not included; they are generated locally from the NASA files, the downloaded Hierarchical Sales Data file and the M5 competition files (`DATA_NOTICE.md`) |
 | `scripts/` | Experiment runner, value checks, processed-data builders, download script of the grocery file, extract builders |
 | `analysis/` | One analysis script per experiment, plus the descriptive scripts, the scripts of Part C of the Supplementary Material (grocery, distribution-free order, full record) and the computing-time benchmark (`runtime_benchmark.py`) |
-| `daf/` | DAF report generator with the rule table (`daf_report.py`, `RULE_TABLE.md`), loader of the per-window losses (`rows_loader.py`), the reports of the demand audits, the readings across settings, audit to deployment and transfer, and the readings of the second decision structure |
-| `gas/` | Gas-sensor array: parser of the downloaded file, model fitting, audit and deployment |
-| `results/` | Analysis outputs used by the paper (`results/family_A/`: model family A, section Two incumbent model families) |
+| `daf/` | DAF report generator with the rule table (`daf_report.py`, `RULE_TABLE.md`), loader of the per-window losses (`rows_loader.py`), the reports of the demand audits, the readings across settings, audit to deployment and transfer, the readings of the second decision structure, and the comparison with Shapley values and an ablation path (`attribution_baselines.py`) |
+| `gas/` | Gas-sensor array: parser of the downloaded file, model fitting with fixed settings (`run.py`) and with settings tuned in time order (`tune_run.py`, `build_losses.py`), audit and deployment |
+| `results/` | Analysis outputs used by the paper (`results/family_A/`: model family A, section Two incumbent model families; `results/gas_tuning/`: gas-sensor array with tuned settings, section Gas-sensor array) |
 | `cohort/` | Pre-decision cohort analysis (own code, configurations and tests) |
 | `calendar_sensitivity/` | Retail calendar sensitivity analysis (own code, configuration and tests) |
 | `tests/` | Tests of the core package |
@@ -490,6 +497,7 @@ python daf/stability.py --runs RUNS --out OUT/stability.json                 # r
 python daf/audit_deploy.py --runs RUNS --out OUT/audit_deploy.json --workers 8   # audit to deployment, transfer (about 5 min)
 python daf/audit_deploy_ext.py --runs RUNS --out OUT/audit_deploy_ext.json --workers 9   # M5 TX_1 and WI_1, nested menus (about 5 min)
 python daf/decision_structure_readings.py --out OUT/order_cost_readings.json   # from results/order_cost.json
+python daf/attribution_baselines.py --runs RUNS --runs-family-a RUNS_A --out OUT/attribution_baselines.json   # Table 11 (seconds)
 ```
 
 `run_reports.py` stops without writing if a crossed effect differs from `cost_ratio_sensitivity.json`,
@@ -512,9 +520,12 @@ equals the DAF recommendation in every resample. In Table S39 and Fig. 6, paper 
 | Fig. 6 and Table 7 (transfer); Section 7.3; Supplementary Material, Section D.7, Table S38 and Fig. S8 | `audit_deploy.json` (`temporal`, `transfer`) | `daf/audit_deploy.py` |
 | Fig. 6 (M5 TX_1, WI_1; nested menus 1, 2 and 3 of panels a and c); Section 7.3 (TX_1, WI_1; nested menus); Supplementary Material, Section D.7, Tables S38 (TX_1, WI_1) and S39 and Fig. S8 (TX_1, WI_1) | `audit_deploy_ext.json` (`temporal`) | `daf/audit_deploy_ext.py` |
 | Readings of Table S26 (Supplementary Material, Section C.6) | `order_cost_readings.json` | `daf/decision_structure_readings.py` |
-| Table 8; Section 7.4; Supplementary Material, Section D.5 (20 calibration draws) | `gas_draws.json` (`by_price`: 0.005, 0.01) | `gas/analyze_draws.py` (section Gas-sensor array) |
-| Supplementary Material, Section D.5 and Table S36 (first calibration draw) | `gas.json` (`main`: price 0.005; `full_by_price`: 0.01) | `gas/analyze.py` (section Gas-sensor array) |
-| Section 7.4; Supplementary Material, Section D.5, Rolling audits | `gas_rolling.json` (`by_price`) | `gas/rolling.py` (section Gas-sensor array) |
+| Table 8; Section 7.4; Supplementary Material, Section D.5 (settings tuned in time order, 20 calibration draws) | `gas_tuning/gas_draws_tuned.json` (`by_price`: 0.005, 0.01) | `gas/tune_run.py`, `gas/build_losses.py`, `gas/analyze_draws.py` (section Gas-sensor array) |
+| Supplementary Material, Section D.5 and Table S36 (tuned settings, first calibration draw) | `gas_tuning/gas_first_draw_tuned.json` (`main`: price 0.005; `full_by_price`: 0.01) | `gas/analyze.py` on the tuned losses (section Gas-sensor array) |
+| Supplementary Material, Section D.5, Rolling audits (tuned settings) | `gas_tuning/gas_rolling_tuned.json` (`by_price`) | `gas/rolling.py` on the tuned losses |
+| Supplementary Material, Section D.5, Hyperparameters tuned in time order (settings chosen, errors on the audit batch) and the second tuning scheme | `gas_tuning/tuning_summary.json`, `gas_tuning/grid_meta.json`; `gas_tuning/gas_draws_tuned_shared.json` | `gas/tune_run.py`, `gas/build_losses.py`, `gas/analyze_draws.py` |
+| Supplementary Material, Section D.5, Fixed settings, and Table S45 | `gas_draws.json` (`by_price`), `gas.json`, `gas_rolling.json` (fixed settings, release v1.0); the fixed settings evaluated inside the tuning grid: `gas_tuning/gas_draws_default.json`, `gas_tuning/gas_rolling_default.json` | `gas/run.py`, `gas/analyze.py`, `gas/analyze_draws.py`, `gas/rolling.py` (section Gas-sensor array) |
+| Table 11 and Section 9.3 of the main text (Shapley values and greedy ablation path; interaction on four sources under both model families) | `attribution_baselines.json` (`table_11`, `interaction_all_sources`) | `daf/attribution_baselines.py --runs RUNS --runs-family-a RUNS_A` (seconds) |
 | Supplementary Material, Section D.6 and Table S37 | `runtime.json` | `analysis/runtime_benchmark.py` |
 
 Table 7 (both model families) takes the transfer means from `audit_deploy.json` (`transfer`) and the intervals from the
@@ -620,7 +631,9 @@ cores of an AMD EPYC 9355 processor; times on other hardware differ.
 
 The gas-sensor analysis (Section 7.4 of the main text; Supplementary Material, Section D.5) uses the UCI Gas Sensor Array
 Drift at Different Concentrations data (CC BY 4.0), which are downloaded by an included script and not redistributed
-(`DATA_NOTICE.md`). Its result file `results/gas.json` holds the audit of batch 7, the deployment on batches 8 to 10 and the
+(`DATA_NOTICE.md`). The paper reports the classifiers with settings tuned in time order (Table 8 of the main text, Table
+S36; subsection Settings tuned in time order below) and, in Table S45 of the Supplementary Material, with fixed settings.
+The chain below gives the fixed settings. Its result file `results/gas.json` holds the audit of batch 7, the deployment on batches 8 to 10 and the
 policies at the prices 0.005 and 0.01 per sensor read for one draw of the calibration exposures; `results/gas_draws.json`
 holds the same policies over 20 draws. The chain (about a minute each with 8 workers):
 
@@ -651,6 +664,33 @@ readings of the means use this second interval (`ci95_two_stage`, recorded as `c
 With scikit-learn 1.5.2 the output equals `results/gas_draws.json`.
 `gas/rolling.py` audits each of batches 7, 8 and 9 for each draw and deploys each policy's choice on the next batch; its
 output equals `results/gas_rolling.json`.
+
+### Settings tuned in time order
+
+`gas/tune_run.py` fits every model of `gas/run.py` (20 draws, batches 5 to 10, five candidates) with every setting of two
+grids: the inverse regularization strength C in {1, 0.01, 0.1, 10, 100} of the logistic regression, and C in
+{10, 1, 100, 1000} with the kernel width gamma in {1, 0.1, 0.3, 3}/p of the support vector machine (p standardized
+features; gamma = 1/p is the scikit-learn default `scale`); the first entry of each grid is the fixed setting of
+`gas/run.py`. `gas/build_losses.py` writes one losses file per protocol in the format of `gas/run.py`: `tuned` (Table 8),
+in which every fit for batch u uses the setting with the lowest error on batch u-1 of the model fitted before batch u-1
+(ties to the earlier grid entry), `tuned_shared` (the second tuning scheme of Section D.5) and `default` (the fixed
+settings inside the grid). The analyses of the chain above then run on these files unchanged:
+
+```
+python gas/tune_run.py --data WORK/gas270.npz --out WORK/grid.npz --meta WORK/grid_meta.json --n-jobs 32   # 12,600 fits (about 20 minutes with 32 workers)
+python gas/build_losses.py --grid WORK/grid.npz --grid-meta WORK/grid_meta.json --work WORK --summary OUT/tuning_summary.json
+for p in tuned tuned_shared default; do
+  python gas/analyze_draws.py --losses WORK/losses_$p.npz --meta WORK/meta_$p.json --data WORK/gas270.npz --out OUT/gas_draws_$p.json --workers 8
+  python gas/rolling.py --losses WORK/losses_$p.npz --meta WORK/meta_$p.json --out OUT/gas_rolling_$p.json
+done
+python gas/analyze.py --losses WORK/losses_tuned.npz --meta WORK/meta_tuned.json --out OUT/gas_first_draw_tuned.json   # Table S36
+```
+
+With scikit-learn 1.5.2 the outputs equal the files of `results/gas_tuning/`. In the losses files of the tuning grid the
+leakage and scaler checks of `gas/run.py` are not repeated (`leakage_check_ok` and `scaler_train_only_ok` are null); the
+fits use the split and features of `gas/run.py`. The fixed settings evaluated inside the grid (`default`) give the same
+readings as `results/gas_draws.json` with nearly the same values, a few predictions of the logistic regression differing
+between the two runs (Supplementary Material, Section D.5, Fixed settings).
 
 ## Second decision structure and fixed measurement
 
