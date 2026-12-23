@@ -1,4 +1,4 @@
-"""From audit to deployment (Section 7.3 and Fig. 6 of the main text; Supplementary Material, Section D.7 and Tables S38 and S43), and transfer of the gift retail audit (Table 7).
+"""From audit to deployment (Section 7.3 and Fig. 5 of the main text; Supplementary Material, Section D.7 and Tables S38 and S43), and transfer of the gift retail audit (Table 7).
 
 Design: the windows of a source are ordered by start week. For each deployment start week s with at least one earlier
 start week, the audit uses all windows with start week < s and the deployment the windows with start week == s; deployment

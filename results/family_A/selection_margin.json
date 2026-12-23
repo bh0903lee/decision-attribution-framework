@@ -1,0 +1,706 @@
+{
+ "description": "Selection stability and margin sensitivity of the recommended system (Section 7.5 of the main text; Supplementary",
+ "family": "A",
+ "deltas_pct_S": [
+  1.0,
+  2.0,
+  3.0,
+  5.0
+ ],
+ "data_sets": {
+  "retail": {
+   "data_set": "gift retail",
+   "family": "A",
+   "level": 0.9875,
+   "n": 4489,
+   "menu": [
+    "fixed last week x N",
+    "fixed last week x NB(10)",
+    "N/N",
+    "NB(10) nominal",
+    "nominal without the trend",
+    "dispersion-only class",
+    "curvature-only class",
+    "fixed last week x C",
+    "N/C",
+    "C/N",
+    "C/C"
+   ],
+   "models": {
+    "fixed last week x N": 1,
+    "fixed last week x NB(10)": 1,
+    "N/N": 1,
+    "NB(10) nominal": 1,
+    "nominal without the trend": 1,
+    "dispersion-only class": 2,
+    "curvature-only class": 3,
+    "fixed last week x C": 6,
+    "N/C": 6,
+    "C/N": 6,
+    "C/C": 6
+   },
+   "delta": {
+    "1": {
+     "recommended": "fixed last week x C",
+     "models": 6,
+     "total_status": "gain",
+     "primary_reading": "decision model",
+     "safe_set": [
+      "fixed last week x N",
+      "fixed last week x NB(10)",
+      "N/N",
+      "NB(10) nominal",
+      "dispersion-only class",
+      "curvature-only class",
+      "fixed last week x C",
+      "N/C",
+      "C/N",
+      "C/C"
+     ],
+     "lowest": "N/C"
+    },
+    "2": {
+     "recommended": "fixed last week x NB(10)",
+     "models": 1,
+     "total_status": "gain",
+     "primary_reading": "decision model",
+     "safe_set": [
+      "fixed last week x N",
+      "fixed last week x NB(10)",
+      "N/N",
+      "NB(10) nominal",
+      "dispersion-only class",
+      "curvature-only class",
+      "fixed last week x C",
+      "N/C",
+      "C/N",
+      "C/C"
+     ],
+     "lowest": "N/C"
+    },
+    "3": {
+     "recommended": "fixed last week x NB(10)",
+     "models": 1,
+     "total_status": "gain",
+     "primary_reading": "order-dependent",
+     "safe_set": [
+      "fixed last week x N",
+      "fixed last week x NB(10)",
+      "N/N",
+      "NB(10) nominal",
+      "dispersion-only class",
+      "curvature-only class",
+      "fixed last week x C",
+      "N/C",
+      "C/N",
+      "C/C"
+     ],
+     "lowest": "N/C"
+    },
+    "5": {
+     "recommended": "fixed last week x NB(10)",
+     "models": 1,
+     "total_status": "gain within margin",
+     "primary_reading": "joint replacement",
+     "safe_set": [
+      "fixed last week x N",
+      "fixed last week x NB(10)",
+      "N/N",
+      "NB(10) nominal",
+      "dispersion-only class",
+      "curvature-only class",
+      "fixed last week x C",
+      "N/C",
+      "C/N",
+      "C/C"
+     ],
+     "lowest": "N/C"
+    }
+   },
+   "inner_on_full_sample": "fixed last week x NB(10)",
+   "stability": {
+    "point": "fixed last week x NB(10)",
+    "resamples": 10000,
+    "inner": 2000,
+    "seed": 20261222,
+    "clusters": 1842,
+    "share_same_system": 0.816,
+    "share_same_model_count": 0.816,
+    "shares": {
+     "fixed last week x NB(10)": 0.816,
+     "fixed last week x C": 0.184
+    },
+    "model_count_shares": {
+     "1": 0.816,
+     "6": 0.184
+    },
+    "seconds": 43.9
+   }
+  },
+  "stw": {
+   "data_set": "weekly sales",
+   "family": "A",
+   "level": 0.95,
+   "n": 1554,
+   "menu": [
+    "fixed last week x N",
+    "fixed last week x NB(10)",
+    "N/N",
+    "NB(10) nominal",
+    "nominal without the trend",
+    "dispersion-only class",
+    "curvature-only class",
+    "fixed last week x C",
+    "N/C",
+    "C/N",
+    "C/C"
+   ],
+   "models": {
+    "fixed last week x N": 1,
+    "fixed last week x NB(10)": 1,
+    "N/N": 1,
+    "NB(10) nominal": 1,
+    "nominal without the trend": 1,
+    "dispersion-only class": 2,
+    "curvature-only class": 3,
+    "fixed last week x C": 6,
+    "N/C": 6,
+    "C/N": 6,
+    "C/C": 6
+   },
+   "delta": {
+    "1": {
+     "recommended": "dispersion-only class",
+     "models": 2,
+     "total_status": "harm",
+     "primary_reading": "decision model",
+     "safe_set": [
+      "fixed last week x N",
+      "N/N",
+      "dispersion-only class",
+      "C/N"
+     ],
+     "lowest": "dispersion-only class"
+    },
+    "2": {
+     "recommended": "nominal without the trend",
+     "models": 1,
+     "total_status": "harm",
+     "primary_reading": "decision model",
+     "safe_set": [
+      "fixed last week x N",
+      "N/N",
+      "nominal without the trend",
+      "dispersion-only class",
+      "C/N"
+     ],
+     "lowest": "nominal without the trend"
+    },
+    "3": {
+     "recommended": "nominal without the trend",
+     "models": 1,
+     "total_status": "harm",
+     "primary_reading": "decision model",
+     "safe_set": [
+      "fixed last week x N",
+      "N/N",
+      "nominal without the trend",
+      "dispersion-only class",
+      "C/N"
+     ],
+     "lowest": "nominal without the trend"
+    },
+    "5": {
+     "recommended": "nominal without the trend",
+     "models": 1,
+     "total_status": "harm within margin",
+     "primary_reading": "joint replacement",
+     "safe_set": [
+      "fixed last week x N",
+      "fixed last week x NB(10)",
+      "N/N",
+      "NB(10) nominal",
+      "nominal without the trend",
+      "dispersion-only class",
+      "curvature-only class",
+      "C/N"
+     ],
+     "lowest": "nominal without the trend"
+    }
+   },
+   "inner_on_full_sample": "nominal without the trend",
+   "stability": {
+    "point": "nominal without the trend",
+    "resamples": 10000,
+    "inner": 2000,
+    "seed": 20261223,
+    "clusters": 536,
+    "share_same_system": 0.5659,
+    "share_same_model_count": 0.767,
+    "shares": {
+     "nominal without the trend": 0.5659,
+     "dispersion-only class": 0.233,
+     "fixed last week x N": 0.201,
+     "fixed last week x NB(10)": 0.0001
+    },
+    "model_count_shares": {
+     "1": 0.767,
+     "2": 0.233
+    },
+    "seconds": 13.8
+   }
+  },
+  "grocery": {
+   "data_set": "grocery",
+   "family": "A",
+   "level": 0.95,
+   "n": 1722,
+   "menu": [
+    "fixed last week x N",
+    "fixed last week x NB(10)",
+    "N/N",
+    "NB(10) nominal",
+    "nominal without the trend",
+    "dispersion-only class",
+    "curvature-only class",
+    "fixed last week x C",
+    "N/C",
+    "C/N",
+    "C/C"
+   ],
+   "models": {
+    "fixed last week x N": 1,
+    "fixed last week x NB(10)": 1,
+    "N/N": 1,
+    "NB(10) nominal": 1,
+    "nominal without the trend": 1,
+    "dispersion-only class": 2,
+    "curvature-only class": 3,
+    "fixed last week x C": 6,
+    "N/C": 6,
+    "C/N": 6,
+    "C/C": 6
+   },
+   "delta": {
+    "1": {
+     "recommended": "fixed last week x NB(10)",
+     "models": 1,
+     "total_status": "not detectable",
+     "primary_reading": "none",
+     "safe_set": [
+      "fixed last week x N",
+      "fixed last week x NB(10)",
+      "N/N",
+      "NB(10) nominal",
+      "dispersion-only class",
+      "curvature-only class",
+      "C/N"
+     ],
+     "lowest": "fixed last week x NB(10)"
+    },
+    "2": {
+     "recommended": "fixed last week x NB(10)",
+     "models": 1,
+     "total_status": "not detectable",
+     "primary_reading": "none",
+     "safe_set": [
+      "fixed last week x N",
+      "fixed last week x NB(10)",
+      "N/N",
+      "NB(10) nominal",
+      "dispersion-only class",
+      "curvature-only class",
+      "C/N"
+     ],
+     "lowest": "fixed last week x NB(10)"
+    },
+    "3": {
+     "recommended": "fixed last week x N",
+     "models": 1,
+     "total_status": "equivalent",
+     "primary_reading": "none",
+     "safe_set": [
+      "fixed last week x N",
+      "fixed last week x NB(10)",
+      "N/N",
+      "NB(10) nominal",
+      "dispersion-only class",
+      "curvature-only class",
+      "fixed last week x C",
+      "N/C",
+      "C/N",
+      "C/C"
+     ],
+     "lowest": "fixed last week x NB(10)"
+    },
+    "5": {
+     "recommended": "fixed last week x N",
+     "models": 1,
+     "total_status": "equivalent",
+     "primary_reading": "none",
+     "safe_set": [
+      "fixed last week x N",
+      "fixed last week x NB(10)",
+      "N/N",
+      "NB(10) nominal",
+      "dispersion-only class",
+      "curvature-only class",
+      "fixed last week x C",
+      "N/C",
+      "C/N",
+      "C/C"
+     ],
+     "lowest": "fixed last week x NB(10)"
+    }
+   },
+   "inner_on_full_sample": "fixed last week x NB(10)",
+   "stability": {
+    "point": "fixed last week x NB(10)",
+    "resamples": 10000,
+    "inner": 2000,
+    "seed": 20261224,
+    "clusters": 117,
+    "share_same_system": 0.7389,
+    "share_same_model_count": 0.9962,
+    "shares": {
+     "fixed last week x NB(10)": 0.7389,
+     "fixed last week x N": 0.257,
+     "curvature-only class": 0.0031,
+     "dispersion-only class": 0.0007,
+     "N/N": 0.0003
+    },
+    "model_count_shares": {
+     "1": 0.9962,
+     "2": 0.0007,
+     "3": 0.0031
+    },
+    "seconds": 6.2
+   }
+  },
+  "m5": {
+   "data_set": "M5 CA_1",
+   "family": "A",
+   "level": 0.95,
+   "n": 3029,
+   "menu": [
+    "fixed last week x N",
+    "fixed last week x NB(10)",
+    "N/N",
+    "NB(10) nominal",
+    "nominal without the trend",
+    "dispersion-only class",
+    "curvature-only class",
+    "fixed last week x C",
+    "N/C",
+    "C/N",
+    "C/C"
+   ],
+   "models": {
+    "fixed last week x N": 1,
+    "fixed last week x NB(10)": 1,
+    "N/N": 1,
+    "NB(10) nominal": 1,
+    "nominal without the trend": 1,
+    "dispersion-only class": 2,
+    "curvature-only class": 3,
+    "fixed last week x C": 6,
+    "N/C": 6,
+    "C/N": 6,
+    "C/C": 6
+   },
+   "delta": {
+    "1": {
+     "recommended": "dispersion-only class",
+     "models": 2,
+     "total_status": "harm",
+     "primary_reading": "decision model",
+     "safe_set": [
+      "fixed last week x N",
+      "N/N",
+      "dispersion-only class",
+      "C/N"
+     ],
+     "lowest": "dispersion-only class"
+    },
+    "2": {
+     "recommended": "fixed last week x N",
+     "models": 1,
+     "total_status": "harm within margin",
+     "primary_reading": "joint replacement",
+     "safe_set": [
+      "fixed last week x N",
+      "fixed last week x NB(10)",
+      "N/N",
+      "NB(10) nominal",
+      "dispersion-only class",
+      "curvature-only class",
+      "C/N"
+     ],
+     "lowest": "dispersion-only class"
+    },
+    "3": {
+     "recommended": "fixed last week x N",
+     "models": 1,
+     "total_status": "harm within margin",
+     "primary_reading": "joint replacement",
+     "safe_set": [
+      "fixed last week x N",
+      "fixed last week x NB(10)",
+      "N/N",
+      "NB(10) nominal",
+      "dispersion-only class",
+      "curvature-only class",
+      "C/N"
+     ],
+     "lowest": "dispersion-only class"
+    },
+    "5": {
+     "recommended": "fixed last week x N",
+     "models": 1,
+     "total_status": "equivalent",
+     "primary_reading": "none",
+     "safe_set": [
+      "fixed last week x N",
+      "fixed last week x NB(10)",
+      "N/N",
+      "NB(10) nominal",
+      "dispersion-only class",
+      "curvature-only class",
+      "fixed last week x C",
+      "N/C",
+      "C/N",
+      "C/C"
+     ],
+     "lowest": "dispersion-only class"
+    }
+   },
+   "inner_on_full_sample": "fixed last week x N",
+   "stability": {
+    "point": "fixed last week x N",
+    "resamples": 10000,
+    "inner": 2000,
+    "seed": 20261225,
+    "clusters": 325,
+    "share_same_system": 0.734,
+    "share_same_model_count": 0.904,
+    "shares": {
+     "fixed last week x N": 0.734,
+     "fixed last week x NB(10)": 0.17,
+     "dispersion-only class": 0.096
+    },
+    "model_count_shares": {
+     "1": 0.904,
+     "2": 0.096
+    },
+    "seconds": 9.4
+   }
+  },
+  "TX_1": {
+   "data_set": "M5 TX_1",
+   "family": "A",
+   "level": 0.95,
+   "n": 2696,
+   "menu": [
+    "fixed last week x N",
+    "fixed last week x NB(10)",
+    "N/N",
+    "NB(10) nominal",
+    "nominal without the trend",
+    "fixed last week x C",
+    "N/C",
+    "C/N",
+    "C/C"
+   ],
+   "models": {
+    "fixed last week x N": 1,
+    "fixed last week x NB(10)": 1,
+    "N/N": 1,
+    "NB(10) nominal": 1,
+    "nominal without the trend": 1,
+    "fixed last week x C": 6,
+    "N/C": 6,
+    "C/N": 6,
+    "C/C": 6
+   },
+   "delta": {
+    "1": {
+     "recommended": "fixed last week x N",
+     "models": 1,
+     "total_status": "harm",
+     "primary_reading": "decision model",
+     "safe_set": [
+      "fixed last week x N",
+      "N/N",
+      "C/N"
+     ],
+     "lowest": "fixed last week x N"
+    },
+    "2": {
+     "recommended": "fixed last week x N",
+     "models": 1,
+     "total_status": "harm within margin",
+     "primary_reading": "joint replacement",
+     "safe_set": [
+      "fixed last week x N",
+      "fixed last week x NB(10)",
+      "N/N",
+      "NB(10) nominal",
+      "C/N"
+     ],
+     "lowest": "fixed last week x N"
+    },
+    "3": {
+     "recommended": "fixed last week x N",
+     "models": 1,
+     "total_status": "harm within margin",
+     "primary_reading": "joint replacement",
+     "safe_set": [
+      "fixed last week x N",
+      "fixed last week x NB(10)",
+      "N/N",
+      "NB(10) nominal",
+      "C/N"
+     ],
+     "lowest": "fixed last week x N"
+    },
+    "5": {
+     "recommended": "fixed last week x N",
+     "models": 1,
+     "total_status": "equivalent",
+     "primary_reading": "none",
+     "safe_set": [
+      "fixed last week x N",
+      "fixed last week x NB(10)",
+      "N/N",
+      "NB(10) nominal",
+      "fixed last week x C",
+      "N/C",
+      "C/N",
+      "C/C"
+     ],
+     "lowest": "fixed last week x N"
+    }
+   },
+   "inner_on_full_sample": "fixed last week x N",
+   "stability": {
+    "point": "fixed last week x N",
+    "resamples": 10000,
+    "inner": 2000,
+    "seed": 20261226,
+    "clusters": 309,
+    "share_same_system": 0.8605,
+    "share_same_model_count": 1.0,
+    "shares": {
+     "fixed last week x N": 0.8605,
+     "fixed last week x NB(10)": 0.1395
+    },
+    "model_count_shares": {
+     "1": 1.0
+    },
+    "seconds": 7.2
+   }
+  },
+  "WI_1": {
+   "data_set": "M5 WI_1",
+   "family": "A",
+   "level": 0.95,
+   "n": 2764,
+   "menu": [
+    "fixed last week x N",
+    "fixed last week x NB(10)",
+    "N/N",
+    "NB(10) nominal",
+    "nominal without the trend",
+    "fixed last week x C",
+    "N/C",
+    "C/N",
+    "C/C"
+   ],
+   "models": {
+    "fixed last week x N": 1,
+    "fixed last week x NB(10)": 1,
+    "N/N": 1,
+    "NB(10) nominal": 1,
+    "nominal without the trend": 1,
+    "fixed last week x C": 6,
+    "N/C": 6,
+    "C/N": 6,
+    "C/C": 6
+   },
+   "delta": {
+    "1": {
+     "recommended": "fixed last week x N",
+     "models": 1,
+     "total_status": "harm",
+     "primary_reading": "decision model",
+     "safe_set": [
+      "fixed last week x N",
+      "N/N",
+      "C/N"
+     ],
+     "lowest": "fixed last week x N"
+    },
+    "2": {
+     "recommended": "fixed last week x N",
+     "models": 1,
+     "total_status": "harm",
+     "primary_reading": "decision model",
+     "safe_set": [
+      "fixed last week x N",
+      "fixed last week x NB(10)",
+      "N/N",
+      "NB(10) nominal",
+      "C/N"
+     ],
+     "lowest": "fixed last week x NB(10)"
+    },
+    "3": {
+     "recommended": "fixed last week x N",
+     "models": 1,
+     "total_status": "harm within margin",
+     "primary_reading": "joint replacement",
+     "safe_set": [
+      "fixed last week x N",
+      "fixed last week x NB(10)",
+      "N/N",
+      "NB(10) nominal",
+      "C/N"
+     ],
+     "lowest": "fixed last week x NB(10)"
+    },
+    "5": {
+     "recommended": "fixed last week x N",
+     "models": 1,
+     "total_status": "harm within margin",
+     "primary_reading": "joint replacement",
+     "safe_set": [
+      "fixed last week x N",
+      "fixed last week x NB(10)",
+      "N/N",
+      "NB(10) nominal",
+      "C/N"
+     ],
+     "lowest": "fixed last week x NB(10)"
+    }
+   },
+   "inner_on_full_sample": "fixed last week x NB(10)",
+   "stability": {
+    "point": "fixed last week x N",
+    "resamples": 10000,
+    "inner": 2000,
+    "seed": 20261227,
+    "clusters": 321,
+    "share_same_system": 0.5794,
+    "share_same_model_count": 1.0,
+    "shares": {
+     "fixed last week x N": 0.5794,
+     "fixed last week x NB(10)": 0.4206
+    },
+    "model_count_shares": {
+     "1": 1.0
+    },
+    "seconds": 7.3
+   }
+  }
+ }
+}

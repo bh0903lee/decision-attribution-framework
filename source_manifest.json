@@ -10,7 +10,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "3d2dff430c6392e93d058bdfc346c98948c5aa9c0aff609fd97a3d6efbf368d0"
+      "sha256": "7f322dad6c05f65ddc44117d2a0ea67dc8f38c8f1513f626e599c8ba15d300a2"
     },
     {
       "path": "analysis/analyze_class_weight_learning.py",
@@ -438,15 +438,15 @@
     },
     {
       "path": "daf/attribution_baselines.py",
-      "sha256": "64315ff5223d5d80ebcb405d746c71ec9216ec7e4fa044b6a87d0f94f18e3062"
+      "sha256": "2664a6442f9aa622b33f243ffd07385bea4ce5321d77a74fda41b0d51baac38f"
     },
     {
       "path": "daf/audit_deploy.py",
-      "sha256": "523b5ec54f1161dd6a70cd1aead1fb979766fef77e9f5b6b26b98dba34111467"
+      "sha256": "3865c95b11362456a6ea34d6ea81efdb5b0437aab4461de8f6ca2e19b9119107"
     },
     {
       "path": "daf/audit_deploy_ext.py",
-      "sha256": "4f8b1cbdc64ac57549b5a6e824c5dbf893e868b942650614c0f008066901a14c"
+      "sha256": "47edec454a4e705c166d3e7629243006c9d2cf96050f4097a69ded69cc244e5a"
     },
     {
       "path": "daf/daf_report.py",
@@ -463,6 +463,10 @@
     {
       "path": "daf/run_reports.py",
       "sha256": "cd71df3bcb776d81ea83ad00dfaa2d546bdc1b980fe1e65219408bd84e944fe7"
+    },
+    {
+      "path": "daf/selection_margin.py",
+      "sha256": "dce95626e53b6f2298d7f7dc564fa9db35563c7858ce6b742916b006241204be"
     },
     {
       "path": "daf/stability.py",
@@ -538,7 +542,7 @@
     },
     {
       "path": "pyproject.toml",
-      "sha256": "ffda006d0e24410c5bd914a8efa7f7d63549c9df433f202a1151be8e2e75b8cf"
+      "sha256": "e35a61ae5d7cd178c2c7e80db8d86c9e3b9e15e06590d10467636f0dc6bc182d"
     },
     {
       "path": "requirements.lock",

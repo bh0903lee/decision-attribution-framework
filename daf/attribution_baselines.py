@@ -1,7 +1,7 @@
-"""Shapley values and a greedy ablation path on the four crossed systems, against the DAF contrasts (Table 11 and
+"""Shapley values and a greedy ablation path on the four crossed systems, against the DAF contrasts (Table 9 and
 Section 9.3 of the main text).
 
-Part 1 (Table 11): model family B, 4:1 cost ratio, reference prior; gift retail (98.75% intervals) and M5 store CA_1 (95%).
+Part 1 (Table 9): model family B, 4:1 cost ratio, reference prior; gift retail (98.75% intervals) and M5 store CA_1 (95%).
 Same per-window losses, loss scale S, product clusters, resamples (B = 10,000) and seed as the DAF reports
 (daf/run_reports.py). Shapley value of a module = mean of its two conditional effects (Shorrocks 2013): decision
 (D_N + D_C)/2, measurement (G_N + G_C)/2. Greedy ablation path (Fawcett and Hoos 2016): from N/N, exchange first the module

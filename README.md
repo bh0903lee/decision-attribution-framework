@@ -7,7 +7,7 @@ value-checking archive: the values reported in the tables, figures and text of t
 are stored in the analysis outputs in `results/`, scripts in `scripts/` check selected reported values against them, and the package recomputes these outputs from the per-instance rows (see
 Per-instance rows below) in minutes, the headline real-data contrasts and the synthetic-comparison values from the
 included extracts in seconds, and the per-instance rows from the configurations (CPU-hours). The values of the grocery
-source, which the paper reports with the other demand sources (Tables 5 to 7, 9 and S24 and Figs. 2, 5, 6, S4 and S9, including the
+source, which the paper reports with the other demand sources (Tables 5 to 7, S24, S48 and S49 and Figs. 2, 4, 5, S4 and S9, including the
 audit-to-deployment comparison) and Part C and Table S35 of the Supplementary Material in detail, are stored as aggregates only: its data are downloaded by an included script and not redistributed, and its rows
 regenerate from the raw file (see Grocery source); the same holds for the M5 stores and, for the raw data, the gas-sensor array
 (M5 source, Gas-sensor array). Code that typesets tables or draws figures is not included. The paper
@@ -16,15 +16,19 @@ maps one to the other.
 
 Authors: Byounghwa Lee (Electronics and Telecommunications Research Institute) and Kyungwon Kim (Incheon National University,
 corresponding author). Paper: "A decision attribution framework for identifying the sources of gains from model upgrades in
-measure-then-decide decision support systems" (manuscript submitted to Knowledge-Based Systems). This is release v1.1;
+measure-then-decide decision support systems" (manuscript submitted to Knowledge-Based Systems). This is release v1.2;
 table, figure and section numbers refer to the submitted manuscript and its Supplementary Material.
 
-Release v1.1 adds to v1.0, whose files are unchanged: the gas-sensor array with the classifier settings tuned in time
-order (`gas/tune_run.py`, `gas/build_losses.py`, outputs in `results/gas_tuning/`; Table 8 of the main text and Table S36),
-and the comparison with Shapley values and an ablation path (`daf/attribution_baselines.py`,
-`results/attribution_baselines.json`; Table 11 and Section 9.3 of the main text). The gas outputs of v1.0
-(`results/gas.json`, `results/gas_draws.json`, `results/gas_rolling.json`) are those of the fixed classifier settings,
-which the paper now reports in Table S45 of the Supplementary Material.
+Release v1.2 adds the selection stability and margin sensitivity of the recommended system (`daf/selection_margin.py`,
+`results/selection_margin.json` and `results/family_A/selection_margin.json`; Section 7.5 of the main text and Tables S46
+and S47 of the Supplementary Material) and updates the table, figure and section numbers of this README and of the docstrings of
+`daf/attribution_baselines.py`, `daf/audit_deploy.py` and `daf/audit_deploy_ext.py` to the final manuscript; no code
+changed. Release v1.1 added to v1.0, whose files it left unchanged, the gas-sensor array with
+the classifier settings tuned in time order (`gas/tune_run.py`, `gas/build_losses.py`, outputs in `results/gas_tuning/`;
+Table 8 of the main text and Table S36), and the comparison with Shapley values and an ablation path
+(`daf/attribution_baselines.py`, `results/attribution_baselines.json`; Table 9 and Section 9.3 of the main text). The
+gas outputs of v1.0 (`results/gas.json`, `results/gas_draws.json`, `results/gas_rolling.json`) are those of the fixed
+classifier settings, which the paper reports in Table S45 of the Supplementary Material.
 
 ## Requirements
 
@@ -50,7 +54,7 @@ which the paper now reports in Table S45 of the Supplementary Material.
 | `data/processed/` | Processed real-data instances (Online Retail II, Sales Transactions Weekly; `*_prelim_instances.json`: windows admitted by the pre-decision eligibility rule). The C-MAPSS instances and the grocery and M5 windows are not included; they are generated locally from the NASA files, the downloaded Hierarchical Sales Data file and the M5 competition files (`DATA_NOTICE.md`) |
 | `scripts/` | Experiment runner, value checks, processed-data builders, download script of the grocery file, extract builders |
 | `analysis/` | One analysis script per experiment, plus the descriptive scripts, the scripts of Part C of the Supplementary Material (grocery, distribution-free order, full record) and the computing-time benchmark (`runtime_benchmark.py`) |
-| `daf/` | DAF report generator with the rule table (`daf_report.py`, `RULE_TABLE.md`), loader of the per-window losses (`rows_loader.py`), the reports of the demand audits, the readings across settings, audit to deployment and transfer, the readings of the second decision structure, and the comparison with Shapley values and an ablation path (`attribution_baselines.py`) |
+| `daf/` | DAF report generator with the rule table (`daf_report.py`, `RULE_TABLE.md`), loader of the per-window losses (`rows_loader.py`), the reports of the demand audits, the readings across settings, audit to deployment and transfer, the readings of the second decision structure, the comparison with Shapley values and an ablation path (`attribution_baselines.py`), and the selection stability and margin sensitivity (`selection_margin.py`) |
 | `gas/` | Gas-sensor array: parser of the downloaded file, model fitting with fixed settings (`run.py`) and with settings tuned in time order (`tune_run.py`, `build_losses.py`), audit and deployment |
 | `results/` | Analysis outputs used by the paper (`results/family_A/`: model family A, section Two incumbent model families; `results/gas_tuning/`: gas-sensor array with tuned settings, section Gas-sensor array) |
 | `cohort/` | Pre-decision cohort analysis (own code, configurations and tests) |
@@ -86,9 +90,9 @@ Each value reported in the paper is read from the result file named below. The s
 file: the analysis scripts from the per-instance rows (commands in Recompute the analysis outputs below),
 `verify_headline_rows.py` and `verify_reported_values.py` from the included extracts in seconds.
 `verify_three_source_values.py` compares the printed values of Table S24 of the Supplementary Material, of Tables S32 and S35 and of Part C of the
-Supplementary Material with the result files. Fig. 1 is a schematic. Figs. 3 to 5 and 7 of the main text and Figs. S4, S5 and S9 of the Supplementary Material show gift retail, weekly
-sales, grocery, M5 store CA_1 (Figs. 5, S4 and S9) and the synthetic tasks, Fig. 6 and Figs. S6 and S8 the M5 stores and the audit-to-deployment comparison (section Rule table and audit), and Figs. 2, 3, 6 and S9, Fig. S8 and Tables 5 to 7 and S41 show model families A and B side by side (section Two incumbent model families). Tables 9 and 10 of the main text summarise values that the Supplementary Material
-reports in the sections and tables they cite. The values of Tables 2, 5 (grocery and M5 rows), 8, 6 and 7, of Fig. 2, of Tables S32 and S33 (grocery and M5), S34 and S35 (M5 column) and of Figs. 6 and S6 to S9 (M5 panels), of Table S41 and of Part D of
+Supplementary Material with the result files. Fig. 1 is a schematic. Figs. 3 and 4 of the main text and Figs. S4, S5 and S9 to S11 of the Supplementary Material show gift retail, weekly
+sales, grocery, M5 store CA_1 (Figs. 4, S4 and S9) and the synthetic tasks (Fig. S11), Fig. 5 and Figs. S6 and S8 the M5 stores and the audit-to-deployment comparison (section Rule table and audit), and Figs. 2, 3, 5 and S9, Fig. S8 and Tables 5 to 7 and S41 show model families A and B side by side (section Two incumbent model families). Tables S48 and S49 of the Supplementary Material summarise values that the paper
+reports in the sections and tables they cite. The values of Tables 2, 5 (grocery and M5 rows), 8, 6 and 7, of Fig. 2, of Tables S32 and S33 (grocery and M5), S34 and S35 (M5 column) and of Figs. 5 and S6 to S9 (M5 panels), of Table S41 and of Part D of
 the Supplementary Material are in the files of the section Rule table and audit.
 
 What is recomputed and what is only checked: the results of gift retail, weekly sales, the turbofan benchmark and the
@@ -96,16 +100,16 @@ synthetic tasks are recomputed from per-instance data (shipped extracts, or the 
 grocery source (`grocery.json`, `grocery_dispersion.json` and the grocery entries of `quantile_information_curve.json` and
 `full_record_orders.json`) are checked against the shipped aggregates only, because the grocery windows and rows cannot
 be redistributed; a reader regenerates them with the four steps of the section Grocery source (download, build the
-windows, run, analyse). The grocery source enters the paper (Tables 5 to 7, 9 and S24 and Figs. 2, 6, S4 and S9) and Part C of the Supplementary Material.
+windows, run, analyse). The grocery source enters the paper (Tables 5 to 7, S24, S48 and S49 and Figs. 2, 4, 5, S4 and S9) and Part C of the Supplementary Material.
 
 | Paper item | Values in (`results/`) | Recomputed by |
 |---|---|---|
-| Fig. 7, Table S17 | `transition_map.json` | `analysis/analyze_transition_map_and_public_data.py --synthetic-only` |
+| Fig. S11, Table S17 | `transition_map.json` | `analysis/analyze_transition_map_and_public_data.py --synthetic-only` |
 | Fig. S1, Tables S3 and S4, Fig. S2; gift retail entry of the last row of Table S35 | `public_data.json` | `analysis/analyze_transition_map_and_public_data.py`; H4 also `scripts/verify_headline_rows.py` |
 | Table S5; gift retail rows of Table 5 and gift retail and turbofan columns of Table S32; Figs. 3a and 3b | `crossed_arms.json`, `component_analysis.json` | `analysis/analyze_crossed_arms.py`, `analysis/analyze_components.py`; contrasts also `scripts/verify_headline_rows.py`, interval levels `scripts/verify_reported_values.py`, printed values of Table S32 `scripts/verify_three_source_values.py` |
-| Fig. 4, Table S6 | `crossed_arms.json`, `crossed_arms_factorial.json` | `analysis/analyze_crossed_arms.py`, `analysis/crossed_arms_factorial.py`; Table S6 summaries also `scripts/verify_headline_rows.py` |
+| Fig. S10, Table S6 | `crossed_arms.json`, `crossed_arms_factorial.json` | `analysis/analyze_crossed_arms.py`, `analysis/crossed_arms_factorial.py`; Table S6 summaries also `scripts/verify_headline_rows.py` |
 | Table S8 | `component_analysis.json`, `crossed_arms.json` | `analysis/analyze_components.py`, `analysis/analyze_crossed_arms.py` |
-| Table S7; weekly sales rows of Table 5 and column of Table S32; Table S35 and Fig. 5 | `component_analysis.json`, `dispersion_analysis.json`, `crossed_arms.json`, `public_data.json` | `analysis/analyze_components.py`, `analysis/analyze_dispersion.py`; A1, H9 and H16 to H19 also `scripts/verify_headline_rows.py`, interval levels `scripts/verify_reported_values.py`, printed values of Tables 5 and 8 `scripts/verify_three_source_values.py` |
+| Table S7; weekly sales rows of Table 5 and column of Table S32; Table S35 and Fig. 4 | `component_analysis.json`, `dispersion_analysis.json`, `crossed_arms.json`, `public_data.json` | `analysis/analyze_components.py`, `analysis/analyze_dispersion.py`; A1, H9 and H16 to H19 also `scripts/verify_headline_rows.py`, interval levels `scripts/verify_reported_values.py`, printed values of Tables 5 and 8 `scripts/verify_three_source_values.py` |
 | Table S9; Table S24 | `dispersion_analysis.json`, `estimated_dispersion.json` | `analysis/analyze_dispersion.py`, `analysis/analyze_estimated_dispersion.py`; H20 and H21 also `scripts/verify_headline_rows.py`, rows shared by the two files `scripts/verify_reported_values.py`, printed values of Table S24 `scripts/verify_three_source_values.py` |
 | Table S10 | `dispersion_analysis.json` | `analysis/analyze_dispersion.py` |
 | Table S12 | `estimated_dispersion.json` | `analysis/analyze_estimated_dispersion.py` |
@@ -114,7 +118,7 @@ windows, run, analyse). The grocery source enters the paper (Tables 5 to 7, 9 an
 | Tables S18 and S19, Fig. S3 | `class_weight_learning.json` | `analysis/analyze_class_weight_learning.py` |
 | Table S11 | `target_quantile.json` | `analysis/analyze_target_quantile.py` |
 | Table S15 | `prelim_crossed.json` | `analysis/analyze_prelim_crossed.py`; reading rules, identities, scale bases, counts and the values quoted in the text also `scripts/verify_reported_values.py` |
-| Table 9 (grocery row of the sample selection) and the grocery paragraph of Section B.6 (every grocery window admitted by the pre-decision eligibility rule; descriptive) | `grocery_prelim_crossed.json` | stored aggregate: crossed comparison of the grocery windows built from the downloaded file by the eligibility rule of Table S15 (1,794 windows, 72 not in the main analysis), the models and systems of the crossed comparison unchanged; the windows and rows are not redistributed |
+| Table S48 (grocery row of the sample selection) and the grocery paragraph of Section B.6 (every grocery window admitted by the pre-decision eligibility rule; descriptive) | `grocery_prelim_crossed.json` | stored aggregate: crossed comparison of the grocery windows built from the downloaded file by the eligibility rule of Table S15 (1,794 windows, 72 not in the main analysis), the models and systems of the crossed comparison unchanged; the windows and rows are not redistributed |
 | Grid sensitivity of the curvature-only variant (Supplementary Material, Sections B.3 and A.3) | `curvature_grid_sensitivity.json`, `curvature_grid_sensitivity_rows.json`, `curvature_common_grid.json` | `analysis/curvature_grid_sensitivity.py`; all windows: `analysis/curvature_common_grid_run.py`, `analysis/curvature_common_grid_analyze.py` |
 | Calendar sensitivity (Supplementary Material, Section B.6; Table S42) | `calendar_sensitivity/summary.json` | `calendar_sensitivity/` (see Re-run the experiments); window-weighted figures: `python analysis/calendar_window_weighted.py results/calendar_sensitivity` |
 | Outcome-grid diagnostics (Supplementary Material, Section A.3, "Outcome grids": predictive mass beyond the count cap, omitted-loss bound at retail prior scale 2, Gaussian grid refinement; also the refinement sentence of Section A.4) | `numerical_diagnostics.json` | `analysis/check_numerical_diagnostics.py` (from the processed instances and the stored validation records; no experiment re-run) |
@@ -129,7 +133,7 @@ windows, run, analyse). The grocery source enters the paper (Tables 5 to 7, 9 an
 | Dispersion rule with six initial weeks for every system (Table S24 and Section 7.2 of the main text; Supplementary Material, Section C.3) | `six_initial_weeks.json` | `analysis/six_initial_weeks.py` (from the rows of `configs/six_initial_weeks.json` and the archived two-week rows) |
 | Grocery six-week paragraph of Section C.3, Section C.4 (model family A on grocery and weekly sales), grocery panels of Fig. S4c (six weeks) and Fig. S7l | `gap_checks.json` | `analysis/analyze_gap_checks.py` (from the rows of `configs/grocery_no_seasonal.json`, `configs/weekly_no_seasonal.json`, `configs/grocery_six_initial_weeks.json`, `configs/grocery.json` and `configs/dispersion_analysis.json`) |
 | Grocery rows of Tables S22 and S33 and of Fig. 2, grocery panels of Figs. S7 and S9, Section C.2 (grocery) | `grocery_cost_ratio.json` | `analysis/analyze_grocery_cost_ratio.py` (from the rows of `configs/grocery_cost_ratio.json`, which need the grocery windows; the 4:1 cells must equal `grocery.json`) |
-| Table S22, Section C.2; row "Cost ratio" of Table S42 and the cost-ratio statements of Section 7.5 of the main text | `cost_ratio_sensitivity.json` | `analysis/cost_ratio_sensitivity.py` (from the rows of `configs/cost_ratio_sensitivity.json`; with `--reference results` the 4:1 cells must equal the stored main analyses); printed values `scripts/verify_three_source_values.py` |
+| Table S22, Section C.2; row "Cost ratio" of Table S42 Section 7.5 of the main text and Supplementary Material, Section E.3 | `cost_ratio_sensitivity.json` | `analysis/cost_ratio_sensitivity.py` (from the rows of `configs/cost_ratio_sensitivity.json`; with `--reference results` the 4:1 cells must equal the stored main analyses); printed values `scripts/verify_three_source_values.py` |
 
 `scripts/verify_reported_values.py` recomputes from the per-instance regrets of the synthetic comparison the mean regrets
 and harm fractions of Table S16, the four primary contrasts with their 98.75% intervals (Table S16) and the interaction
@@ -266,8 +270,8 @@ python analysis/grocery_count_tails.py --out OUT/grocery_count_tails.json --work
 | Output | Where the paper uses it |
 |---|---|
 | `fixed_last_week.json` | Tables 6 and S34 and Section 7.2; Table S42 (row "Measurement"); Supplementary Material, Section B.1 ("Measurement fixed at the last candidate week") |
-| `order_cost.json` | Table S42 (row "Order cost"), Section 7.5; Supplementary Material, Section C.6 and Table S26 (readings: `daf/decision_structure_readings.py`, `order_cost_readings.json`) |
-| `synthetic_components.json` | Section 7.6 and Table 10; Supplementary Material, Section B.8 ("Crossed comparison and partial classes in the synthetic tasks") |
+| `order_cost.json` | Table S42 (row "Order cost"); Supplementary Material, Sections C.6 and E.3 and Table S26 (readings: `daf/decision_structure_readings.py`, `order_cost_readings.json`) |
+| `synthetic_components.json` | Section 7.6 and Table S49; Supplementary Material, Section B.8 ("Crossed comparison and partial classes in the synthetic tasks") |
 | `grocery_target_quantile.json` | Supplementary Material, Section B.4, paragraph "Target model and order quantile" (grocery) |
 | `grocery_dispersion_grid.json` | Supplementary Material, Section C.1 |
 | `m5.json` | Tables 4 and S24 (M5 CA_1), Figs. S4 and S7 (M5 CA_1), Sections 7.1 and 7.2; Supplementary Material, Sections A.1 and C.5 and Tables S25 and S35 (M5 CA_1, last row) |
@@ -497,7 +501,7 @@ python daf/stability.py --runs RUNS --out OUT/stability.json                 # r
 python daf/audit_deploy.py --runs RUNS --out OUT/audit_deploy.json --workers 8   # audit to deployment, transfer (about 5 min)
 python daf/audit_deploy_ext.py --runs RUNS --out OUT/audit_deploy_ext.json --workers 9   # M5 TX_1 and WI_1, nested menus (about 5 min)
 python daf/decision_structure_readings.py --out OUT/order_cost_readings.json   # from results/order_cost.json
-python daf/attribution_baselines.py --runs RUNS --runs-family-a RUNS_A --out OUT/attribution_baselines.json   # Table 11 (seconds)
+python daf/attribution_baselines.py --runs RUNS --runs-family-a RUNS_A --out OUT/attribution_baselines.json   # Table 9 (seconds)
 ```
 
 `run_reports.py` stops without writing if a crossed effect differs from `cost_ratio_sensitivity.json`,
@@ -508,7 +512,7 @@ the default is the 23 cells of Table S40); `audit_deploy.py` checks its vectoris
 at every audit step and against a loop implementation on the first two resamples. `audit_deploy_ext.py` uses the
 functions of `audit_deploy.py` unchanged, so its gift retail, grocery and CA_1 policies equal `audit_deploy.json`; it
 checks its recommendation against `daf_report.audit` at every audit step and that the recommendation on the full menu D
-equals the DAF recommendation in every resample. In Table S39 and Fig. 6, paper menus 1, 2 and 3 correspond to stored menus B, C and D
+equals the DAF recommendation in every resample. In Table S39 and Fig. 5, paper menus 1, 2 and 3 correspond to stored menus B, C and D
 (`nested_menus` in `audit_deploy_ext.json`), respectively; stored menu A holds the two complete systems only.
 
 | Paper item | Values in (`results/`) | Recomputed by |
@@ -516,16 +520,17 @@ equals the DAF recommendation in every resample. In Table S39 and Fig. 6, paper 
 | Tables 5 (grocery and M5 CA_1 rows), S32 and S33 (grocery and M5 CA_1) and S35 (M5 CA_1 column); Figs. 2, 3c, S6, S7 and S9 (CA_1); Tables 6 and S34 (mean losses: `mean_loss_over_S`; scored measurement rule minus last candidate week and reading: `reference_rule`, per source at 4:1); Supplementary Material, Sections D.1 and D.2 and Tables S25 (intervals of the contrasts that the M5 CA_1 report also gives) and S30 | `daf_reports.json` | `daf/run_reports.py` |
 | Tables 5, 6, S32 and S34 and Figs. 2 and S6 (M5 TX_1, WI_1); Supplementary Material, Section D.3 and Table S31 (TX_1, WI_1; CA_1 from `daf_reports.json`) | `m5_stores.json` | `daf/run_reports.py` |
 | Fig. 2 and Table S33 (M5 TX_1, WI_1 at 2:1 and 9:1) | `m5_stores_cost_ratio.json` | `daf/run_reports.py` |
-| Section 7.5; Supplementary Material, Section D.8, Tables S40 and S41 | `stability.json` (M5 TX_1 and WI_1: `m5_stores.json`, `m5_stores_cost_ratio.json`) | `daf/stability.py` |
-| Fig. 6 and Table 7 (transfer); Section 7.3; Supplementary Material, Section D.7, Table S38 and Fig. S8 | `audit_deploy.json` (`temporal`, `transfer`) | `daf/audit_deploy.py` |
-| Fig. 6 (M5 TX_1, WI_1; nested menus 1, 2 and 3 of panels a and c); Section 7.3 (TX_1, WI_1; nested menus); Supplementary Material, Section D.7, Tables S38 (TX_1, WI_1) and S39 and Fig. S8 (TX_1, WI_1) | `audit_deploy_ext.json` (`temporal`) | `daf/audit_deploy_ext.py` |
+| Section 7.5; Supplementary Material, Sections E.1 and E.2, Tables S46 and S47 (selection stability under resampling; recommended system at margins of 1, 2, 3 and 5% of S) | `selection_margin.json` (`data_sets.<data set>.stability`, `.delta`); model family A: `family_A/selection_margin.json` | `daf/selection_margin.py` (about 1 min) |
+| Section 7.5; Supplementary Material, Sections D.8 and E.3, Tables S40 and S41 | `stability.json` (M5 TX_1 and WI_1: `m5_stores.json`, `m5_stores_cost_ratio.json`) | `daf/stability.py` |
+| Fig. 5 and Table 7 (transfer); Section 7.3; Supplementary Material, Section D.7, Table S38 and Fig. S8 | `audit_deploy.json` (`temporal`, `transfer`) | `daf/audit_deploy.py` |
+| Fig. 5 (M5 TX_1, WI_1; nested menus 1, 2 and 3 of panels a and c); Section 7.3 (TX_1, WI_1; nested menus); Supplementary Material, Section D.7, Tables S38 (TX_1, WI_1) and S39 and Fig. S8 (TX_1, WI_1) | `audit_deploy_ext.json` (`temporal`) | `daf/audit_deploy_ext.py` |
 | Readings of Table S26 (Supplementary Material, Section C.6) | `order_cost_readings.json` | `daf/decision_structure_readings.py` |
 | Table 8; Section 7.4; Supplementary Material, Section D.5 (settings tuned in time order, 20 calibration draws) | `gas_tuning/gas_draws_tuned.json` (`by_price`: 0.005, 0.01) | `gas/tune_run.py`, `gas/build_losses.py`, `gas/analyze_draws.py` (section Gas-sensor array) |
 | Supplementary Material, Section D.5 and Table S36 (tuned settings, first calibration draw) | `gas_tuning/gas_first_draw_tuned.json` (`main`: price 0.005; `full_by_price`: 0.01) | `gas/analyze.py` on the tuned losses (section Gas-sensor array) |
 | Supplementary Material, Section D.5, Rolling audits (tuned settings) | `gas_tuning/gas_rolling_tuned.json` (`by_price`) | `gas/rolling.py` on the tuned losses |
 | Supplementary Material, Section D.5, Hyperparameters tuned in time order (settings chosen, errors on the audit batch) and the second tuning scheme | `gas_tuning/tuning_summary.json`, `gas_tuning/grid_meta.json`; `gas_tuning/gas_draws_tuned_shared.json` | `gas/tune_run.py`, `gas/build_losses.py`, `gas/analyze_draws.py` |
 | Supplementary Material, Section D.5, Fixed settings, and Table S45 | `gas_draws.json` (`by_price`), `gas.json`, `gas_rolling.json` (fixed settings, release v1.0); the fixed settings evaluated inside the tuning grid: `gas_tuning/gas_draws_default.json`, `gas_tuning/gas_rolling_default.json` | `gas/run.py`, `gas/analyze.py`, `gas/analyze_draws.py`, `gas/rolling.py` (section Gas-sensor array) |
-| Table 11 and Section 9.3 of the main text (Shapley values and greedy ablation path; interaction on four sources under both model families) | `attribution_baselines.json` (`table_11`, `interaction_all_sources`) | `daf/attribution_baselines.py --runs RUNS --runs-family-a RUNS_A` (seconds) |
+| Table 9 and Section 9.3 of the main text (Shapley values and greedy ablation path; interaction on four sources under both model families) | `attribution_baselines.json` (`table_11`, `interaction_all_sources`) | `daf/attribution_baselines.py --runs RUNS --runs-family-a RUNS_A` (seconds) |
 | Supplementary Material, Section D.6 and Table S37 | `runtime.json` | `analysis/runtime_benchmark.py` |
 
 Table 7 (both model families) takes the transfer means from `audit_deploy.json` (`transfer`) and the intervals from the
@@ -537,7 +542,7 @@ resample and is not the interval printed in Table 7.
 For M5 TX_1 and WI_1 at 4:1 the menus differ between analyses: the full-sample reports (`m5_stores.json`) hold 10 systems
 under model family B and 9 under model family A, the transfer menus 9 and 8, and the comparison on later records
 (`audit_deploy_ext.json`) 12 and 11 (Supplementary Material, Section D.1). The dispersion-only and curvature-only contrasts
-of TX_1 and WI_1 in Table S35 and Fig. 5 come from a separate component analysis that this package does not include.
+of TX_1 and WI_1 in Table S35 and Fig. 4 come from a separate component analysis that this package does not include.
 
 The intervals of CA_1 in Table S31 are those of Section C.5, which prints the same report (Supplementary Material,
 Section D.3).
@@ -555,8 +560,8 @@ C.3 and Fig. S7 keep the two-week S for their six-week comparisons.
 `results/family_A/` holds the outputs of the analysis scripts of this package on the rows of model family A, under the file
 and key names of `results/`: `crossed_arms.json`, `component_analysis.json`, `dispersion_analysis.json`,
 `cost_ratio_sensitivity.json`, `grocery_cost_ratio.json`, `six_initial_weeks.json`, `gap_checks.json`, `fixed_last_week.json`,
-`m5.json`, `daf_reports.json`, `m5_stores.json`, `m5_stores_cost_ratio.json`, `audit_deploy.json`, `audit_deploy_ext.json`, `stability.json` and
-`runtime.json`. In this model family the setting `nosin` of `stability.json` is the reference specification itself and is not
+`m5.json`, `daf_reports.json`, `m5_stores.json`, `m5_stores_cost_ratio.json`, `audit_deploy.json`, `audit_deploy_ext.json`, `stability.json`,
+`selection_margin.json` and `runtime.json`. In this model family the setting `nosin` of `stability.json` is the reference specification itself and is not
 reported, and the transferred system of `audit_deploy.json` is stored under `recommended`.
 
 | Paper item (model family A) | Values in `results/family_A/` |
@@ -564,8 +569,9 @@ reported, and the transferred system of `audit_deploy.json` is stored under `rec
 | Table 5 (gift retail, weekly sales); Fig. 3a | `crossed_arms.json`, `component_analysis.json`, `dispersion_analysis.json` |
 | Table 5 (grocery, M5), Fig. 2, Table 6, Table S41, Tables S30, S33 and S34 (model family A blocks); Section 7.1 (M5) | `daf_reports.json`, `m5_stores.json`, `m5_stores_cost_ratio.json` |
 | Fig. S9 (open markers) | `cost_ratio_sensitivity.json`, `grocery_cost_ratio.json`, `daf_reports.json` |
-| Fig. 6a and b, Fig. S8 (open markers), Tables S39 (model family A block) and S43 | `audit_deploy.json`, `audit_deploy_ext.json` |
+| Fig. 5a and b, Fig. S8 (open markers), Tables S39 (model family A block) and S43 | `audit_deploy.json`, `audit_deploy_ext.json` |
 | Table 7 (model family A rows) | `audit_deploy.json` (`transfer`), `daf_reports.json`, `m5_stores.json`, `dispersion_analysis.json` |
+| Tables S46 and S47 (model family A rows) | `selection_margin.json` |
 | Tables S41 and S44 (model family A) | `stability.json` (M5 TX_1 and WI_1: `m5_stores.json`, `m5_stores_cost_ratio.json`) |
 | Table S37 (model family A columns) | `runtime.json` (recomputed with `--family A`, section Computing time) |
 | Section C.4 | `gap_checks.json` (also the cells `without_seasonal` of `results/gap_checks.json`) |
@@ -578,7 +584,7 @@ comparison with the printed values of model family B.
 
 ### Structure variants
 
-The structure variants remove one term of the log demand rate of the Poisson nominal model (Section 4.4 of the main text;
+The structure variants remove one term of the log demand rate of the Poisson nominal model (Section 4.2 of the main text;
 complexity orders 5 and 6 of `MENU` in `daf/daf_report.py`; Supplementary Material, Table S29): `nominal without the trend`
 and, in model family B, `nominal without the periodic term`, which is the nominal system of model family A. A condition with
 `"no_trend": true` restricts the prior grid of the nominal model to the trend coefficient beta = 0
@@ -603,10 +609,12 @@ python daf/run_reports.py --runs RUNS $V --out OUT
 python daf/stability.py --runs RUNS $V --out OUT/stability.json
 python daf/audit_deploy.py --runs RUNS $V --out OUT/audit_deploy.json --workers 8
 python daf/audit_deploy_ext.py --runs RUNS $V --out OUT/audit_deploy_ext.json --workers 9
+python daf/selection_margin.py --runs RUNS $V --out OUT/selection_margin.json --workers 6
 python daf/run_reports.py --family A --runs RUNS_A --trend-runs RUNS_AT --out OUT_A
 python daf/stability.py --family A --runs RUNS_A --trend-runs RUNS_AT --out OUT_A/stability.json
 python daf/audit_deploy.py --runs RUNS_A --trend-runs RUNS_AT --out OUT_A/audit_deploy.json --workers 8
 python daf/audit_deploy_ext.py --runs RUNS_A --trend-runs RUNS_AT --out OUT_A/audit_deploy_ext.json --workers 9
+python daf/selection_margin.py --family A --runs RUNS_A --trend-runs RUNS_AT --out OUT_A/selection_margin.json --workers 6
 ```
 
 Without these options the scripts audit the menu without the structure variants.
@@ -839,7 +847,7 @@ re-run of job 0 of the crossed-arm configuration gives the archived 2,200 rows w
 is the field `target` (the realized demand), which `src/` adds to every demand-task row, so the file is not byte-identical.
 
 (c) In the transition-map configuration the real-data tasks evaluate the same first block of instances in every job; those
-rows are not used. The public-data comparison (Fig. 4, Fig. S2 and Tables S3 and S4) comes from the public-data configuration, and
+rows are not used. The public-data comparison (Fig. S1, Fig. S2 and Tables S3 and S4) comes from the public-data configuration, and
 `results/transition_map.json` holds only the synthetic map (`--synthetic-only`).
 
 (d) The estimated-dispersion analysis uses 90 validated jobs: 82 original jobs and 8 re-executed jobs whose original

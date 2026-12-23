@@ -1,5 +1,5 @@
 """From audit to deployment on M5 stores TX_1 and WI_1, and the recommendation on nested candidate menus (Section 7.3 and
-Fig. 6 of the main text; Supplementary Material, Section D.7 and Tables S38, S39 and S43).
+Fig. 5 of the main text; Supplementary Material, Section D.7 and Tables S38, S39 and S43).
 
 Same design, seeds, bootstrap and rule table as daf/audit_deploy.py, whose functions are used unchanged: the windows of a
 source are ordered by start week; for each deployment start week the audit uses all windows of earlier start weeks and the
